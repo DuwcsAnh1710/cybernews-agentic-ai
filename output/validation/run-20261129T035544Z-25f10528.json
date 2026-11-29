@@ -1,0 +1,63 @@
+{
+  "run_id": "run-20261129T035544Z-25f10528",
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "W_PODCAST_LENGTH",
+      "severity": "warning",
+      "path": "podcast.segments",
+      "message": "Total podcast words (453) outside target range [480, 720] (target 600 ± 20%)",
+      "evidence": "453 words (expected 480-720)"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[1].body.text",
+      "message": "Section body word count (59) outside allowed range [60, 120]",
+      "evidence": "59 words"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[3].body.text",
+      "message": "Section body word count (54) outside allowed range [60, 120]",
+      "evidence": "54 words"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "podcast.segments[3].line.text",
+      "message": "Term 'PoC' not found in cited source text and not allowlisted",
+      "evidence": "PoC"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "podcast.segments[5].line.text",
+      "message": "Term 'Erlang' not found in cited source text and not allowlisted",
+      "evidence": "Erlang"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "podcast.segments[5].line.text",
+      "message": "Term 'Elixir' not found in cited source text and not allowlisted",
+      "evidence": "Elixir"
+    },
+    {
+      "code": "W_CLAIM_NOT_IN_SOURCE",
+      "severity": "warning",
+      "path": "podcast.segments[5].line.text",
+      "message": "Claim review (not_in_source): Nguồn A4 không đề cập đến việc Hex Package Manager là dành cho ngôn ngữ Erlang và Elixir.",
+      "evidence": "cho ngôn ngữ Erlang và Elixir"
+    }
+  ],
+  "checks_run": [
+    "layer1_structural",
+    "layer2_source_consistency",
+    "layer3_llm_claim_review (findings=1, dropped=0)"
+  ],
+  "llm_review": "done",
+  "scope_note": "Structural and source-consistency checks against RSS title/summary only. Facts are NOT independently verified."
+}

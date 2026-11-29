@@ -1,0 +1,83 @@
+{
+  "run_id": "run-20261129T035544Z-25f10528",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "27f1645ed04a4e7e",
+        "source_name": "The Hacker News",
+        "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+        "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+        "published_at": "2026-11-27T05:48:20Z",
+        "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
+        "fetched_at": "2026-11-29T03:55:41.299630Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng zero-day chưa có bản vá trong công cụ giám sát mạng nguồn mở Cacti cho phép kẻ tấn công thực thi mã từ xa chỉ qua bốn yêu cầu HTTP."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "d952f398681c05da",
+        "source_name": "SecurityWeek",
+        "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+        "url": "https://securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised",
+        "published_at": "2026-11-27T07:36:14Z",
+        "summary": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .",
+        "fetched_at": "2026-11-29T03:55:42.110148Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Hãng phần mềm SAP xác nhận sự cố an ninh mạng khi kẻ tấn công lợi dụng token nhân viên bị đánh cắp trên GitHub để sao chép và chỉnh sửa mã nguồn."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "a061202fd8df49d8",
+        "source_name": "The Hacker News",
+        "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+        "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+        "published_at": "2026-11-27T16:36:11Z",
+        "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
+        "fetched_at": "2026-11-29T03:55:41.299630Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Chiến dịch gián điệp mạng bị nghi ngờ có liên quan đến Việt Nam đang nhắm vào các cơ quan quân sự và chính phủ tại Đông Nam Á nhằm thu thập thông tin tình báo."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "87f9b5930d3d7c81",
+        "source_name": "SecurityWeek",
+        "title": "Hex Package Manager Warns of Potential Data Breach",
+        "url": "https://securityweek.com/hex-package-manager-warns-of-potential-data-breach",
+        "published_at": "2026-11-27T07:44:49Z",
+        "summary": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .",
+        "fetched_at": "2026-11-29T03:55:42.110148Z",
+        "topics_matched": [
+          "data breach",
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Trình quản lý gói Hex cảnh báo về lỗ hổng cho phép thực thi lệnh trên máy chủ web và tiềm ẩn rủi ro lộ vét dữ liệu từ cơ sở dữ liệu."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "17b7d0b84b993729",
+        "source_name": "Help Net Security",
+        "title": "FIFA hacked, cybercriminals claim access to sensitive internal records",
+        "url": "https://helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak",
+        "published_at": "2026-11-27T13:21:50Z",
+        "summary": "Cybercriminals broke into FIFA’s systems and gained access to “a limited set of personal and business information,” world football’s governing body confirmed on Thursday. “FIFA is working closely with the relevant authorities, including law enforcement,” the Zurich-based football governing body told The Associated Press, without saying when the attack happened or what kind of information the intruders took. “FIFA condemns in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data. … More → The post FIFA hacked, cybercriminals claim access to sensitive internal records appeared first on Help Net Security .",
+        "fetched_at": "2026-11-29T03:55:42.534944Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Liên đoàn Bóng đá Thế giới (FIFA) xác nhận hệ thống bị xâm nhập khiến một số thông tin cá nhân và kinh doanh bị truy cập trái phép."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=23; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=4"
+}

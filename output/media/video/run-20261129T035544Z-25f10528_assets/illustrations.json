@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "style": "hallmark-gouache",
+  "beats": {
+    "seg01_b1": {
+      "file": "seg01_b1.jpg",
+      "prompt": "a crack running through a stone wall, a small figure inspecting it with a lantern. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a crack running through a stone wall, a small figure inspecting it with a lantern",
+      "text": "Chào Minh và chào mọi người. Đầu tiên, một thông tin quan trọng cho các quản trị viên hệ thống mạng: Cacti, công cụ giám sát mạng nguồn mở phổ biến, vừa phát hiện lỗ hổng zero-day nghiêm trọng chưa có mã CVE. Lỗ hổng này được gọi là 4HTTP2SHELL và 4HTTP2ROOT.",
+      "text_hash": "3b06c913412a",
+      "provider": "pollinations"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:05,067
+[Minh] Xin chào các bạn nghe đài, chào mừng quay trở lại với điểm tin an ninh mạng hôm nay.
+
+2
+00:00:05,067 --> 00:00:08,143
+Tôi là Minh, đồng hành cùng cô bạn đồng nghiệp Lan.
+
+3
+00:00:08,143 --> 00:00:13,029
+Hôm nay chúng ta sẽ cập nhật nhiều tin tức bảo mật nóng hổi liên quan đến lỗ hổng
+
+4
+00:00:13,029 --> 00:00:15,744
+zero-day và các sự cố tấn công mạng mới nhất.
+
+5
+00:00:16,094 --> 00:00:18,962
+[Lan] Chào Minh và chào mọi người. Đầu tiên,
+
+6
+00:00:18,962 --> 00:00:24,095
+một thông tin quan trọng cho các quản trị viên hệ thống mạng: Cacti,
+
+7
+00:00:24,095 --> 00:00:27,114
+công cụ giám sát mạng nguồn mở phổ biến,
+
+8
+00:00:27,114 --> 00:00:31,567
+vừa phát hiện lỗ hổng zero-day nghiêm trọng chưa có mã CVE.
+
+9
+00:00:31,567 --> 00:00:35,342
+Lỗ hổng này được gọi là 4HTTP2SHELL và 4HTTP2ROOT.
+
+10
+00:00:35,692 --> 00:00:40,798
+[Minh] Đáng chú ý là kẻ tấn công chỉ cần bốn yêu cầu HTTP từ một phiên truy cập khách未 xác
+
+11
+00:00:40,798 --> 00:00:43,751
+thực là đã có thể thực thi mã từ xa, tức là RCE,
+
+12
+00:00:43,751 --> 00:00:47,380
+và chiếm quyền điều khiển máy chủ Cacti rồi đúng không Lan?
+
+13
+00:00:47,730 --> 00:00:51,133
+[Lan] Chính xác, PoC đã được công bố nên rủi ro là rất lớn.
+
+14
+00:00:51,133 --> 00:00:53,830
+Tiếp theo là tin tức từ hãng phần mềm SAP.
+
+15
+00:00:53,830 --> 00:00:57,747
+SAP vừa xác nhận họ phát hiện hoạt động nghi vấn trên GitHub,
+
+16
+00:00:57,747 --> 00:01:02,754
+khi hacker dùng token bị cướp của nhân viên để sao chép và chỉnh sửa mã nguồn.
+
+17
+00:01:03,104 --> 00:01:06,658
+[Minh] Đó là một mối đe dọa nghiêm trọng đến chuỗi cung ứng phần mềm.
+
+18
+00:01:06,658 --> 00:01:08,435
+Chuyển sang khu vực Đông Nam Á,
+
+19
+00:01:08,435 --> 00:01:12,619
+công ty bảo mật SOCRadar vừa tiết lộ nhóm hacker mới mang tên WeaveLotus.
+
+20
+00:01:12,619 --> 00:01:17,262
+Nhóm này bị nghi ngờ thực hiện các chiến dịch gián điệp mạng nhắm vào các tổ chức
+
+21
+00:01:17,262 --> 00:01:19,899
+chính phủ, quân đội và pháp luật ở Đông Nam Á,
+
+22
+00:01:19,899 --> 00:01:24,656
+bao gồm năm cuộc xâm nhập tại Thái Lan để thu thập thông tin tình báo về Biển Đông.
+
+23
+00:01:25,006 --> 00:01:25,794
+[Lan] Bên cạnh đó,
+
+24
+00:01:25,794 --> 00:01:31,309
+trình quản lý gói Hex Package Manager cho ngôn ngữ Erlang và Elixir cũng đưa ra cảnh
+
+25
+00:01:31,309 --> 00:01:33,082
+báo về khả năng lộ dữ liệu.
+
+26
+00:01:33,082 --> 00:01:37,546
+Lỗ hổng trên hex.pm cho phép kẻ tấn công chạy lệnh trên máy chủ web.
+
+27
+00:01:37,546 --> 00:01:40,435
+Dù không thấy bằng chứng dữ liệu bị sửa đổi,
+
+28
+00:01:40,435 --> 00:01:44,374
+nhưng các thao tác đọc cơ sở dữ liệu lại không được lưu log.
+
+29
+00:01:44,724 --> 00:01:48,066
+[Minh] Cuối cùng là thông tin liên quan đến thể thao thế giới.
+
+30
+00:01:48,066 --> 00:01:52,988
+Liên đoàn Bóng đá Thế giới FIFA vừa xác nhận bị tin tặc xâm nhập hệ thống và truy
+
+31
+00:01:52,988 --> 00:01:56,877
+cập vào một tập hợp thông tin cá nhân và kinh doanh có giới hạn.
+
+32
+00:01:56,877 --> 00:01:59,916
+FIFA đang phối hợp với cơ quan chức năng để xử lý.
+
+33
+00:02:00,266 --> 00:02:05,062
+[Lan] Những sự cố này cho thấy nguy cơ an ninh mạng luôn rình rấp ở mọi lĩnh vực.
+
+34
+00:02:05,062 --> 00:02:10,178
+Cảm ơn các bạn đã lắng nghe, hãy luôn cập nhật bản vá và nâng cao cảnh giác nhé!
