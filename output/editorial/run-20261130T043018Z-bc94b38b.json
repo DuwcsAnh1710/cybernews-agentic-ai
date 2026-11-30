@@ -1,0 +1,231 @@
+{
+  "run_id": "run-20261130T043018Z-bc94b38b",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: Sự cố tại pCloud Pass, hệ thống đám mây Không quân Mỹ và lỗ hổng Entra Connect Health",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật vụ tấn công nhắm vào trình quản lý mật khẩu pCloud Pass, vụ việc truy cập trái phép vào hệ thống điện toán đám mây của Không quân Mỹ, cùng tổng quan các tin tức an toàn thông tin đáng chú ý khác.",
+    "sections": [
+      {
+        "heading": "Trình quản lý mật khẩu pCloud Pass bị tấn công mạng",
+        "body": {
+          "text": "Ứng dụng quản lý mật khẩu đa nền tảng pCloud Pass từ Thụy Sĩ vừa xác nhận đã trở thành mục tiêu của một cuộc tấn công mạng (cyber attack). Sự cố được phát hiện sau khi nhiều người dùng báo cáo về việc xuất hiện các thiết bị lạ kết nối vào tài khoản của họ. Phía pCloud cho biết đội ngũ của họ đã nhanh chóng khống chế đợt tấn công. Tuy nhiên, một số lượng nhỏ địa chỉ email của người dùng pCloud Pass đã bị rò rỉ và xuất hiện các nỗ lực đăng nhập bất hợp pháp.",
+          "cited_article_ids": [
+            "98be6a877e816947"
+          ]
+        }
+      },
+      {
+        "heading": "Hệ thống điện toán đám mây của Không quân Mỹ bị xâm nhập",
+        "body": {
+          "text": "Một vụ xâm nhập an ninh mạng đã xảy ra đối với hệ thống điện toán đám mây (cloud computing system) của Không quân Mỹ. Mặc dù các hacker đã truy cập được vào hệ thống, các bộ phận quan trọng tối yếu được xác nhận là không bị ảnh hưởng. Sự cố hiện đang trong quá trình điều tra với sự tham gia của Hội đồng An ninh Quốc gia và Hội đồng An ninh Nội địa thuộc Nhà Trắng.",
+          "cited_article_ids": [
+            "2d754a5d5ebc6ee3"
+          ]
+        }
+      },
+      {
+        "heading": "Điểm tin tuần: Lỗ hổng Microsoft Entra Connect Health và công cụ AI Xalgorix",
+        "body": {
+          "text": "Điểm tin tuần qua ghi nhận sự cố liên quan đến lỗ hổng bị khai thác trên Microsoft Entra Connect Health và dịch vụ đám mây GL.iNet bị xâm nhập. Đáng chú ý, công cụ kiểm thử xâm nhập (penetration testing tool) mã nguồn mở dựa trên AI mang tên Xalgorix đã được giới thiệu. Xalgorix sử dụng cơ chế hai tác tử (agent) tự kiểm tra lại phát hiện lỗi: khi tác tử chính tìm thấy lỗ hổng, tác tử thứ hai phải tái khai thác để xác minh thực tế trước khi báo cáo cho con người.",
+          "cited_article_ids": [
+            "6d65fe4b1030d2dd"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm tin An ninh mạng: pCloud Pass bị tấn công và các sự cố đám mây mới nhất",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn quay trở lại với kênh tin tức an toàn thông tin. Tôi là Minh, đồng hành cùng tôi hôm nay là chị Lan. Chúng ta sẽ cùng điểm qua một số sự kiện an ninh mạng đáng chú ý vừa qua liên quan đến pCloud Pass, hệ thống đám mây Air Force và các tin tức công nghệ mới.",
+          "cited_article_ids": [
+            "98be6a877e816947",
+            "2d754a5d5ebc6ee3",
+            "6d65fe4b1030d2dd"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào các bạn nghe đài. Đầu tiên là thông tin từ trình quản lý mật khẩu đa nền tảng pCloud Pass. Công ty Thụy Sĩ này xác nhận họ vừa trở thành mục tiêu của một cuộc tấn công mạng sau khi nhiều người dùng trên Reddit báo cáo về việc thấy thiết bị lạ kết nối vào tài khoản của họ.",
+          "cited_article_ids": [
+            "98be6a877e816947"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Phía pCloud tuyên bố họ đã ngăn chặn kịp thời cuộc tấn công này. Tuy nhiên, sự cố đã làm lộ địa chỉ email của một số lượng nhỏ người dùng pCloud Pass và dẫn đến các nỗ lực đăng nhập bất thường.",
+          "cited_article_ids": [
+            "98be6a877e816947"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Tiếp theo là thông tin về một vụ xâm nhập khác liên quan đến hệ thống đám mây của Không quân Mỹ (Air Force Cloud Computing System). Sự cố này hiện đang được điều định và điều tra bởi Hội đồng An ninh Quốc gia và Hội đồng An ninh Nội địa thuộc Nhà Trắng.",
+          "cited_article_ids": [
+            "2d754a5d5ebc6ee3"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Dù hacker đã thâm nhập được vào hệ thống điện toán đám mây của Air Force, nhưng tin may mắn là các bộ phận quan trọng cốt lõi vẫn không bị ảnh hưởng.",
+          "cited_article_ids": [
+            "2d754a5d5ebc6ee3"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cuối cùng, trong phần tổng hợp tin tức tuần qua, chúng ta có thông tin về lỗ hổng Microsoft Entra Connect Health bị khai thác và sự cố đám mây GL.iNet bị thỏa hiệp. Bên cạnh đó là sự xuất hiện của công cụ kiểm thử xâm nhập AI mã nguồn mở có tên Xalgorix.",
+          "cited_article_ids": [
+            "6d65fe4b1030d2dd"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Điểm đặc biệt của Xalgorix là nó tự kiểm tra lại kết quả trước khi báo cáo. Khi agent chính tìm thấy lỗi, agent thứ hai phải khai thác lại lỗ hổng đó. Nếu agent thứ hai không thể chứng minh hoặc loại bỏ lỗi, Xalgorix sẽ giữ lại phát hiện và gắn cờ cho chuyên gia kiểm tra.",
+          "cited_article_ids": [
+            "6d65fe4b1030d2dd"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Những sự cố và công nghệ mới này nhắc nhở chúng ta luôn phải cẩn trọng với an toàn thông tin hệ thống đám mây. Cảm ơn các bạn đã lắng nghe tập podcast hôm nay và hẹn gặp lại trong các bản tin tiếp theo!",
+          "cited_article_ids": [
+            "98be6a877e816947",
+            "2d754a5d5ebc6ee3",
+            "6d65fe4b1030d2dd"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Điểm Tin An Ninh Mạng Hot: pCloud Pass Và Đám Mây Air Force",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "Cập Nhật An Ninh Mạng Mới Nhất!",
+        "narration": {
+          "text": "Cùng điểm qua những sự cố an ninh mạng nóng hổi vừa diễn ra!",
+          "cited_article_ids": [
+            "98be6a877e816947",
+            "2d754a5d5ebc6ee3",
+            "6d65fe4b1030d2dd"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "pCloud Pass Bị Tấn Công",
+        "narration": {
+          "text": "Trình quản lý mật khẩu pCloud Pass bị tấn công làm lộ email của một số người dùng.",
+          "cited_article_ids": [
+            "98be6a877e816947"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Hacker Thâm Nhập Đám Mây Air Force",
+        "narration": {
+          "text": "Hacker đột nhập hệ thống đám mây của Air Force, Nhà Trắng đang tiến hành điều tra.",
+          "cited_article_ids": [
+            "2d754a5d5ebc6ee3"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Công Cụ AI Kiểm Thử Mã Nguồn Mở Xalgorix",
+        "narration": {
+          "text": "Công cụ AI Xalgorix giúp kiểm tra lỗ hổng tự động với cơ chế xác minh hai bước.",
+          "cited_article_ids": [
+            "6d65fe4b1030d2dd"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Theo Dõi Để Cập Nhật Tin Tức!",
+        "narration": {
+          "text": "Nhấn theo dõi để không bỏ lỡ các tin tức an toàn thông tin mới nhất!",
+          "cited_article_ids": [
+            "98be6a877e816947",
+            "2d754a5d5ebc6ee3",
+            "6d65fe4b1030d2dd"
+          ]
+        },
+        "duration_sec": 7.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Cập nhật tin tức an ninh mạng mới nhất:\n- Trình quản lý mật khẩu pCloud Pass gặp sự cố làm rò rỉ một số email người dùng.\n- Hacker xâm nhập hệ thống điện toán đám mây của Không quân Mỹ nhưng chưa ảnh hưởng đến các phần quan trọng.\n- Tổng quan tuần qua với lỗ hổng Microsoft Entra Connect Health và công cụ AI pentest Xalgorix.\n\nChi tiết xem trong bài viết!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#pCloudPass",
+        "#CloudSecurity",
+        "#Xalgorix"
+      ],
+      "cited_article_ids": [
+        "98be6a877e816947",
+        "2d754a5d5ebc6ee3",
+        "6d65fe4b1030d2dd"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Bản tin an ninh mạng tổng hợp:\n1. pCloud Pass xác nhận bị tấn công mạng khiến một số email người dùng bị lộ và xuất hiện nỗ lực đăng nhập trái phép.\n2. Sự cố xâm nhập hệ thống điện toán đám mây Không quân Mỹ đang được Nhà Trắng điều tra, các phần quan trọng không bị ảnh hưởng.\n3. Tổng hợp tin tức tuần: Lỗ hổng Microsoft Entra Connect Health, sự cố đám mây GL.iNet và công cụ AI kiểm thử xâm nhập Xalgorix với cơ chế tự xác minh lỗ hổng độc đáo.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#TinTucCongNghe",
+        "#CyberSecurity",
+        "#pCloud",
+        "#Xalgorix"
+      ],
+      "cited_article_ids": [
+        "98be6a877e816947",
+        "2d754a5d5ebc6ee3",
+        "6d65fe4b1030d2dd"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Tin an ninh mạng nổi bật: pCloud Pass bị tấn công làm lộ email; Đám mây Không quân Mỹ bị hacker xâm nhập; Xuất hiện công cụ AI pentest Xalgorix tự kiểm tra lỗ hổng!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#TinTuc",
+        "#AI"
+      ],
+      "cited_article_ids": [
+        "98be6a877e816947",
+        "2d754a5d5ebc6ee3",
+        "6d65fe4b1030d2dd"
+      ]
+    }
+  ]
+}

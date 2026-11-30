@@ -1,0 +1,50 @@
+{
+  "run_id": "run-20261130T043018Z-bc94b38b",
+  "status": "insufficient",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "98be6a877e816947",
+        "source_name": "The Hacker News",
+        "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+        "published_at": "2026-11-28T08:08:11Z",
+        "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+        "fetched_at": "2026-11-30T04:30:15.695030Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Tr&#236;nh quሕn l┙ mሕt khሕu pCloud Pass vᤙa b኉ tኅn c&#244;ng mሕng dቑn &#272;ቑn lኑ lቓ &#272;a ch኉ email v&#224; c&#225;c nቹ lኑc &#272;ăng nhቑp bቑt thũᄁng."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "2d754a5d5ebc6ee3",
+        "source_name": "SecurityWeek",
+        "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+        "url": "https://securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted",
+        "published_at": "2026-11-29T08:30:58Z",
+        "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+        "fetched_at": "2026-11-30T04:30:16.155679Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Hacker &#272;&#227; x&#226;m nhቑp v&#224;o hቓ thቑng &#272;iቓn to&#225;n &#272;&#225;m m&#226;y cᤑa Kh&#244;ng qu&#226;n Mኑ năng cũng nhũ &#272;ang &#272;ũᄁc c&#225;c hኑi &#272;ኑng an ninh quቑc gia gi&#225;m s&#225;t &#272;iቓu tra."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "6d65fe4b1030d2dd",
+        "source_name": "Help Net Security",
+        "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+        "url": "https://helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised",
+        "published_at": "2026-11-29T09:00:10Z",
+        "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person … More → The post Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised appeared first on Help Net Security .",
+        "fetched_at": "2026-11-30T04:30:16.478869Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Tኑng hኑp c&#225;c tin tኑc an ninh mሕng nኑi bቑt trong tuቑn bao gኑm lኑi Microsoft Entra Connect Health b኉ khai th&#225;c v&#224; c&#244;ng cᤑ kiቕm thኑ xâm nhቑp AI m&#227; nguቑn mኑ Xalgorix."
+    }
+  ],
+  "notes": "insufficient items: requested 5, kept 3; candidates_available=3; hallucinated=0; duplicates=0; source_cap_dropped=0; model=gemini-3.6-flash; attempts=1"
+}

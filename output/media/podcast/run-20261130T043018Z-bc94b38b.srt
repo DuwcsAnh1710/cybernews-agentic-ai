@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:04,024
+[Minh] Chào mừng các bạn quay trở lại với kênh tin tức an toàn thông tin.
+
+2
+00:00:04,024 --> 00:00:07,134
+Tôi là Minh, đồng hành cùng tôi hôm nay là chị Lan.
+
+3
+00:00:07,134 --> 00:00:12,134
+Chúng ta sẽ cùng điểm qua một số sự kiện an ninh mạng đáng chú ý vừa qua liên quan
+
+4
+00:00:12,134 --> 00:00:16,584
+đến pCloud Pass, hệ thống đám mây Air Force và các tin tức công nghệ mới.
+
+5
+00:00:16,934 --> 00:00:18,975
+[Lan] Chào Minh và chào các bạn nghe đài.
+
+6
+00:00:18,975 --> 00:00:23,174
+Đầu tiên là thông tin từ trình quản lý mật khẩu đa nền tảng pCloud Pass.
+
+7
+00:00:23,174 --> 00:00:27,898
+Công ty Thụy Sĩ này xác nhận họ vừa trở thành mục tiêu của một cuộc tấn công mạng
+
+8
+00:00:27,898 --> 00:00:32,622
+sau khi nhiều người dùng trên Reddit báo cáo về việc thấy thiết bị lạ kết nối vào
+
+9
+00:00:32,622 --> 00:00:33,614
+tài khoản của họ.
+
+10
+00:00:33,964 --> 00:00:38,582
+[Minh] Phía pCloud tuyên bố họ đã ngăn chặn kịp thời cuộc tấn công này. Tuy nhiên,
+
+11
+00:00:38,582 --> 00:00:43,754
+sự cố đã làm lộ địa chỉ email của một số lượng nhỏ người dùng pCloud Pass và dẫn đến
+
+12
+00:00:43,754 --> 00:00:45,724
+các nỗ lực đăng nhập bất thường.
+
+13
+00:00:46,074 --> 00:00:50,693
+[Lan] Tiếp theo là thông tin về một vụ xâm nhập khác liên quan đến hệ thống đám mây của
+
+14
+00:00:50,693 --> 00:00:53,487
+Không quân Mỹ (Air Force Cloud Computing System).
+
+15
+00:00:53,487 --> 00:00:58,220
+Sự cố này hiện đang được điều định và điều tra bởi Hội đồng An ninh Quốc gia và Hội
+
+16
+00:00:58,220 --> 00:01:00,330
+đồng An ninh Nội địa thuộc Nhà Trắng.
+
+17
+00:01:00,680 --> 00:01:04,764
+[Minh] Dù hacker đã thâm nhập được vào hệ thống điện toán đám mây của Air Force,
+
+18
+00:01:04,764 --> 00:01:08,960
+nhưng tin may mắn là các bộ phận quan trọng cốt lõi vẫn không bị ảnh hưởng.
+
+19
+00:01:09,310 --> 00:01:12,393
+[Lan] Cuối cùng, trong phần tổng hợp tin tức tuần qua,
+
+20
+00:01:12,393 --> 00:01:17,659
+chúng ta có thông tin về lỗ hổng Microsoft Entra Connect Health bị khai thác và sự
+
+21
+00:01:17,659 --> 00:01:19,714
+cố đám mây GL.iNet bị thỏa hiệp.
+
+22
+00:01:19,714 --> 00:01:24,788
+Bên cạnh đó là sự xuất hiện của công cụ kiểm thử xâm nhập AI mã nguồn mở có tên
+
+23
+00:01:24,788 --> 00:01:25,366
+Xalgorix.
+
+24
+00:01:25,716 --> 00:01:30,735
+[Minh] Điểm đặc biệt của Xalgorix là nó tự kiểm tra lại kết quả trước khi báo cáo.
+
+25
+00:01:30,735 --> 00:01:35,687
+Khi agent chính tìm thấy lỗi, agent thứ hai phải khai thác lại lỗ hổng đó.
+
+26
+00:01:35,687 --> 00:01:39,434
+Nếu agent thứ hai không thể chứng minh hoặc loại bỏ lỗi,
+
+27
+00:01:39,434 --> 00:01:43,716
+Xalgorix sẽ giữ lại phát hiện và gắn cờ cho chuyên gia kiểm tra.
+
+28
+00:01:44,066 --> 00:01:48,922
+[Lan] Những sự cố và công nghệ mới này nhắc nhở chúng ta luôn phải cẩn trọng với an toàn
+
+29
+00:01:48,922 --> 00:01:50,521
+thông tin hệ thống đám mây.
+
+30
+00:01:50,521 --> 00:01:55,258
+Cảm ơn các bạn đã lắng nghe tập podcast hôm nay và hẹn gặp lại trong các bản tin
+
+31
+00:01:55,258 --> 00:01:55,850
+tiếp theo!
