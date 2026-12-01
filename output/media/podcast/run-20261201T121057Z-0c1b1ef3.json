@@ -1,0 +1,161 @@
+{
+  "run_id": "run-20261201T121057Z-0c1b1ef3",
+  "backend": {
+    "name": "edge-tts",
+    "version": "active"
+  },
+  "assembler": {
+    "name": "pure-python-mp3",
+    "version": "active"
+  },
+  "options": {
+    "pause_diff_speaker_ms": 350,
+    "pause_same_speaker_ms": 200,
+    "allow_unvalidated": true,
+    "force": true
+  },
+  "voices": {
+    "Minh": "vi-VN-NamMinhNeural",
+    "Lan": "vi-VN-HoaiMyNeural"
+  },
+  "segments": [
+    {
+      "index": 0,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 177,
+      "word_count": 41,
+      "start_sec": 0.0,
+      "end_sec": 10.488,
+      "duration_sec": 10.488
+    },
+    {
+      "index": 1,
+      "speaker": "Lan",
+      "voice": "vi-VN-HoaiMyNeural",
+      "char_count": 131,
+      "word_count": 28,
+      "start_sec": 10.838,
+      "end_sec": 19.934,
+      "duration_sec": 9.096
+    },
+    {
+      "index": 2,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 116,
+      "word_count": 25,
+      "start_sec": 20.284,
+      "end_sec": 28.204,
+      "duration_sec": 7.92
+    },
+    {
+      "index": 3,
+      "speaker": "Lan",
+      "voice": "vi-VN-HoaiMyNeural",
+      "char_count": 348,
+      "word_count": 79,
+      "start_sec": 28.554,
+      "end_sec": 49.458,
+      "duration_sec": 20.904
+    },
+    {
+      "index": 4,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 124,
+      "word_count": 24,
+      "start_sec": 49.808,
+      "end_sec": 57.608,
+      "duration_sec": 7.8
+    },
+    {
+      "index": 5,
+      "speaker": "Lan",
+      "voice": "vi-VN-HoaiMyNeural",
+      "char_count": 239,
+      "word_count": 50,
+      "start_sec": 57.958,
+      "end_sec": 77.134,
+      "duration_sec": 19.176
+    },
+    {
+      "index": 6,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 153,
+      "word_count": 32,
+      "start_sec": 77.484,
+      "end_sec": 86.7,
+      "duration_sec": 9.216
+    },
+    {
+      "index": 7,
+      "speaker": "Lan",
+      "voice": "vi-VN-HoaiMyNeural",
+      "char_count": 159,
+      "word_count": 32,
+      "start_sec": 87.05,
+      "end_sec": 97.058,
+      "duration_sec": 10.008
+    },
+    {
+      "index": 8,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 132,
+      "word_count": 30,
+      "start_sec": 97.408,
+      "end_sec": 105.256,
+      "duration_sec": 7.848
+    },
+    {
+      "index": 9,
+      "speaker": "Lan",
+      "voice": "vi-VN-HoaiMyNeural",
+      "char_count": 272,
+      "word_count": 56,
+      "start_sec": 105.606,
+      "end_sec": 122.478,
+      "duration_sec": 16.872
+    },
+    {
+      "index": 10,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 83,
+      "word_count": 19,
+      "start_sec": 122.828,
+      "end_sec": 128.852,
+      "duration_sec": 6.024
+    },
+    {
+      "index": 11,
+      "speaker": "Lan",
+      "voice": "vi-VN-HoaiMyNeural",
+      "char_count": 114,
+      "word_count": 25,
+      "start_sec": 129.202,
+      "end_sec": 136.522,
+      "duration_sec": 7.32
+    },
+    {
+      "index": 12,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 115,
+      "word_count": 27,
+      "start_sec": 136.872,
+      "end_sec": 145.536,
+      "duration_sec": 8.664
+    }
+  ],
+  "total_duration_sec": 145.656,
+  "files": {
+    "audio": "run-20261201T121057Z-0c1b1ef3.mp3",
+    "subtitles": "run-20261201T121057Z-0c1b1ef3.srt",
+    "metadata": "run-20261201T121057Z-0c1b1ef3.json"
+  },
+  "created_at": "2026-12-01T12:23:36.326329+00:00",
+  "note": "WARNING: Synthesized from unvalidated editorial package."
+}

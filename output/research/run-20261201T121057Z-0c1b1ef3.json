@@ -1,0 +1,80 @@
+{
+  "run_id": "run-20261201T121057Z-0c1b1ef3",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "60f5397ddda86f7e",
+        "source_name": "The Hacker News",
+        "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+        "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+        "published_at": "2026-12-01T07:38:25Z",
+        "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
+        "fetched_at": "2026-12-01T12:10:54.130571Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng USB2Shell trong nhân Linux cho phép thiết bị USB độc hại chiếm quyền root mà không cần người dùng đăng nhập hay tương tác."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "403dd4f2ca743033",
+        "source_name": "The Hacker News",
+        "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+        "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+        "published_at": "2026-12-01T06:20:22Z",
+        "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+        "fetched_at": "2026-12-01T12:10:54.130571Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng CVE-2026-125812 trong plugin WP Rocket cho WordPress đang bị khai thác tích cực cho phép thực thi mã từ xa không cần xác thực."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "30aae79da0699423",
+        "source_name": "SecurityWeek",
+        "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+        "url": "https://securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation",
+        "published_at": "2026-12-01T11:22:16Z",
+        "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-01T12:10:54.575965Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Chiến dịch React2Keys khai thác lỗ hổng React2Shell tấn công hơn 400 tổ chức và đánh cắp 50.000 thông tin đăng nhập giá trị cao."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "0501fcc7a3c589ce",
+        "source_name": "Help Net Security",
+        "title": "TZRat Android malware turns on developer mode to spy on screens",
+        "url": "https://helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware",
+        "published_at": "2026-12-01T10:00:28Z",
+        "summary": "ESET researchers have found new Android malware, TZRat, that switches on a phone’s wireless debugging, pairs the phone with itself, and streams the victim’s screen to its operators. Android normally asks before an app records the screen and shows an icon while it does. TZRat gets around both. ESET spotted the malware on devices in Romania and the United Arab Emirates in late September and early October 2026, disguised as the Chrome browser. Its operators … More → The post TZRat Android malware turns on developer mode to spy on screens appeared first on Help Net Security .",
+        "fetched_at": "2026-12-01T12:10:55.012004Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Mã độc TZRat mới trên Android tự động bật chế độ gỡ lỗi không dây để theo dõi và phát trực tiếp màn hình nạn nhân mà không phát cảnh báo."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "524d8f0ea8e3a062",
+        "source_name": "SecurityWeek",
+        "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+        "url": "https://securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera",
+        "published_at": "2026-12-01T09:01:01Z",
+        "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-01T12:10:54.575965Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Công ty năng lượng lớn nhất Nhật Bản JERA xác nhận bị hacker rò rỉ dữ liệu nội bộ bao gồm email và thông tin đối tác."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=2; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=3"
+}
