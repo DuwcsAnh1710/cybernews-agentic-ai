@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:03,928
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng hôm nay.
+
+2
+00:00:03,928 --> 00:00:06,499
+Tôi là Minh, đồng hành cùng chị Lan.
+
+3
+00:00:06,499 --> 00:00:12,284
+Hôm nay chúng ta sẽ điểm qua những thông tin bảo mật rất đáng chú ý liên quan đến
+
+4
+00:00:12,284 --> 00:00:14,928
+Android, Django, Chrome, iOS và PyPI.
+
+5
+00:00:15,278 --> 00:00:19,828
+[Lan] Chào Minh và chào các bạn. Đầu tiên là thông tin từ Google.
+
+6
+00:00:19,828 --> 00:00:25,766
+Họ đã phát hành bản cập nhật Android 17 QPR2 để khắc phục 85 lỗ hổng bảo mật.
+
+7
+00:00:25,766 --> 00:00:32,167
+Trong đó có các lỗi ở bộ giải mã video và IMS có thể cho phép thực thi mã từ xa RCE
+
+8
+00:00:32,167 --> 00:00:34,790
+mà không cần người dùng tương tác.
+
+9
+00:00:35,140 --> 00:00:41,308
+[Minh] Đúng vậy, thiết bị sẽ được an toàn nếu cài bản vá từ 2026-12-01 trở đi.
+
+10
+00:00:41,308 --> 00:00:46,608
+Tiếp theo là một lỗ hổng nghiêm trọng ở khuôn mẫu web Django,
+
+11
+00:00:46,608 --> 00:00:52,516
+được gọi là Django4Shell với mã CVE-2026-124827 và điểm CVSS là 9.0.
+
+12
+00:00:52,866 --> 00:00:58,241
+[Lan] Lỗ hổng Django4Shell này liên quan đến việc xác thực biểu mẫu GeoDjango,
+
+13
+00:00:58,241 --> 00:01:01,227
+xuất phát từ một bản vá chưa hoàn chỉnh.
+
+14
+00:01:01,227 --> 00:01:04,661
+Dự án Django đã phát hành các phiên bản 6.1.4,
+
+15
+00:01:04,661 --> 00:01:08,394
+6.0.11 và 5.2.20 để khắc phục tổng cộng 7 lỗ hổng.
+
+16
+00:01:08,744 --> 00:01:11,080
+[Minh] Chuyển sang trình duyệt Chrome,
+
+17
+00:01:11,080 --> 00:01:15,149
+phiên bản Chrome 158 vừa ra mắt đã vá tới 229 lỗ hổng.
+
+18
+00:01:15,149 --> 00:01:19,595
+Phổ biến nhất là lỗi Use-after-free với 101 lỗi được xử lý,
+
+19
+00:01:19,595 --> 00:01:23,288
+bao gồm 14 lỗi được xếp loại cực kỳ nghiêm trọng.
+
+20
+00:01:23,638 --> 00:01:25,333
+[Lan] Còn đối với người dùng iPhone,
+
+21
+00:01:25,333 --> 00:01:29,852
+WhatsApp đã bắt đầu tự động đăng xuất các tài khoản có dấu hiệu bị xâm nhập trên
+
+22
+00:01:29,852 --> 00:01:30,812
+phiên bản iOS cũ.
+
+23
+00:01:30,812 --> 00:01:35,500
+Lý do là người dùng có thể bị tấn công chỉ bằng cách truy cập một trang web độc hại
+
+24
+00:01:35,500 --> 00:01:38,494
+mà không cần tải ứng dụng hay nhấp thêm thao tác nào.
+
+25
+00:01:38,844 --> 00:01:41,914
+[Minh] Để đăng nhập lại, họ bắt buộc phải cập nhật iOS.
+
+26
+00:01:41,914 --> 00:01:46,008
+Cuối cùng là thông tin về chiến dịch mã độc DevGating trên PyPI.
+
+27
+00:01:46,008 --> 00:01:51,253
+Mã độc này khéo léo giấu tải lượng độc hại cho đến khi chính các phụ thuộc của lập
+
+28
+00:01:51,253 --> 00:01:52,788
+trình viên kích hoạt nó.
+
+29
+00:01:53,138 --> 00:01:55,874
+[Lan] Những sự cố trên cho thấy việc cập nhật hệ điều hành,
+
+30
+00:01:55,874 --> 00:02:00,158
+trình duyệt cũng như kiểm tra kỹ thư viện phụ thuộc là cực kỳ quan trọng đối với cả
+
+31
+00:02:00,158 --> 00:02:02,378
+người dùng lẫn các nhà phát triển phần mềm.

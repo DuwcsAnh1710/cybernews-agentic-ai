@@ -1,0 +1,81 @@
+{
+  "run_id": "run-20261202T182913Z-c764b019",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "9d4e2a296b477b3d",
+        "source_name": "The Hacker News",
+        "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+        "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+        "published_at": "2026-12-02T15:30:43Z",
+        "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
+        "fetched_at": "2026-12-02T18:29:11.193574Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Google vừa khắc phục 85 lỗ hổng trên Android 17 QPR2, trong đó có các lỗi nghiêm trọng cho phép thực thi mã từ xa mà không cần sự tương tác của người dùng."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "1cb738e4608141f5",
+        "source_name": "The Hacker News",
+        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+        "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+        "published_at": "2026-12-02T13:30:23Z",
+        "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+        "fetched_at": "2026-12-02T18:29:11.193574Z",
+        "topics_matched": [
+          "cybersecurity",
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Các bản cập nhật mới của Django đã sửa 7 lỗ hổng an ninh, bao gồm lỗ hổng nghiêm trọng Django4Shell có thể cho phép tấn công thực thi mã từ xa."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "db296adce8b1e43e",
+        "source_name": "SecurityWeek",
+        "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+        "url": "https://securityweek.com/chrome-158-update-patches-229-vulnerabilities",
+        "published_at": "2026-12-02T13:59:24Z",
+        "summary": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-02T18:29:11.411759Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Google phát hành bản cập nhật Chrome 158 vá 229 lỗ hổng bảo mật, bao gồm 14 lỗ hổng ở mức độ nghiêm trọng."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "8de3e8e035e2eef9",
+        "source_name": "Help Net Security",
+        "title": "WhatsApp starts logging out iPhone users on older iOS versions",
+        "url": "https://helpnetsecurity.com/2026/12/02/whatsapp-ios-update-iphone-malware",
+        "published_at": "2026-12-02T14:42:58Z",
+        "summary": "Opening an infected website is enough to compromise an iPhone running an older version of iOS, with no app download or extra click needed, WhatsApp warned. The Meta-owned service says it is taking “immediate steps” to protect users. Accounts that show signs of compromise are logged out, and their owners have to update iOS before they can sign back in, while people on vulnerable versions of the operating system are starting to see a warning … More → The post WhatsApp starts logging out iPhone users on older iOS versions appeared first on Help Net Security .",
+        "fetched_at": "2026-12-02T18:29:11.634953Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "WhatsApp tiến hành đăng xuất các tài khoản có dấu hiệu bị xâm nhập trên các phiên bản iOS cũ do nguy cơ lây nhiễm mã độc chỉ bằng việc truy cập trang web độc hại."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "dace43e21428f83c",
+        "source_name": "Infosecurity Magazine",
+        "title": "DevGating PyPI Malware Hides Until it Reaches Developers",
+        "url": "https://infosecurity-magazine.com/news/devgating-pypi-malware-devs",
+        "published_at": "2026-12-02T16:00:00Z",
+        "summary": "PyPI malware campaign hides its payload until a developer's own dependencies unlock it",
+        "fetched_at": "2026-12-02T18:29:11.551893Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Chiến dịch mã độc trên PyPI che giấu tải độc cho đến khi được kích hoạt bởi chính các phụ thuộc mã nguồn của lập trình viên."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=1"
+}
