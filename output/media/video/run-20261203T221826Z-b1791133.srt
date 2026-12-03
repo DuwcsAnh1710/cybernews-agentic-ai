@@ -1,0 +1,91 @@
+1
+00:00:00,300 --> 00:00:01,641
+Minh: Chào mừng các bạn đến với bản
+
+2
+00:00:01,641 --> 00:00:02,780
+tin an ninh mạng hôm nay!
+
+3
+00:00:03,850 --> 00:00:04,330
+Tôi là Minh,
+
+4
+00:00:04,640 --> 00:00:06,419
+và hôm nay chúng ta sẽ cùng
+
+5
+00:00:06,419 --> 00:00:08,241
+cô bạn đồng hành Lan cập nhật
+
+6
+00:00:08,241 --> 00:00:10,083
+những tin tức bảo mật rất đáng
+
+7
+00:00:10,083 --> 00:00:11,650
+chú ý liên quan đến Linux,
+
+8
+00:00:12,050 --> 00:00:13,730
+Django, TeamCity, CODESYS và Foxconn.
+
+9
+00:00:15,036 --> 00:00:16,719
+Lan: Chào Minh và chào tất cả mọi
+
+10
+00:00:16,719 --> 00:00:18,396
+người! Đầu tiên,
+
+11
+00:00:18,726 --> 00:00:20,838
+chúng ta phải nói đến một lỗ
+
+12
+00:00:20,838 --> 00:00:23,148
+hổng cực kỳ nghiêm trọng trong Linux
+
+13
+00:00:23,148 --> 00:00:25,421
+kernel kéo dài suốt 21 năm qua,
+
+14
+00:00:25,601 --> 00:00:26,966
+mã hiệu CVE-2026-139281.
+
+15
+00:00:27,916 --> 00:00:29,957
+Lỗ hổng này nằm ở tính năng
+
+16
+00:00:29,957 --> 00:00:31,266
+Netfilter connection tracking.
+
+17
+00:00:32,552 --> 00:00:34,528
+Lan: Một thông tin đáng lo ngại nữa
+
+18
+00:00:34,528 --> 00:00:36,661
+là framework Django vừa phát hành bản
+
+19
+00:00:36,661 --> 00:00:38,852
+vá cho lỗ hổng 'Django4Shell' dẫn đến
+
+20
+00:00:38,852 --> 00:00:40,442
+thực thi mã từ xa (RCE).
+
+21
+00:00:41,582 --> 00:00:43,304
+Mã khai thác thực nghiệm (PoC) hiện
+
+22
+00:00:43,304 --> 00:00:45,046
+đã công khai nên người dùng Django
+
+23
+00:00:45,046 --> 00:00:46,462
+cần cập nhật ngay lập tức.

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "style": "hallmark-gouache",
+  "beats": {
+    "seg00_b1": {
+      "file": "seg00_b1.jpg",
+      "prompt": "a cutaway drawing of a computer as a layered building, the deepest foundation floor highlighted in vermilion; in the background, a crack running through a stone wall, a small figure inspecting it with a lantern. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a cutaway drawing of a computer as a layered building, the deepest foundation floor highlighted in vermilion; in the background, a crack running through a stone wall, a small figure inspecting it with a lantern",
+      "text": "Chào mừng các bạn đến với bản tin an ninh mạng hôm nay!",
+      "text_hash": "511167c337b1",
+      "provider": "pollinations"
+    },
+    "seg03_b2": {
+      "file": "seg03_b2.jpg",
+      "prompt": "a typewriter connected by thread to a small mechanical brass robot, papers with redacted lines; in the background, a craftsman carefully stitching a patch onto a worn canvas shaped like a shield. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a typewriter connected by thread to a small mechanical brass robot, papers with redacted lines; in the background, a craftsman carefully stitching a patch onto a worn canvas shaped like a shield",
+      "text": "Mã khai thác thực nghiệm (PoC) hiện đã công khai nên người dùng Django cần cập nhật ngay lập tức.",
+      "text_hash": "37f2324339bb",
+      "provider": "pollinations"
+    }
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "run_id": "run-20261203T221826Z-b1791133",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: Lỗ hổng nghiêm trọng trong Linux Kernel, Django, TeamCity và CODESYS",
+    "intro": "Bản tin an toàn thông tin hôm nay cập nhật các lỗ hổng an ninh mạng nghiêm trọng ảnh hưởng đến hệ thống Linux, framework Django, máy chủ CI/CD TeamCity và thiết bị điều khiển công nghiệp CODESYS. Bên cạnh đó là sự cố lộ tin tức dữ liệu liên quan đến doanh nghiệp sản xuất Foxconn.",
+    "sections": [
+      {
+        "heading": "Lỗ hổng 21 năm trong Linux Kernel cho phép vượt qua tường lửa IPv6",
+        "body": {
+          "text": "Một lỗ hổng nghiêm trọng tồn tại 21 năm trong tính năng theo dõi kết nối Netfilter của Linux Kernel vừa được phát hiện. Mã lỗi CVE-2026-139281 với điểm số 9.1/10 cho phép kẻ tấn công từ xa gửi gói tin IPv6 tinh chỉnh để vượt qua các quy tắc tường lửa stateful (tường lửa kiểm soát trạng thái kết nối). Lỗ hổng này không yêu cầu xác thực hay sự tương tác của người dùng, phát sinh khi lưu lượng IPv6 bị phân đoạn truyền tới nhân bị ảnh hưởng.",
+          "cited_article_ids": [
+            "dcfb10888b4cb3bf"
+          ]
+        }
+      },
+      {
+        "heading": "Django phát hành bản vá khẩn cấp cho lỗ hổng 'Django4Shell' dẫn đến RCE",
+        "body": {
+          "text": "Dự án Django đã phát hành bản vá cho lỗ hổng nghiêm trọng mang tên 'Django4Shell', có thể dẫn đến việc thực thi mã từ xa (RCE - Remote Code Execution). Các chuyên gia an ninh mạng khuyến cáo người dùng cập nhật lập tức do thông tin chi tiết về khai thác PoC (Proof-of-Concept - bằng chứng khai thác khái niệm) đã được công khai rộng rãi.",
+          "cited_article_ids": [
+            "c75b8ab9c7df89bd"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng nghiêm trọng trong JetBrains TeamCity cho phép giả mạo build agent",
+        "body": {
+          "text": "JetBrains đã sửa lỗ hổng qua mặt xác thực (authentication bypass) mang mã hiệu CVE-2026-136858 trên TeamCity On-Premises. Kẻ tấn công chưa xác thực có thể giả mạo các build agent (thành phần thực thi tiến trình đóng gói) hợp lệ, từ đó chặn các phiên build, đánh cắp bí mật và can thiệp vào kết quả cũng như artifact trong hệ thống CI/CD.",
+          "cited_article_ids": [
+            "6487541c5e388073"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng CODESYS cho phép chiếm quyền kiểm soát bộ điều khiển công nghiệp",
+        "body": {
+          "text": "Lỗ hổng nghiêm trọng trong phần mềm CODESYS Control cho phép kẻ tấn công thực thi mã trên bộ điều khiển PLC (Programmable Logic Controller) mà không cần mật khẩu hay tương tác người dùng. Điều kiện duy nhất là có kết nối mạng tới dịch vụ trực tuyến của bộ điều khiển. Hiện 13 trong số 26 sản phẩm bị ảnh hưởng đã có bản vá.",
+          "cited_article_ids": [
+            "5aaea9ffd02216e8"
+          ]
+        }
+      },
+      {
+        "heading": "Foxconn xác nhận máy chủ bị xâm nhập và đối mặt với tống tiền 15 triệu USD",
+        "body": {
+          "text": "Foxconn đã xác nhận sự cố xâm nhập máy chủ sau khi nhóm mã độc tống tiền (ransomware) WhiteArmor tuyên bố đánh cắp các bản ghi dữ liệu tuyển dụng và thông tin nhân viên của công ty. Nhóm này hiện đang đe dọa và tống tiền Foxconn với khoản tiền lên tới 15 triệu USD.",
+          "cited_article_ids": [
+            "70caf2feb2007e13"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Từ Lỗ Hổng 21 Năm Trong Linux Đến Các Vụ Tấn Công Doanh Nghiệp",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng hôm nay! Tôi là Minh, và hôm nay chúng ta sẽ cùng cô bạn đồng hành Lan cập nhật những tin tức bảo mật rất đáng chú ý liên quan đến Linux, Django, TeamCity, CODESYS và Foxconn.",
+          "cited_article_ids": [
+            "dcfb10888b4cb3bf",
+            "c75b8ab9c7df89bd",
+            "6487541c5e388073",
+            "5aaea9ffd02216e8",
+            "70caf2feb2007e13"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào tất cả mọi người! Đầu tiên, chúng ta phải nói đến một lỗ hổng cực kỳ nghiêm trọng trong Linux kernel kéo dài suốt 21 năm qua, mã hiệu CVE-2026-139281. Lỗ hổng này nằm ở tính năng Netfilter connection tracking.",
+          "cited_article_ids": [
+            "dcfb10888b4cb3bf"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy Lan. Lỗ hổng này nhận điểm đánh giá 9.1 từ Red Hat. Nó cho phép kẻ tấn công từ xa gửi các gói tin IPv6 bị phân mảnh (fragmented IPv6 traffic) để vượt qua các quy tắc tường lửa stateful, từ đó truy cập các dịch vụ đáng lẽ bị chặn mà không cần tài khoản hay sự tương tác của người dùng.",
+          "cited_article_ids": [
+            "dcfb10888b4cb3bf"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Một thông tin đáng lo ngại nữa là framework Django vừa phát hành bản vá cho lỗ hổng 'Django4Shell' dẫn đến thực thi mã từ xa (RCE). Mã khai thác thực nghiệm (PoC) hiện đã công khai nên người dùng Django cần cập nhật ngay lập tức.",
+          "cited_article_ids": [
+            "c75b8ab9c7df89bd"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Không chỉ các ứng dụng web, hệ thống CI/CD cũng đang bị đe dọa. JetBrains vừa vá lỗ hổng CVE-2026-136858 trong TeamCity On-Premises. Lỗ hổng bypass xác thực này cho phép kẻ tấn công không cần đăng nhập giả dạng thành các build agent hợp lệ.",
+          "cited_article_ids": [
+            "6487541c5e388073"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Nếu khai thác thành công, chúng có thể chặn các bản build, lấy cắp thông tin bí mật (secrets), cũng như thay đổi kết quả và sản phẩm của quá trình build. Thật sự rất nguy hiểm cho quy trình CI/CD của các doanh nghiệp.",
+          "cited_article_ids": [
+            "6487541c5e388073"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Trong lĩnh vực công nghiệp, phần mềm CODESYS Control dùng trong các bộ điều khiển lập trình (PLC) cũng gặp lỗ hổng nghiêm trọng. Kẻ tấn công chỉ cần có kết nối mạng tới dịch vụ online của bộ điều khiển là có thể chiếm quyền kiểm soát và chạy mã mà không cần mật khẩu hay tương tác người dùng.",
+          "cited_article_ids": [
+            "5aaea9ffd02216e8"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Hiện tại đã có phiên bản sửa lỗi cho 13 trên tổng số 26 sản phẩm bị ảnh hưởng. Các quản trị viên hệ thống ICS/OT nên kiểm tra thiết bị của mình ngay.",
+          "cited_article_ids": [
+            "5aaea9ffd02216e8"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Cuối cùng là tin tức về tập đoàn Foxconn. Foxconn đã xác nhận một máy chủ bị hack trong bối cảnh vụ tống tiền 15 triệu đô la. Nhóm mã độc tống tiền WhiteArmor tuyên bố đã đánh cắp hồ sơ tuyển dụng và nhân viên của công ty này.",
+          "cited_article_ids": [
+            "70caf2feb2007e13"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Những sự cố này nhắc nhở chúng ta luôn phải chủ động vá lỗ hổng và bảo vệ dữ liệu. Cảm ơn các bạn đã theo dõi bản tin hôm nay!",
+          "cited_article_ids": [
+            "dcfb10888b4cb3bf",
+            "c75b8ab9c7df89bd",
+            "6487541c5e388073",
+            "5aaea9ffd02216e8",
+            "70caf2feb2007e13"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo Nóng: 5 Lỗ Hổng Bảo Mật Nổi Bật Tấn Công Hệ Thống",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "Cảnh báo an ninh mạng hot nhất!",
+        "narration": {
+          "text": "Điểm qua 5 tin tức an ninh mạng nóng hổi nhất mà bạn không thể bỏ qua!",
+          "cited_article_ids": [
+            "dcfb10888b4cb3bf",
+            "c75b8ab9c7df89bd",
+            "6487541c5e388073",
+            "5aaea9ffd02216e8",
+            "70caf2feb2007e13"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Linux kernel gặp lỗi 21 năm",
+        "narration": {
+          "text": "Lỗ hổng CVE-2026-139281 trong Linux kernel giúp kẻ tấn công dùng gói tin IPv6 vượt qua tường lửa dễ dàng.",
+          "cited_article_ids": [
+            "dcfb10888b4cb3bf"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Cập nhật gấp cho Django",
+        "narration": {
+          "text": "Django khẩn cấp vá lỗ hổng Django4Shell gây RCE khi mã khai thác PoC đã bị rò rỉ.",
+          "cited_article_ids": [
+            "c75b8ab9c7df89bd"
+          ]
+        },
+        "duration_sec": 10.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "TeamCity dính lỗi mạo danh",
+        "narration": {
+          "text": "JetBrains sửa lỗi CVE-2026-136858 trên TeamCity On-Premises, ngăn kẻ tấn công giả mạo build agent để lấy cắp dữ liệu.",
+          "cited_article_ids": [
+            "6487541c5e388073"
+          ]
+        },
+        "duration_sec": 13.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Lỗ hổng nghiêm trọng CODESYS",
+        "narration": {
+          "text": "Phần mềm CODESYS Control bị lỗi nghiêm trọng cho phép chiếm quyền bộ điều khiển PLC qua mạng mà không cần mật khẩu.",
+          "cited_article_ids": [
+            "5aaea9ffd02216e8"
+          ]
+        },
+        "duration_sec": 13.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Foxconn bị đòi tiền chuộc 15M$",
+        "narration": {
+          "text": "Foxconn xác nhận máy chủ bị tấn công, nhóm ransomware WhiteArmor tống tiền 15 triệu USD sau khi trộm dữ liệu nhân viên.",
+          "cited_article_ids": [
+            "70caf2feb2007e13"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "Hãy nâng cấp hệ thống ngay!",
+        "narration": {
+          "text": "Hãy kiểm tra và cập nhật bản vá ngay hôm nay để bảo vệ hệ thống của bạn!",
+          "cited_article_ids": [
+            "dcfb10888b4cb3bf",
+            "c75b8ab9c7df89bd",
+            "6487541c5e388073",
+            "5aaea9ffd02216e8",
+            "70caf2feb2007e13"
+          ]
+        },
+        "duration_sec": 7.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "🔴 ĐIỂM TIN AN NINH MẠNG NỔI BẬT\n\n1. Lỗ hổng 21 năm trong Linux Kernel (CVE-2026-139281) cho phép kẻ tấn công vượt tường lửa IPv6 mà không cần xác thực.\n2. Django cập nhật bản vá lỗ hổng 'Django4Shell' gây nguy cơ thực thi mã từ xa (RCE).\n3. Lỗ hổng CVE-2026-136858 trên JetBrains TeamCity cho phép giả mạo build agent và lấy cắp dữ liệu bí mật.\n4. CODESYS Control dính lỗi nghiêm trọng cho phép chiếm quyền kiểm soát PLC không cần mật khẩu.\n5. Foxconn bị nhóm ransomware WhiteArmor xâm nhập máy chủ và tống tiền 15 triệu USD.\n\nChi tiết xem tại bản tin!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#LinuxKernel",
+        "#Django4Shell",
+        "#TeamCity",
+        "#Foxconn"
+      ],
+      "cited_article_ids": [
+        "dcfb10888b4cb3bf",
+        "c75b8ab9c7df89bd",
+        "6487541c5e388073",
+        "5aaea9ffd02216e8",
+        "70caf2feb2007e13"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Cập nhật những tin tức an toàn thông tin mới nhất hôm nay:\n- Lỗ hổng Linux Kernel CVE-2026-139281 tồn tại 21 năm cho phép vượt qua quy tắc tường lửa qua gói tin IPv6.\n- Khẩn cấp cập nhật Django để vá lỗ hổng 'Django4Shell' dẫn đến RCE sau khi mã khai thác PoC bị rò rỉ.\n- JetBrains vá lỗi CVE-2026-136858 trong TeamCity On-Premises ngăn chặn việc giả mạo build agent.\n- Lỗ hổng trong CODESYS Control cho phép truy cập trái phép thiết bị PLC điều khiển công nghiệp mà không cần mật khẩu.\n- Foxconn xác nhận sự cố tấn công máy chủ sau khi nhóm WhiteArmor tống tiền 15 triệu USD.",
+      "hashtags": [
+        "#TinTucAnNinhMang",
+        "#BaoMat",
+        "#Linux",
+        "#CODESYS",
+        "#Ransomware"
+      ],
+      "cited_article_ids": [
+        "dcfb10888b4cb3bf",
+        "c75b8ab9c7df89bd",
+        "6487541c5e388073",
+        "5aaea9ffd02216e8",
+        "70caf2feb2007e13"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cảnh báo lỗ hổng Linux 21 năm, lỗi nghiêm trọng Django4Shell, TeamCity dính lỗi lộ bí mật và Foxconn bị tống tiền 15 triệu USD! Cập nhật ngay bản vá hệ thống của bạn.",
+      "hashtags": [
+        "#anninhmang",
+        "#baomat",
+        "#techtok",
+        "#tintuc"
+      ],
+      "cited_article_ids": [
+        "dcfb10888b4cb3bf",
+        "c75b8ab9c7df89bd",
+        "6487541c5e388073",
+        "70caf2feb2007e13"
+      ]
+    }
+  ]
+}

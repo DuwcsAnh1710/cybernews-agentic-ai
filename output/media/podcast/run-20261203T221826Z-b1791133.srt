@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:04,510
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng hôm nay! Tôi là Minh,
+
+2
+00:00:04,510 --> 00:00:10,015
+và hôm nay chúng ta sẽ cùng cô bạn đồng hành Lan cập nhật những tin tức bảo mật rất
+
+3
+00:00:10,015 --> 00:00:14,592
+đáng chú ý liên quan đến Linux, Django, TeamCity, CODESYS và Foxconn.
+
+4
+00:00:14,942 --> 00:00:18,409
+[Lan] Chào Minh và chào tất cả mọi người! Đầu tiên,
+
+5
+00:00:18,409 --> 00:00:24,572
+chúng ta phải nói đến một lỗ hổng cực kỳ nghiêm trọng trong Linux kernel kéo dài
+
+6
+00:00:24,572 --> 00:00:27,730
+suốt 21 năm qua, mã hiệu CVE-2026-139281.
+
+7
+00:00:27,730 --> 00:00:32,198
+Lỗ hổng này nằm ở tính năng Netfilter connection tracking.
+
+8
+00:00:32,548 --> 00:00:36,684
+[Minh] Đúng vậy Lan. Lỗ hổng này nhận điểm đánh giá 9.1 từ Red Hat.
+
+9
+00:00:36,684 --> 00:00:42,198
+Nó cho phép kẻ tấn công từ xa gửi các gói tin IPv6 bị phân mảnh (fragmented IPv6
+
+10
+00:00:42,198 --> 00:00:45,782
+traffic) để vượt qua các quy tắc tường lửa stateful,
+
+11
+00:00:45,782 --> 00:00:51,434
+từ đó truy cập các dịch vụ đáng lẽ bị chặn mà không cần tài khoản hay sự tương tác
+
+12
+00:00:51,434 --> 00:00:52,468
+của người dùng.
+
+13
+00:00:52,818 --> 00:00:58,300
+[Lan] Một thông tin đáng lo ngại nữa là framework Django vừa phát hành bản vá cho lỗ hổng
+
+14
+00:00:58,300 --> 00:01:01,404
+'Django4Shell' dẫn đến thực thi mã từ xa (RCE).
+
+15
+00:01:01,404 --> 00:01:06,886
+Mã khai thác thực nghiệm (PoC) hiện đã công khai nên người dùng Django cần cập nhật
+
+16
+00:01:06,886 --> 00:01:07,746
+ngay lập tức.
+
+17
+00:01:08,096 --> 00:01:12,932
+[Minh] Không chỉ các ứng dụng web, hệ thống CI/CD cũng đang bị đe dọa.
+
+18
+00:01:12,932 --> 00:01:18,152
+JetBrains vừa vá lỗ hổng CVE-2026-136858 trong TeamCity On-Premises.
+
+19
+00:01:18,152 --> 00:01:24,523
+Lỗ hổng bypass xác thực này cho phép kẻ tấn công không cần đăng nhập giả dạng thành
+
+20
+00:01:24,523 --> 00:01:26,288
+các build agent hợp lệ.
+
+21
+00:01:26,638 --> 00:01:30,138
+[Lan] Nếu khai thác thành công, chúng có thể chặn các bản build,
+
+22
+00:01:30,138 --> 00:01:32,250
+lấy cắp thông tin bí mật (secrets),
+
+23
+00:01:32,250 --> 00:01:35,750
+cũng như thay đổi kết quả và sản phẩm của quá trình build.
+
+24
+00:01:35,750 --> 00:01:39,550
+Thật sự rất nguy hiểm cho quy trình CI/CD của các doanh nghiệp.
+
+25
+00:01:39,900 --> 00:01:41,518
+[Minh] Trong lĩnh vực công nghiệp,
+
+26
+00:01:41,518 --> 00:01:46,371
+phần mềm CODESYS Control dùng trong các bộ điều khiển lập trình (PLC) cũng gặp lỗ
+
+27
+00:01:46,371 --> 00:01:47,449
+hổng nghiêm trọng.
+
+28
+00:01:47,449 --> 00:01:52,362
+Kẻ tấn công chỉ cần có kết nối mạng tới dịch vụ online của bộ điều khiển là có thể
+
+29
+00:01:52,362 --> 00:01:57,156
+chiếm quyền kiểm soát và chạy mã mà không cần mật khẩu hay tương tác người dùng.
+
+30
+00:01:57,506 --> 00:02:03,033
+[Lan] Hiện tại đã có phiên bản sửa lỗi cho 13 trên tổng số 26 sản phẩm bị ảnh hưởng.
+
+31
+00:02:03,033 --> 00:02:07,994
+Các quản trị viên hệ thống ICS/OT nên kiểm tra thiết bị của mình ngay.
+
+32
+00:02:08,344 --> 00:02:11,067
+[Minh] Cuối cùng là tin tức về tập đoàn Foxconn.
+
+33
+00:02:11,067 --> 00:02:16,578
+Foxconn đã xác nhận một máy chủ bị hack trong bối cảnh vụ tống tiền 15 triệu đô la.
+
+34
+00:02:16,578 --> 00:02:22,089
+Nhóm mã độc tống tiền WhiteArmor tuyên bố đã đánh cắp hồ sơ tuyển dụng và nhân viên
+
+35
+00:02:22,089 --> 00:02:23,152
+của công ty này.
+
+36
+00:02:23,502 --> 00:02:29,201
+[Lan] Những sự cố này nhắc nhở chúng ta luôn phải chủ động vá lỗ hổng và bảo vệ dữ liệu.
+
+37
+00:02:29,201 --> 00:02:32,190
+Cảm ơn các bạn đã theo dõi bản tin hôm nay!

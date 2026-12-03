@@ -1,0 +1,82 @@
+{
+  "run_id": "run-20261203T221826Z-b1791133",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "dcfb10888b4cb3bf",
+        "source_name": "The Hacker News",
+        "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+        "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+        "published_at": "2026-12-03T18:23:43Z",
+        "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
+        "fetched_at": "2026-12-03T22:18:23.360835Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng 21 năm tuổi trong Linux Kernel cho phép kẻ tấn công vượt qua các quy tắc tường lửa IPv6 mà không cần xác thực."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "c75b8ab9c7df89bd",
+        "source_name": "SecurityWeek",
+        "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+        "url": "https://securityweek.com/django-patches-django4shell-flaw-leading-to-rce",
+        "published_at": "2026-12-03T12:13:50Z",
+        "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-03T22:18:23.985679Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Django đã phát hành bản vá khẩn cấp cho lỗ hổng Django4Shell dẫn đến thực thi mã từ xa khi mã khai thác mã nguồn mở đã được công bố."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "6487541c5e388073",
+        "source_name": "Help Net Security",
+        "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+        "url": "https://helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed",
+        "published_at": "2026-12-03T14:44:24Z",
+        "summary": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with build results and artifacts, the company warned on Wednesday. About TeamCity TeamCity is JetBrains’ continuous integration and continuous delivery (CI/CD) server, i.e., the software that automatically builds, tests, packages and often deploys an organization’s code every time … More → The post Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-03T22:18:24.454098Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng trên JetBrains TeamCity cho phép kẻ tấn công giả dạng agent nhằm đánh cắp bí mật và can thiệp vào quá trình build."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "5aaea9ffd02216e8",
+        "source_name": "The Hacker News",
+        "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+        "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+        "published_at": "2026-12-03T17:43:10Z",
+        "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
+        "fetched_at": "2026-12-03T22:18:23.360835Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng trong phần mềm CODESYS cho phép kẻ tấn công chiếm quyền kiểm soát thiết bị điều khiển công nghiệp mà không cần mật khẩu."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "70caf2feb2007e13",
+        "source_name": "SecurityWeek",
+        "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+        "url": "https://securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt",
+        "published_at": "2026-12-03T16:51:28Z",
+        "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-03T22:18:23.985679Z",
+        "topics_matched": [
+          "ransomware"
+        ]
+      },
+      "relevance_reason": "Tập đoàn Foxconn xác nhận máy chủ bị truy cập trái phép sau khi nhóm mã độc tống tiền đòi 15 triệu USD."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}
