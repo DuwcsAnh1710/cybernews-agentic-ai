@@ -1,0 +1,57 @@
+{
+  "run_id": "run-20261205T012135Z-24aa42e0",
+  "passed": false,
+  "errors": [
+    {
+      "code": "E_NUMBER_UNSUPPORTED",
+      "severity": "error",
+      "path": "podcast.segments[5].line.text",
+      "message": "Number '12' not found in cited source text",
+      "evidence": "12"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "W_PODCAST_LENGTH",
+      "severity": "warning",
+      "path": "podcast.segments",
+      "message": "Total podcast words (395) outside target range [480, 720] (target 600 ± 20%)",
+      "evidence": "395 words (expected 480-720)"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[3].body.text",
+      "message": "Section body word count (58) outside allowed range [60, 120]",
+      "evidence": "58 words"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "podcast.segments[7].line.text",
+      "message": "Term 'TV' not found in cited source text and not allowlisted",
+      "evidence": "TV"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "captions[0].text",
+      "message": "Term 'NINH' not found in cited source text and not allowlisted",
+      "evidence": "NINH"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "captions[0].text",
+      "message": "Term 'cPanel/WHM/Plesk' not found in cited source text and not allowlisted",
+      "evidence": "cPanel/WHM/Plesk"
+    }
+  ],
+  "checks_run": [
+    "layer1_structural",
+    "layer2_source_consistency",
+    "layer3_llm_claim_review (skipped)"
+  ],
+  "llm_review": "skipped",
+  "scope_note": "Structural and source-consistency checks against RSS title/summary only. Facts are NOT independently verified."
+}

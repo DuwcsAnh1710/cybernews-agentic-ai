@@ -1,0 +1,82 @@
+{
+  "run_id": "run-20261205T012135Z-24aa42e0",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "04c8032cda51bb0a",
+        "source_name": "Help Net Security",
+        "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+        "url": "https://helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887",
+        "published_at": "2026-12-04T10:56:23Z",
+        "summary": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. … More → The post Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-05T01:21:34.214779Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Acronis cảnh báo lỗ hổng phân quyền nghiêm trọng CVE-2026-87887 trên plugin sao lưu dành cho cPanel, WHM và Plesk đang bị khai thác trong thực tế."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "e3bf0f96d2d79c87",
+        "source_name": "SecurityWeek",
+        "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+        "url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
+        "published_at": "2026-12-04T10:51:24Z",
+        "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-05T01:21:33.763025Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng CVE-2026-136858 trên JetBrains TeamCity bị kẻ tấn công khai thác chỉ một ngày sau khi được công bố."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "b8078afc3dc09366",
+        "source_name": "Infosecurity Magazine",
+        "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
+        "url": "https://infosecurity-magazine.com/news/releak-vulnerabilities-microsoft",
+        "published_at": "2026-12-04T14:10:00Z",
+        "summary": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed ‘ReLeak’",
+        "fetched_at": "2026-12-05T01:21:34.033944Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Phát hiện ba lỗ hổng zero-click mới trong Microsoft 365 Copilot cho phép truy cập và trích xuất dữ liệu trái phép."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "3b0e5d756d3b925d",
+        "source_name": "Infosecurity Magazine",
+        "title": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
+        "url": "https://infosecurity-magazine.com/news/woolworths-attack-personal",
+        "published_at": "2026-12-04T11:00:00Z",
+        "summary": "Woolworths Group disclosed a cyber incident on December 4, warning customers that personal details and rewards points balances may have been breached",
+        "fetched_at": "2026-12-05T01:21:34.033944Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Sự cố tấn công mạng tại Woolworths Group đã làm lộ thông tin cá nhân của 14 triệu khách hàng Úc."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "f4696e52cc9af841",
+        "source_name": "Help Net Security",
+        "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+        "url": "https://helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing",
+        "published_at": "2026-12-04T12:41:06Z",
+        "summary": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the “MH-” prefix followed by 16 uppercase hexadecimal characters. Source: Huntress Device code phishing abuses a Microsoft sign-in method meant for devices that can’t easily handle a password prompt, such as smart TVs and printers. … More → The post Hackers plant rogue devices in Microsoft Entra ID across 305 organizations appeared first on Help Net Security .",
+        "fetched_at": "2026-12-05T01:21:34.214779Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Chiến dịch tấn công lừa đảo mã thiết bị đã đăng ký trái phép hàng trăm thiết bị độc hại vào Microsoft Entra ID của 305 tổ chức."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}
