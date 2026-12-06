@@ -1,0 +1,86 @@
+{
+  "run_id": "run-20261206T041702Z-5399a584",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "c73bbbf48813a4cb",
+        "source_name": "The Hacker News",
+        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "published_at": "2026-12-05T11:04:59Z",
+        "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+        "fetched_at": "2026-12-06T04:17:00.419522Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Cơ quan An ninh Mạng Canada cảnh báo hacker đang khai thác tích cực các lỗ hổng bảo mật trong phần mềm Veeam và OpenEMR."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "161b9f91c0fec8d8",
+        "source_name": "The Hacker News",
+        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+        "published_at": "2026-12-05T05:51:09Z",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+        "fetched_at": "2026-12-06T04:17:00.419522Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "CISA bổ sung 3 lỗ hổng nghiêm trọng trong PingIDM và Microsoft Azure API Management vào danh sách cảnh báo bị khai thác thực tế."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "e3bf0f96d2d79c87",
+        "source_name": "SecurityWeek",
+        "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+        "url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
+        "published_at": "2026-12-04T10:51:24Z",
+        "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-06T04:17:00.961264Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng bảo mật trong JetBrains TeamCity bị kẻ tấn công khai thác chỉ sau một ngày được công bố."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "04c8032cda51bb0a",
+        "source_name": "Help Net Security",
+        "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+        "url": "https://helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887",
+        "published_at": "2026-12-04T10:56:23Z",
+        "summary": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. … More → The post Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-06T04:17:01.351959Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Hacker đang khai thác lỗ hổng ủy quyền trong plugin sao lưu Acronis dành cho cPanel, WHM và Plesk."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "b8078afc3dc09366",
+        "source_name": "Infosecurity Magazine",
+        "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
+        "url": "https://infosecurity-magazine.com/news/releak-vulnerabilities-microsoft",
+        "published_at": "2026-12-04T14:10:00Z",
+        "summary": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed ‘ReLeak’",
+        "fetched_at": "2026-12-06T04:17:01.190856Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Các nhà nghiên cứu phát hiện ba lỗ hổng zero-click mới trong Microsoft 365 Copilot cho phép rò rỉ dữ liệu."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}

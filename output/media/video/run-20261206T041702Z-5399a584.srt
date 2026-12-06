@@ -1,0 +1,83 @@
+1
+00:00:00,180 --> 00:00:01,880
+Lan: Chào anh Minh và chào các bạn.
+
+2
+00:00:02,800 --> 00:00:04,961
+Đầu tiên là tin tức từ Trung
+
+3
+00:00:04,961 --> 00:00:07,173
+tâm An ninh mạng Canada về các
+
+4
+00:00:07,173 --> 00:00:09,130
+lỗ hổng của Veeam và OpenEMR.
+
+5
+00:00:09,420 --> 00:00:12,244
+Trong đó, lỗ hổng CVE-2026-58072 với điểm
+
+6
+00:00:12,244 --> 00:00:14,885
+CVSS 9.0 ảnh hưởng đến Service Provider
+
+7
+00:00:14,885 --> 00:00:17,145
+Console của Veeam đã được vá vào
+
+8
+00:00:17,145 --> 00:00:19,646
+tháng August năm 2026 trong phiên bản
+
+9
+00:00:19,646 --> 00:00:22,490
+9.3.0.35057 nhưng đang bị khai thác thực
+
+10
+00:00:22,490 --> 00:00:24,860
+tế. Nó cho phép ghi file tùy
+
+11
+00:00:24,860 --> 00:00:26,740
+ý lên máy chủ quản lý.
+
+12
+00:00:28,076 --> 00:00:28,866
+Minh: Đúng vậy Lan.
+
+13
+00:00:29,976 --> 00:00:32,094
+Tiếp theo là thông báo từ CISA
+
+14
+00:00:32,094 --> 00:00:34,177
+khi họ bổ sung 3 lỗ hổng
+
+15
+00:00:34,177 --> 00:00:36,561
+ảnh hưởng tới Ping Identity PingIDM (trước
+
+16
+00:00:36,561 --> 00:00:39,139
+đây là ForgeRock Identity Management) và Microsoft
+
+17
+00:00:39,139 --> 00:00:41,426
+Azure API Management vào danh mục KEV.
+
+18
+00:00:42,496 --> 00:00:45,895
+Trong đó có lỗ hổng CVE-2026-80325 đạt
+
+19
+00:00:45,895 --> 00:00:48,887
+CVSS 9.3. Các cơ quan liên bang
+
+20
+00:00:48,887 --> 00:00:51,466
+có thời gian đến ngày December 7,
+
+21
+00:00:51,816 --> 00:00:53,666
+2026 để vá.

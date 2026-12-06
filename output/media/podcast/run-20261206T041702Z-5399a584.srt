@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:01,630
+[Minh] Xin chào các bạn nghe đài!
+
+2
+00:00:01,630 --> 00:00:05,642
+Chào mừng quay trở lại với bản tin an ninh mạng dành cho dân IT.
+
+3
+00:00:05,642 --> 00:00:10,782
+Hôm nay mình là Minh cùng với Lan sẽ tổng hợp những thông tin lỗ hổng bảo mật đáng
+
+4
+00:00:10,782 --> 00:00:12,600
+chú ý nhất vừa được cảnh báo.
+
+5
+00:00:12,950 --> 00:00:15,242
+[Lan] Chào anh Minh và chào các bạn.
+
+6
+00:00:15,242 --> 00:00:21,353
+Đầu tiên là tin tức từ Trung tâm An ninh mạng Canada về các lỗ hổng của Veeam và
+
+7
+00:00:21,353 --> 00:00:22,728
+OpenEMR. Trong đó,
+
+8
+00:00:22,728 --> 00:00:29,068
+lỗ hổng CVE-2026-58072 với điểm CVSS 9.0 ảnh hưởng đến Service Provider Console của
+
+9
+00:00:29,068 --> 00:00:35,485
+Veeam đã được vá vào tháng August năm 2026 trong phiên bản 9.3.0.35057 nhưng đang bị
+
+10
+00:00:35,485 --> 00:00:40,526
+khai thác thực tế. Nó cho phép ghi file tùy ý lên máy chủ quản lý.
+
+11
+00:00:40,876 --> 00:00:41,976
+[Minh] Đúng vậy Lan.
+
+12
+00:00:41,976 --> 00:00:49,002
+Tiếp theo là thông báo từ CISA khi họ bổ sung 3 lỗ hổng ảnh hưởng tới Ping Identity
+
+13
+00:00:49,002 --> 00:00:55,351
+PingIDM (trước đây là ForgeRock Identity Management) và Microsoft Azure API
+
+14
+00:00:55,351 --> 00:01:01,869
+Management vào danh mục KEV. Trong đó có lỗ hổng CVE-2026-80325 đạt CVSS 9.3.
+
+15
+00:01:01,869 --> 00:01:07,540
+Các cơ quan liên bang có thời gian đến ngày December 7, 2026 để vá.
+
+16
+00:01:07,890 --> 00:01:10,570
+[Lan] Tốc độ tấn công hiện nay cực kỳ nhanh.
+
+17
+00:01:10,570 --> 00:01:14,661
+Ví dụ như lỗ hổng CVE-2026-136858 trên JetBrains TeamCity,
+
+18
+00:01:14,661 --> 00:01:19,034
+kẻ tấn công đã khai thác chỉ một ngày sau khi nó được công bố!
+
+19
+00:01:19,034 --> 00:01:24,676
+Lỗ hổng này cho phép kẻ tấn công mạo danh một build agent và chặn các lượt build
+
+20
+00:01:24,676 --> 00:01:26,298
+được giao cho agent đó.
+
+21
+00:01:26,648 --> 00:01:32,532
+[Minh] Một lỗ hổng khác liên quan đến công cụ backup là CVE-2026-87887 trên các add-on
+
+22
+00:01:32,532 --> 00:01:37,522
+backup của Acronis dành cho cPanel, WebHost Manager (WHM) và Plesk.
+
+23
+00:01:37,522 --> 00:01:41,097
+Lỗi phân quyền không đúng này đạt điểm CVSS 7.5,
+
+24
+00:01:41,097 --> 00:01:47,130
+cho phép kẻ tấn công chưa xác thực truy cập từ xa vào thông tin nhạy cảm mà không
+
+25
+00:01:47,130 --> 00:01:48,992
+cần người dùng tương tác.
+
+26
+00:01:49,342 --> 00:01:54,456
+[Lan] Cuối cùng là nghiên cứu từ Cato Networks khi các nhà nghiên cứu phát hiện 3 lỗ hổng
+
+27
+00:01:54,456 --> 00:01:58,400
+zero-click mới trong Microsoft 365 Copilot với tên gọi 'ReLeak',
+
+28
+00:01:58,400 --> 00:02:00,310
+xuất hiện một năm sau EchoLeak.
+
+29
+00:02:00,660 --> 00:02:05,501
+[Minh] Những thông tin trên cho thấy việc cập nhật bản vá kịp thời là cực kỳ quan trọng đối
+
+30
+00:02:05,501 --> 00:02:07,287
+với các quản trị viên hệ thống.
+
+31
+00:02:07,287 --> 00:02:10,860
+Cảm ơn Lan và cảm ơn các bạn đã lắng nghe tập podcast hôm nay!
