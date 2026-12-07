@@ -1,0 +1,274 @@
+{
+  "run_id": "run-20261207T043529Z-8e6b84dc",
+  "language": "vi",
+  "digest": {
+    "title": "Bản tin An ninh mạng: Cảnh báo lỗ hổng đang bị khai thác và cập nhật công cụ bảo mật",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật các cảnh báo lỗ hổng bảo mật nghiêm trọng đang bị khai thác thực tế trên nhiều hệ thống lớn, cùng thông tin cập nhật công cụ và cảnh báo rủi ro về trí tuệ nhân tạo. Các thông tin quan trọng giúp nhà quản trị và chuyên gia CNTT chủ động ứng phó rủi ro.",
+    "sections": [
+      {
+        "heading": "Cảnh báo khai thác lỗ hổng trong Veeam và OpenEMR",
+        "body": {
+          "text": "Trung tâm An ninh mạng Canada (Canadian Centre for Cyber Security) đưa ra cảnh báo về hai lỗ hổng an ninh mạng ảnh hưởng đến Service Provider Console đang bị tấn công khai thác thực tế. Các lỗ hổng này đã được Veeam phát hành bản vá vào tháng August 2026 trong phiên bản 9.3.0.35057, bao gồm lỗ hổng CVE-2026-58072 với điểm CVSS 9.0 cho phép ghi tệp tùy ý (arbitrary file write) trên máy chủ quản lý.",
+          "cited_article_ids": [
+            "c73bbbf48813a4cb"
+          ]
+        }
+      },
+      {
+        "heading": "CISA bổ sung lỗ hổng PingIDM và Azure API Management vào danh mục KEV",
+        "body": {
+          "text": "Cơ quan An ninh mạng và Hạ tầng Mỹ (CISA) đã thêm ba lỗ hổng ảnh hưởng đến Ping Identity PingIDM (trước đây là ForgeRock Identity Management) và Microsoft Azure API Management vào danh mục lỗ hổng bị khai thác thực tế (KEV - Known Exploited Vulnerabilities). Các cơ quan liên bang được yêu cầu hoàn tất sửa lỗi trước ngày December 7, 2026. Lỗ hổng CVE-2026-80325 được ghi nhận đạt điểm CVSS 9.3.",
+          "cited_article_ids": [
+            "161b9f91c0fec8d8"
+          ]
+        }
+      },
+      {
+        "heading": "Tổng hợp tin tức: Vi phạm GitHub của SAP và rủi ro AI",
+        "body": {
+          "text": "Thông tin điểm tin tuần qua bao gồm sự việc SAP hạn chế chia sẻ thông tin về sự cố vi phạm môi trường GitHub. Ngoài ra, phỏng vấn với CISO thành phố Zurich, ông René Christian Gehlen, thảo luận về cách phân bổ ngân sách bảo mật dựa trên rủi ro (risk-based budgeting) cho các dịch vụ công cộng như cảnh sát, bệnh viện và giao thông, cùng kế hoạch thử nghiệm giải pháp thay thế mã nguồn mở cho Microsoft 365.",
+          "cited_article_ids": [
+            "771edd9caef1bae7"
+          ]
+        }
+      },
+      {
+        "heading": "Phát hành phiên bản ParrotOS 7.5 với nhiều cập nhật công cụ",
+        "body": {
+          "text": "Phiên bản ParrotOS 7.5 chính thức cập nhật các công cụ như Metasploit, Burp Suite và hệ thống quét GVM scanner stack. Bản cập nhật chuyển thiết lập kho lưu trữ APT sang tệp mới /etc/apt/sources.list.d/parrot.sources theo định dạng deb822, đồng thời sửa lỗi gói OpenVAS/GVM và thêm giao diện desktop Hyprland. Người dùng bản 7.4 có thể nâng cấp trực tiếp bằng lệnh sudo parrot-upgrade mà không cần cài đặt lại.",
+          "cited_article_ids": [
+            "ad4bfe4f4241f7b9"
+          ]
+        }
+      },
+      {
+        "heading": "Người đứng đầu cơ quan tình báo Anh cảnh báo về rủi ro từ AI",
+        "body": {
+          "text": "Lãnh đạo cơ quan tình báo Anh đã lên tiếng cảnh báo về những rủi ro thảm họa và sự gián đoạn mạng tiềm ẩn từ trí tuệ nhân tạo (AI). Bà kêu gọi các nhà phát triển AI nên mở cửa phòng thí nghiệm cũng như công nghệ của họ để phục vụ kiểm thử, đồng thời nhấn mạnh việc duy trì con người tham gia vào tất cả các quyết định quan trọng.",
+          "cited_article_ids": [
+            "aef9aea9c01b0651"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm tin An ninh mạng: Từ lỗ hổng Veeam, PingIDM đến cảnh báo Trí tuệ Nhân tạo",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin An ninh mạng dành cho dân IT. Tôi là Minh, và hôm nay chúng ta sẽ cùng Lan điểm qua những tin tức bảo mật nóng hổi nhất vừa qua.",
+          "cited_article_ids": [
+            "c73bbbf48813a4cb",
+            "161b9f91c0fec8d8",
+            "771edd9caef1bae7",
+            "ad4bfe4f4241f7b9",
+            "aef9aea9c01b0651"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào anh Minh và các bạn. Đầu tiên là cảnh báo từ Trung tâm An ninh mạng Canada về các cuộc tấn công đang khai thác lỗ hổng trong Service Provider Console của Veeam. Đặc biệt là lỗ hổng CVE-2026-58072 với điểm CVSS 9.0, cho phép ghi file tùy ý trên máy chủ quản lý. Veeam đã phát hành bản vá trong phiên bản 9.3.0.35057 rồi.",
+          "cited_article_ids": [
+            "c73bbbf48813a4cb"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy, ngoài ra Cơ quan An ninh mạng và Cơ sở hạ tầng Mỹ CISA cũng vừa đưa 3 lỗ hổng nghiêm trọng liên quan đến Ping Identity PingIDM và Microsoft Azure API Management vào danh mục KEV. Trong đó có lỗ hổng CVE-2026-80325 đạt điểm CVSS 9.3. CISA yêu cầu các cơ quan liên bang phải hoàn tất vá lỗi trước ngày December 7, 2026.",
+          "cited_article_ids": [
+            "161b9f91c0fec8d8"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Tiếp theo là tin tức tổng hợp tuần qua. Đáng chú ý là việc SAP giữ kín thông tin về vụ vi phạm môi trường GitHub của mình. Bài viết cũng chia sẻ phỏng vấn với CISO thành phố Zurich về việc ngân sách an ninh mạng được phân bổ ra sao và kế hoạch thử nghiệm giải pháp mã nguồn mở thay thế cho Microsoft 365.",
+          "cited_article_ids": [
+            "771edd9caef1bae7"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đối với các bạn làm về kiểm thử an ninh mạng, hệ điều hành ParrotOS đã ra mắt phiên bản 7.5. Bản cập nhật này nâng cấp Metasploit, Burp Suite và GVM scanner, sửa lỗi cài đặt OpenVAS/GVM trên Echo, đồng thời chuyển thiết lập APT repository sang định dạng deb822 tại đường dẫn /etc/apt/sources.list.d/parrot.sources. Người dùng bản 7.4 có thể nâng cấp trực tiếp bằng lệnh sudo parrot-upgrade.",
+          "cited_article_ids": [
+            "ad4bfe4f4241f7b9"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cuối cùng, Người đứng đầu cơ quan tình báo Anh đã đưa ra cảnh báo về những rủi ro thảm họa và gián đoạn mạng do AI gây ra. Bà kêu gọi các nhà phát triển mở cửa phòng thí nghiệm để kiểm thử và luôn giữ con người tham gia vào các quyết định quan trọng.",
+          "cited_article_ids": [
+            "aef9aea9c01b0651"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đó là những thông tin bảo mật quan trọng tuần này. Cảm ơn Lan và hẹn gặp lại các bạn trong số tiếp theo!",
+          "cited_article_ids": [
+            "c73bbbf48813a4cb",
+            "161b9f91c0fec8d8",
+            "771edd9caef1bae7",
+            "ad4bfe4f4241f7b9",
+            "aef9aea9c01b0651"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo Nóng: Lỗ Hổng Thực Tế & Rủi Ro AI",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO BẢO MẬT IT HOT NẤT",
+        "narration": {
+          "text": "Điểm qua những tin tức an toàn thông tin nóng nhất mà dân IT không thể bỏ qua!",
+          "cited_article_ids": [
+            "c73bbbf48813a4cb",
+            "161b9f91c0fec8d8",
+            "771edd9caef1bae7",
+            "ad4bfe4f4241f7b9",
+            "aef9aea9c01b0651"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Veeam bị khai thác lỗ hổng CVE-2026-58072",
+        "narration": {
+          "text": "Canada cảnh báo lỗ hổng CVE-2026-58072 điểm CVSS 9.0 trên Veeam đang bị khai thác thực tế.",
+          "cited_article_ids": [
+            "c73bbbf48813a4cb"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "CISA yêu cầu vá gấp PingIDM & Azure",
+        "narration": {
+          "text": "CISA thêm 3 lỗ hổng PingIDM và Azure API Management vào danh mục KEV, yêu cầu vá trước December 7, 2026.",
+          "cited_article_ids": [
+            "161b9f91c0fec8d8"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "SAP kín tiếng vụ lộ dữ liệu GitHub",
+        "narration": {
+          "text": "SAP giữ im lặng trước vụ vi phạm GitHub, trong khi Zurich lên kế hoạch thử nghiệm thay thế Microsoft 365.",
+          "cited_article_ids": [
+            "771edd9caef1bae7"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "ParrotOS 7.5 ra mắt cập nhật mới",
+        "narration": {
+          "text": "ParrotOS 7.5 cập nhật Metasploit, Burp Suite và chuyển cấu hình repository sang định dạng deb822.",
+          "cited_article_ids": [
+            "ad4bfe4f4241f7b9"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Cảnh báo rủi ro thảm họa từ AI",
+        "narration": {
+          "text": "Tình báo Anh cảnh báo nguy cơ từ AI, kêu gọi kiểm thử độc lập và duy trì sự kiểm soát của con người.",
+          "cited_article_ids": [
+            "aef9aea9c01b0651"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "CẬP NHẬT BẢN VÁ NGAY!",
+        "narration": {
+          "text": "Hãy kiểm tra hệ thống và cập nhật bản vá ngay hôm nay để bảo vệ hạ tầng của bạn!",
+          "cited_article_ids": [
+            "c73bbbf48813a4cb",
+            "161b9f91c0fec8d8",
+            "771edd9caef1bae7",
+            "ad4bfe4f4241f7b9",
+            "aef9aea9c01b0651"
+          ]
+        },
+        "duration_sec": 8.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Cập nhật tin tức an ninh mạng mới nhất:\n- CISA và Canada cảnh báo nhiều lỗ hổng nghiêm trọng trên Veeam, PingIDM và Azure API Management đang bị khai thác thực tế.\n- ParrotOS 7.5 phát hành bản cập nhật Metasploit, Burp Suite và giao diện Hyprland.\n- Cảnh báo từ cơ quan tình báo Anh về rủi ro thảm họa từ AI.\n\nXem chi tiết điểm tin để chủ động bảo mật hệ thống!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#Veeam",
+        "#ParrotOS",
+        "#CISA"
+      ],
+      "cited_article_ids": [
+        "c73bbbf48813a4cb",
+        "161b9f91c0fec8d8",
+        "ad4bfe4f4241f7b9",
+        "aef9aea9c01b0651"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Bản tin an ninh mạng cập nhật các sự kiện quan trọng:\n1. Cảnh báo lỗ hổng đang bị khai thác trên Veeam Service Provider Console (CVE-2026-58072).\n2. CISA bổ sung lỗ hổng PingIDM và Microsoft Azure API Management vào danh mục KEV (CVE-2026-80325).\n3. Tổng hợp vụ việc lộ trí môi trường GitHub của SAP và phỏng vấn CISO Zurich.\n4. ParrotOS 7.5 cập nhật Metasploit, Burp Suite và sửa lỗi gói GVM.\n5. Cảnh báo rủi ro an ninh từ trí tuệ nhân tạo AI từ cơ quan tình báo Anh.",
+      "hashtags": [
+        "#TinTucAnNinhMang",
+        "#Veeam",
+        "#Azure",
+        "#ParrotOS",
+        "#AI"
+      ],
+      "cited_article_ids": [
+        "c73bbbf48813a4cb",
+        "161b9f91c0fec8d8",
+        "771edd9caef1bae7",
+        "ad4bfe4f4241f7b9",
+        "aef9aea9c01b0651"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Điểm tin an ninh mạng: CISA cảnh báo lỗ hổng Azure API & PingIDM; Veeam bị tấn công; ParrotOS 7.5 cập nhật Metasploit và Burp Suite; Cảnh báo rủi ro AI từ tình báo Anh!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#BaoMat",
+        "#CyberSecurity",
+        "#ParrotOS"
+      ],
+      "cited_article_ids": [
+        "c73bbbf48813a4cb",
+        "161b9f91c0fec8d8",
+        "ad4bfe4f4241f7b9",
+        "aef9aea9c01b0651"
+      ]
+    }
+  ]
+}

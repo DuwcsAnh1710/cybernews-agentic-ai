@@ -1,0 +1,82 @@
+{
+  "run_id": "run-20261207T043529Z-8e6b84dc",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "c73bbbf48813a4cb",
+        "source_name": "The Hacker News",
+        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "published_at": "2026-12-05T11:04:59Z",
+        "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+        "fetched_at": "2026-12-07T04:35:27.350339Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Cơ quan An ninh Mạng Canada cảnh báo 10 lỗ hổng bảo mật trong Veeam và OpenEMR đang bị các tin tặc tích cực khai thác trong thực tế."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "161b9f91c0fec8d8",
+        "source_name": "The Hacker News",
+        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+        "published_at": "2026-12-05T05:51:09Z",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+        "fetched_at": "2026-12-07T04:35:27.350339Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "CISA bổ sung ba lỗ hổng nghiêm trọng trong PingIDM và Microsoft Azure API Management vào danh sách cảnh báo bị khai thác chủ động."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "771edd9caef1bae7",
+        "source_name": "Help Net Security",
+        "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
+        "url": "https://helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast",
+        "published_at": "2026-12-06T09:00:13Z",
+        "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Microsoft 365, … More → The post Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast appeared first on Help Net Security .",
+        "fetched_at": "2026-12-07T04:35:28.167461Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Điểm tin tuần về vụ lộ thông tin môi trường GitHub của SAP cùng các phỏng vấn chuyên sâu về an toàn thông tin doanh nghiệp."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "ad4bfe4f4241f7b9",
+        "source_name": "Help Net Security",
+        "title": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack",
+        "url": "https://helpnetsecurity.com/2026/12/07/parrotos-7-5-released",
+        "published_at": "2026-12-06T23:15:50Z",
+        "summary": "ParrotOS 7.5 moves the distribution’s APT repository settings into a new file, fixes OpenVAS/GVM packages that failed to install on Echo, and adds a tiling Hyprland desktop. Users on 7.4 can upgrade in place with sudo parrot-upgrade, without reinstalling. If you run a custom mirror, check your settings after upgrading. Parrot now writes its official sources to /etc/apt/sources.list.d/parrot.sources in deb822, a format that puts each setting in its own named field. The change applies to … More → The post ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack appeared first on Help Net Security .",
+        "fetched_at": "2026-12-07T04:35:28.167461Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Bản cập nhật ParrotOS 7.5 mang đến các nâng cấp cho công cụ Metasploit, Burp Suite và sửa lỗi cho trình quét GVM/OpenVAS."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "aef9aea9c01b0651",
+        "source_name": "SecurityWeek",
+        "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+        "url": "https://securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead",
+        "published_at": "2026-12-05T18:48:22Z",
+        "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-07T04:35:27.772156Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lãnh đạo cơ quan tình báo Anh cảnh báo về rủi ro thảm họa và gián đoạn an ninh mạng do sự phát triển của trí tuệ nhân tạo."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=10; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=4"
+}
