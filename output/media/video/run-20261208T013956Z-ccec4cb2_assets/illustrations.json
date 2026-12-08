@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "style": "hallmark-gouache",
+  "beats": {
+    "seg05_b2": {
+      "file": "seg05_b2.jpg",
+      "prompt": "a government bulletin board with pinned paper warning notices and a red ribbon, an analyst reading one closely; in the background, a typewriter connected by thread to a small mechanical brass robot, papers with redacted lines. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a government bulletin board with pinned paper warning notices and a red ribbon, an analyst reading one closely; in the background, a typewriter connected by thread to a small mechanical brass robot, papers with redacted lines",
+      "text": "Chuyển sang tin tức về điện toán đám mây, cơ quan CISA của Mỹ vừa thêm một lỗ hổng trong Azure API Management vào danh mục KEV.",
+      "text_hash": "2e2ecaa40222",
+      "provider": "pollinations"
+    }
+  }
+}

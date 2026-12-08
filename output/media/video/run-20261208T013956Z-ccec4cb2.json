@@ -1,0 +1,996 @@
+{
+  "run_id": "run-20261208T013956Z-ccec4cb2",
+  "video_title": "Cảnh Báo An Ninh Mạng Hàng Tuần",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "width": 1080,
+  "height": 1920,
+  "voice": "vi-VN-NamMinhNeural",
+  "audio_source": "podcast-sliced",
+  "aesthetic": "hallmark-editorial-v2",
+  "under_one_minute": true,
+  "total_duration_sec": 51.624,
+  "scene_count": 5,
+  "preview_only": false,
+  "scenes": [
+    {
+      "scene_no": 1,
+      "speaker": "Minh",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Lỗ hổng zero-day trên Exchange Server OWA đang bị khai thác",
+      "narration": "[Minh] Chào mừng các bạn đến với bản tin an ninh mạng tuần này. Tôi là Minh, và hôm nay chúng ta sẽ cùng điểm qua 5 sự cố an toàn thông tin đáng chú ý vừa được phát hiện.",
+      "duration_sec": 10.224,
+      "start_sec": 0.0,
+      "end_sec": 10.224,
+      "slide_image": "run-20261208T013956Z-ccec4cb2_scenes/scene_01.png",
+      "words": [
+        {
+          "w": "Chào",
+          "s": 0.31,
+          "e": 0.514
+        },
+        {
+          "w": "mừng",
+          "s": 0.514,
+          "e": 0.718
+        },
+        {
+          "w": "các",
+          "s": 0.718,
+          "e": 0.906
+        },
+        {
+          "w": "bạn",
+          "s": 0.906,
+          "e": 1.094
+        },
+        {
+          "w": "đến",
+          "s": 1.094,
+          "e": 1.283
+        },
+        {
+          "w": "với",
+          "s": 1.283,
+          "e": 1.471
+        },
+        {
+          "w": "bản",
+          "s": 1.471,
+          "e": 1.659
+        },
+        {
+          "w": "tin",
+          "s": 1.659,
+          "e": 1.847
+        },
+        {
+          "w": "an",
+          "s": 1.847,
+          "e": 2.02
+        },
+        {
+          "w": "ninh",
+          "s": 2.02,
+          "e": 2.224
+        },
+        {
+          "w": "mạng",
+          "s": 2.224,
+          "e": 2.428
+        },
+        {
+          "w": "tuần",
+          "s": 2.428,
+          "e": 2.632
+        },
+        {
+          "w": "này.",
+          "s": 2.632,
+          "e": 2.82
+        },
+        {
+          "w": "Tôi",
+          "s": 3.89,
+          "e": 4.047
+        },
+        {
+          "w": "là",
+          "s": 4.047,
+          "e": 4.19
+        },
+        {
+          "w": "Minh,",
+          "s": 4.19,
+          "e": 4.36
+        },
+        {
+          "w": "và",
+          "s": 4.68,
+          "e": 4.863
+        },
+        {
+          "w": "hôm",
+          "s": 4.863,
+          "e": 5.062
+        },
+        {
+          "w": "nay",
+          "s": 5.062,
+          "e": 5.261
+        },
+        {
+          "w": "chúng",
+          "s": 5.261,
+          "e": 5.493
+        },
+        {
+          "w": "ta",
+          "s": 5.493,
+          "e": 5.675
+        },
+        {
+          "w": "sẽ",
+          "s": 5.675,
+          "e": 5.858
+        },
+        {
+          "w": "cùng",
+          "s": 5.858,
+          "e": 6.074
+        },
+        {
+          "w": "điểm",
+          "s": 6.074,
+          "e": 6.289
+        },
+        {
+          "w": "qua",
+          "s": 6.289,
+          "e": 6.488
+        },
+        {
+          "w": "5",
+          "s": 6.488,
+          "e": 6.729
+        },
+        {
+          "w": "sự",
+          "s": 6.729,
+          "e": 6.912
+        },
+        {
+          "w": "cố",
+          "s": 6.912,
+          "e": 7.094
+        },
+        {
+          "w": "an",
+          "s": 7.094,
+          "e": 7.277
+        },
+        {
+          "w": "toàn",
+          "s": 7.277,
+          "e": 7.492
+        },
+        {
+          "w": "thông",
+          "s": 7.492,
+          "e": 7.724
+        },
+        {
+          "w": "tin",
+          "s": 7.724,
+          "e": 7.924
+        },
+        {
+          "w": "đáng",
+          "s": 7.924,
+          "e": 8.139
+        },
+        {
+          "w": "chú",
+          "s": 8.139,
+          "e": 8.338
+        },
+        {
+          "w": "ý",
+          "s": 8.338,
+          "e": 8.504
+        },
+        {
+          "w": "vừa",
+          "s": 8.504,
+          "e": 8.703
+        },
+        {
+          "w": "được",
+          "s": 8.703,
+          "e": 8.919
+        },
+        {
+          "w": "phát",
+          "s": 8.919,
+          "e": 9.134
+        },
+        {
+          "w": "hiện.",
+          "s": 9.134,
+          "e": 9.35
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 10.224,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 2,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Lỗ hổng zero-day trên Exchange Server OWA đang bị khai thác",
+      "narration": "[Lan] Chào Minh và chào quý khán giả. Đầu tiên là một cảnh báo cực kỳ quan trọng từ Microsoft dành cho các quản trị viên hệ thống Exchange Server on-premises.",
+      "duration_sec": 9.72,
+      "start_sec": 10.464,
+      "end_sec": 20.184,
+      "slide_image": "run-20261208T013956Z-ccec4cb2_scenes/scene_02.png",
+      "words": [
+        {
+          "w": "Chào",
+          "s": 0.18,
+          "e": 0.444
+        },
+        {
+          "w": "Minh",
+          "s": 0.444,
+          "e": 0.709
+        },
+        {
+          "w": "và",
+          "s": 0.709,
+          "e": 0.933
+        },
+        {
+          "w": "chào",
+          "s": 0.933,
+          "e": 1.197
+        },
+        {
+          "w": "quý",
+          "s": 1.197,
+          "e": 1.441
+        },
+        {
+          "w": "khán",
+          "s": 1.441,
+          "e": 1.706
+        },
+        {
+          "w": "giả.",
+          "s": 1.706,
+          "e": 1.95
+        },
+        {
+          "w": "Đầu",
+          "s": 2.89,
+          "e": 3.127
+        },
+        {
+          "w": "tiên",
+          "s": 3.127,
+          "e": 3.383
+        },
+        {
+          "w": "là",
+          "s": 3.383,
+          "e": 3.6
+        },
+        {
+          "w": "một",
+          "s": 3.6,
+          "e": 3.836
+        },
+        {
+          "w": "cảnh",
+          "s": 3.836,
+          "e": 4.093
+        },
+        {
+          "w": "báo",
+          "s": 4.093,
+          "e": 4.329
+        },
+        {
+          "w": "cực",
+          "s": 4.329,
+          "e": 4.566
+        },
+        {
+          "w": "kỳ",
+          "s": 4.566,
+          "e": 4.783
+        },
+        {
+          "w": "quan",
+          "s": 4.783,
+          "e": 5.039
+        },
+        {
+          "w": "trọng",
+          "s": 5.039,
+          "e": 5.315
+        },
+        {
+          "w": "từ",
+          "s": 5.315,
+          "e": 5.532
+        },
+        {
+          "w": "Microsoft",
+          "s": 5.532,
+          "e": 5.886
+        },
+        {
+          "w": "dành",
+          "s": 5.886,
+          "e": 6.142
+        },
+        {
+          "w": "cho",
+          "s": 6.142,
+          "e": 6.378
+        },
+        {
+          "w": "các",
+          "s": 6.378,
+          "e": 6.615
+        },
+        {
+          "w": "quản",
+          "s": 6.615,
+          "e": 6.871
+        },
+        {
+          "w": "trị",
+          "s": 6.871,
+          "e": 7.108
+        },
+        {
+          "w": "viên",
+          "s": 7.108,
+          "e": 7.364
+        },
+        {
+          "w": "hệ",
+          "s": 7.364,
+          "e": 7.581
+        },
+        {
+          "w": "thống",
+          "s": 7.581,
+          "e": 7.857
+        },
+        {
+          "w": "Exchange",
+          "s": 7.857,
+          "e": 8.191
+        },
+        {
+          "w": "Server",
+          "s": 8.191,
+          "e": 8.486
+        },
+        {
+          "w": "on-premises.",
+          "s": 8.486,
+          "e": 8.86
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 9.72,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 3,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "TeamViewer vá lỗ hổng nghiêm trọng CVSS 10.0 cho phép thực thi mã từ xa",
+      "narration": "[Lan] Thật nguy hiểm khi chưa có bản vá! Tiếp theo là thông tin từ TeamViewer. Họ vừa tung ra bản cập nhật bảo mật cho tất cả các nền tảng hỗ trợ nhằm khắc phục chuỗi lỗ hổng nghiêm trọng.",
+      "duration_sec": 11.664,
+      "start_sec": 20.424,
+      "end_sec": 32.088,
+      "slide_image": "run-20261208T013956Z-ccec4cb2_scenes/scene_03.png",
+      "words": [
+        {
+          "w": "Thật",
+          "s": 0.2,
+          "e": 0.44
+        },
+        {
+          "w": "nguy",
+          "s": 0.44,
+          "e": 0.68
+        },
+        {
+          "w": "hiểm",
+          "s": 0.68,
+          "e": 0.92
+        },
+        {
+          "w": "khi",
+          "s": 0.92,
+          "e": 1.142
+        },
+        {
+          "w": "chưa",
+          "s": 1.142,
+          "e": 1.382
+        },
+        {
+          "w": "có",
+          "s": 1.382,
+          "e": 1.585
+        },
+        {
+          "w": "bản",
+          "s": 1.585,
+          "e": 1.807
+        },
+        {
+          "w": "vá!",
+          "s": 1.807,
+          "e": 2.01
+        },
+        {
+          "w": "Tiếp",
+          "s": 2.98,
+          "e": 3.236
+        },
+        {
+          "w": "theo",
+          "s": 3.236,
+          "e": 3.492
+        },
+        {
+          "w": "là",
+          "s": 3.492,
+          "e": 3.708
+        },
+        {
+          "w": "thông",
+          "s": 3.708,
+          "e": 3.984
+        },
+        {
+          "w": "tin",
+          "s": 3.984,
+          "e": 4.22
+        },
+        {
+          "w": "từ",
+          "s": 4.22,
+          "e": 4.437
+        },
+        {
+          "w": "TeamViewer.",
+          "s": 4.437,
+          "e": 4.81
+        },
+        {
+          "w": "Họ",
+          "s": 5.78,
+          "e": 5.961
+        },
+        {
+          "w": "vừa",
+          "s": 5.961,
+          "e": 6.158
+        },
+        {
+          "w": "tung",
+          "s": 6.158,
+          "e": 6.372
+        },
+        {
+          "w": "ra",
+          "s": 6.372,
+          "e": 6.553
+        },
+        {
+          "w": "bản",
+          "s": 6.553,
+          "e": 6.75
+        },
+        {
+          "w": "cập",
+          "s": 6.75,
+          "e": 6.948
+        },
+        {
+          "w": "nhật",
+          "s": 6.948,
+          "e": 7.161
+        },
+        {
+          "w": "bảo",
+          "s": 7.161,
+          "e": 7.359
+        },
+        {
+          "w": "mật",
+          "s": 7.359,
+          "e": 7.556
+        },
+        {
+          "w": "cho",
+          "s": 7.556,
+          "e": 7.753
+        },
+        {
+          "w": "tất",
+          "s": 7.753,
+          "e": 7.951
+        },
+        {
+          "w": "cả",
+          "s": 7.951,
+          "e": 8.132
+        },
+        {
+          "w": "các",
+          "s": 8.132,
+          "e": 8.329
+        },
+        {
+          "w": "nền",
+          "s": 8.329,
+          "e": 8.526
+        },
+        {
+          "w": "tảng",
+          "s": 8.526,
+          "e": 8.74
+        },
+        {
+          "w": "hỗ",
+          "s": 8.74,
+          "e": 8.921
+        },
+        {
+          "w": "trợ",
+          "s": 8.921,
+          "e": 9.118
+        },
+        {
+          "w": "nhằm",
+          "s": 9.118,
+          "e": 9.332
+        },
+        {
+          "w": "khắc",
+          "s": 9.332,
+          "e": 9.545
+        },
+        {
+          "w": "phục",
+          "s": 9.545,
+          "e": 9.759
+        },
+        {
+          "w": "chuỗi",
+          "s": 9.759,
+          "e": 9.989
+        },
+        {
+          "w": "lỗ",
+          "s": 9.989,
+          "e": 10.17
+        },
+        {
+          "w": "hổng",
+          "s": 10.17,
+          "e": 10.384
+        },
+        {
+          "w": "nghiêm",
+          "s": 10.384,
+          "e": 10.63
+        },
+        {
+          "w": "trọng.",
+          "s": 10.63,
+          "e": 10.86
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 11.664,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 4,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "CISA bổ sung lỗ hổng Azure API Management bị khai thác vào danh mục KEV",
+      "narration": "[Lan] Mức điểm 10.0 cho thấy mức độ nguy hiểm tối đa, mọi người cần cập nhật ngay! Chuyển sang tin tức về điện toán đám mây, cơ quan CISA của Mỹ vừa thêm một lỗ hổng trong Azure API Management vào danh mục KEV.",
+      "duration_sec": 13.776,
+      "start_sec": 32.328,
+      "end_sec": 46.104,
+      "slide_image": "run-20261208T013956Z-ccec4cb2_scenes/scene_04.png",
+      "words": [
+        {
+          "w": "Mức",
+          "s": 0.23,
+          "e": 0.456
+        },
+        {
+          "w": "điểm",
+          "s": 0.456,
+          "e": 0.7
+        },
+        {
+          "w": "10.0",
+          "s": 0.7,
+          "e": 1.096
+        },
+        {
+          "w": "cho",
+          "s": 1.096,
+          "e": 1.321
+        },
+        {
+          "w": "thấy",
+          "s": 1.321,
+          "e": 1.566
+        },
+        {
+          "w": "mức",
+          "s": 1.566,
+          "e": 1.791
+        },
+        {
+          "w": "độ",
+          "s": 1.791,
+          "e": 1.998
+        },
+        {
+          "w": "nguy",
+          "s": 1.998,
+          "e": 2.243
+        },
+        {
+          "w": "hiểm",
+          "s": 2.243,
+          "e": 2.487
+        },
+        {
+          "w": "tối",
+          "s": 2.487,
+          "e": 2.713
+        },
+        {
+          "w": "đa,",
+          "s": 2.713,
+          "e": 2.92
+        },
+        {
+          "w": "mọi",
+          "s": 3.27,
+          "e": 3.474
+        },
+        {
+          "w": "người",
+          "s": 3.474,
+          "e": 3.711
+        },
+        {
+          "w": "cần",
+          "s": 3.711,
+          "e": 3.915
+        },
+        {
+          "w": "cập",
+          "s": 3.915,
+          "e": 4.119
+        },
+        {
+          "w": "nhật",
+          "s": 4.119,
+          "e": 4.339
+        },
+        {
+          "w": "ngay!",
+          "s": 4.339,
+          "e": 4.56
+        },
+        {
+          "w": "Chuyển",
+          "s": 5.52,
+          "e": 5.749
+        },
+        {
+          "w": "sang",
+          "s": 5.749,
+          "e": 5.948
+        },
+        {
+          "w": "tin",
+          "s": 5.948,
+          "e": 6.132
+        },
+        {
+          "w": "tức",
+          "s": 6.132,
+          "e": 6.316
+        },
+        {
+          "w": "về",
+          "s": 6.316,
+          "e": 6.484
+        },
+        {
+          "w": "điện",
+          "s": 6.484,
+          "e": 6.683
+        },
+        {
+          "w": "toán",
+          "s": 6.683,
+          "e": 6.882
+        },
+        {
+          "w": "đám",
+          "s": 6.882,
+          "e": 7.066
+        },
+        {
+          "w": "mây,",
+          "s": 7.066,
+          "e": 7.25
+        },
+        {
+          "w": "cơ",
+          "s": 7.63,
+          "e": 7.888
+        },
+        {
+          "w": "quan",
+          "s": 7.888,
+          "e": 8.192
+        },
+        {
+          "w": "CISA",
+          "s": 8.192,
+          "e": 8.496
+        },
+        {
+          "w": "của",
+          "s": 8.496,
+          "e": 8.777
+        },
+        {
+          "w": "Mỹ",
+          "s": 8.777,
+          "e": 9.035
+        },
+        {
+          "w": "vừa",
+          "s": 9.035,
+          "e": 9.316
+        },
+        {
+          "w": "thêm",
+          "s": 9.316,
+          "e": 9.62
+        },
+        {
+          "w": "một",
+          "s": 9.62,
+          "e": 9.901
+        },
+        {
+          "w": "lỗ",
+          "s": 9.901,
+          "e": 10.159
+        },
+        {
+          "w": "hổng",
+          "s": 10.159,
+          "e": 10.463
+        },
+        {
+          "w": "trong",
+          "s": 10.463,
+          "e": 10.791
+        },
+        {
+          "w": "Azure",
+          "s": 10.791,
+          "e": 11.118
+        },
+        {
+          "w": "API",
+          "s": 11.118,
+          "e": 11.399
+        },
+        {
+          "w": "Management",
+          "s": 11.399,
+          "e": 11.843
+        },
+        {
+          "w": "vào",
+          "s": 11.843,
+          "e": 12.124
+        },
+        {
+          "w": "danh",
+          "s": 12.124,
+          "e": 12.428
+        },
+        {
+          "w": "mục",
+          "s": 12.428,
+          "e": 12.709
+        },
+        {
+          "w": "KEV.",
+          "s": 12.709,
+          "e": 12.99
+        }
+      ],
+      "illustrations": [
+        {
+          "file": "seg05_b2.jpg",
+          "start_sec": 0.0,
+          "end_sec": 5.17,
+          "caption": "Ảnh minh họa biên tập"
+        },
+        {
+          "file": "seg05_b2.jpg",
+          "start_sec": 5.17,
+          "end_sec": 13.776,
+          "caption": "Minh họa AI theo lời thoại, tạo bằng Pollinations Flux"
+        }
+      ]
+    },
+    {
+      "scene_no": 5,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Cảnh báo các lỗ hổng nghiêm trọng trên PingIDM đang bị tấn công",
+      "narration": "[Lan] Cuối cùng là cảnh báo về các lỗ hổng nghiêm trọng trong PingIDM đang bị tấn công thực tế.",
+      "duration_sec": 5.28,
+      "start_sec": 46.344,
+      "end_sec": 51.624,
+      "slide_image": "run-20261208T013956Z-ccec4cb2_scenes/scene_05.png",
+      "words": [
+        {
+          "w": "Cuối",
+          "s": 0.28,
+          "e": 0.509
+        },
+        {
+          "w": "cùng",
+          "s": 0.509,
+          "e": 0.738
+        },
+        {
+          "w": "là",
+          "s": 0.738,
+          "e": 0.933
+        },
+        {
+          "w": "cảnh",
+          "s": 0.933,
+          "e": 1.162
+        },
+        {
+          "w": "báo",
+          "s": 1.162,
+          "e": 1.374
+        },
+        {
+          "w": "về",
+          "s": 1.374,
+          "e": 1.568
+        },
+        {
+          "w": "các",
+          "s": 1.568,
+          "e": 1.779
+        },
+        {
+          "w": "lỗ",
+          "s": 1.779,
+          "e": 1.974
+        },
+        {
+          "w": "hổng",
+          "s": 1.974,
+          "e": 2.203
+        },
+        {
+          "w": "nghiêm",
+          "s": 2.203,
+          "e": 2.467
+        },
+        {
+          "w": "trọng",
+          "s": 2.467,
+          "e": 2.714
+        },
+        {
+          "w": "trong",
+          "s": 2.714,
+          "e": 2.961
+        },
+        {
+          "w": "PingIDM",
+          "s": 2.961,
+          "e": 3.242
+        },
+        {
+          "w": "đang",
+          "s": 3.242,
+          "e": 3.471
+        },
+        {
+          "w": "bị",
+          "s": 3.471,
+          "e": 3.666
+        },
+        {
+          "w": "tấn",
+          "s": 3.666,
+          "e": 3.877
+        },
+        {
+          "w": "công",
+          "s": 3.877,
+          "e": 4.107
+        },
+        {
+          "w": "thực",
+          "s": 4.107,
+          "e": 4.336
+        },
+        {
+          "w": "tế.",
+          "s": 4.336,
+          "e": 4.53
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 5.28,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    }
+  ],
+  "files": {
+    "video": "run-20261208T013956Z-ccec4cb2.mp4",
+    "subtitles": "run-20261208T013956Z-ccec4cb2.srt",
+    "metadata": "run-20261208T013956Z-ccec4cb2.json",
+    "cover": "run-20261208T013956Z-ccec4cb2_cover.png",
+    "hyperframes": "run-20261208T013956Z-ccec4cb2_hyperframes"
+  },
+  "created_at": "2026-12-08T01:45:52.184949+00:00"
+}

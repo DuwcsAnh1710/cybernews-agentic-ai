@@ -1,0 +1,321 @@
+{
+  "run_id": "run-20261208T013956Z-ccec4cb2",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: Lỗ hổng zero-day trên Exchange Server và các cảnh báo khẩn cấp",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật các lỗ hổng nghiêm trọng đang bị khai thác trong thực tế. Các lỗ hổng ảnh hưởng tới Microsoft Exchange Server, TeamViewer, Azure API Management, HashiCorp và PingIDM đòi hỏi các tổ chức cần nhanh chóng kiểm tra và khắc phục.",
+    "sections": [
+      {
+        "heading": "Lỗ hổng zero-day trên Exchange Server OWA đang bị khai thác",
+        "body": {
+          "text": "Đội ngũ Microsoft Exchange vừa cảnh báo về một lỗ hổng chưa có bản vá (zero-day) mang mã hiệu CVE-2026-145693 ảnh hưởng đến Outlook Web Access (OWA) trên các máy chủ Exchange tại chỗ (on-premises). Đây là lỗ hổng kịch bản phân tán giữa các trang (Cross-Site Scripting - XSS). Kẻ tấn công không cần xác thực có thể gửi email được tạo sẵn tới hòm thư nạn nhân. Nếu người dùng mở email trong OWA và đáp ứng một số điều kiện tương tác, mã JavaScript tùy ý có thể sẽ bị thực thi.",
+          "cited_article_ids": [
+            "cbbda036e5332a22"
+          ]
+        }
+      },
+      {
+        "heading": "TeamViewer vá lỗ hổng nghiêm trọng CVSS 10.0 cho phép thực thi mã từ xa",
+        "body": {
+          "text": "TeamViewer đã phát hành các cập nhật bảo mật cho tất cả các nền tảng được hỗ trợ nhằm khắc phục chuỗi lỗ hổng nghiêm trọng CVE-2026-125690. Lỗ hổng này đạt điểm mức độ nghiêm trọng tối đa CVSS 10.0. Khai thác thành công có thể cho phép kẻ tấn công thực thi mã (Remote Code Execution - RCE) trên các thiết bị bị ảnh hưởng thông qua kết nối mạng.",
+          "cited_article_ids": [
+            "38986ea40c4c163b"
+          ]
+        }
+      },
+      {
+        "heading": "CISA bổ sung lỗ hổng Azure API Management bị khai thác vào danh mục KEV",
+        "body": {
+          "text": "Cơ quan An ninh Cơ sở hạ tầng và An ninh mạng (CISA) đã thêm lỗ hổng CVE-2026-139934 liên quan đến Azure API Management vào danh mục KEV (các lỗ hổng đã bị khai thác trong thực tế). Sự cố này có thể cho phép kẻ tấn công từ xa, không được cấp quyền, thực hiện các thao tác với quyền quản trị (admin privileges).",
+          "cited_article_ids": [
+            "5749dbf6fc3c3b6f"
+          ]
+        }
+      },
+      {
+        "heading": "Sự cố CI tại HashiCorp làm lộ khóa ký cho Terraform và Vault",
+        "body": {
+          "text": "Một sự cố vi phạm an ninh mạng tại hệ thống tích hợp liên tục (Continuous Integration - CI) của HashiCorp đã xảy ra khi các tài khoản bot bị lạm dụng. Kẻ tấn công đã sử dụng các tài khoản này để trích xuất các khóa ký phát hành (release signing keys) cho hai công cụ phổ biến là Terraform và Vault ra khỏi quy trình đóng gói ứng dụng.",
+          "cited_article_ids": [
+            "35fceb293227d244"
+          ]
+        }
+      },
+      {
+        "heading": "Cảnh báo các lỗ hổng nghiêm trọng trên PingIDM đang bị tấn công",
+        "body": {
+          "text": "Các lỗ hổng nghiêm trọng trên giải pháp quản lý danh tính PingIDM hiện đang bị khai thác trong các đợt tấn công thực tế. Những lỗ hổng này cho phép kẻ tấn công thực hiện nâng cao đặc quyền (privilege escalation) và thực thi các kịch bản mã tùy ý ngay trên máy chủ IDM.",
+          "cited_article_ids": [
+            "3c9ea2d4496a3332"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Cập Nhật An Ninh Mạng: Lỗ Hổng Zero-Day Và Bê Bối Lộ Khóa Ký Duyệt",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng tuần này. Tôi là Minh, và hôm nay chúng ta sẽ cùng điểm qua 5 sự cố an toàn thông tin đáng chú ý vừa được phát hiện.",
+          "cited_article_ids": [
+            "cbbda036e5332a22",
+            "38986ea40c4c163b",
+            "5749dbf6fc3c3b6f",
+            "35fceb293227d244",
+            "3c9ea2d4496a3332"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào quý khán giả. Đầu tiên là một cảnh báo cực kỳ quan trọng từ Microsoft dành cho các quản trị viên hệ thống Exchange Server on-premises.",
+          "cited_article_ids": [
+            "cbbda036e5332a22"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy, Microsoft vừa cảnh báo về một lỗ hổng zero-day XSS có mã CVE-2026-145693 trên Outlook Web Access, gọi tắt là OWA. Kẻ tấn công không cần xác thực có thể gửi email độc hại được thiết kế riêng. Khi người dùng mở email trên OWA và đáp ứng một số điều kiện, đoạn mã JavaScript tùy chỉnh sẽ bị thực thi. Hiện tại vẫn chưa có bản vá.",
+          "cited_article_ids": [
+            "cbbda036e5332a22"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Thật nguy hiểm khi chưa có bản vá! Tiếp theo là thông tin từ TeamViewer. Họ vừa tung ra bản cập nhật bảo mật cho tất cả các nền tảng hỗ trợ nhằm khắc phục chuỗi lỗ hổng nghiêm trọng.",
+          "cited_article_ids": [
+            "38986ea40c4c163b"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Lỗ hổng này được theo dõi dưới mã CVE-2026-125690 và nhận điểm CVSS tuyệt đối là 10.0. Khai thác thành công cho phép kẻ tấn công thực thi mã từ xa qua mạng trên các thiết bị bị ảnh hưởng.",
+          "cited_article_ids": [
+            "38986ea40c4c163b"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Mức điểm 10.0 cho thấy mức độ nguy hiểm tối đa, mọi người cần cập nhật ngay! Chuyển sang tin tức về điện toán đám mây, cơ quan CISA của Mỹ vừa thêm một lỗ hổng trong Azure API Management vào danh mục KEV.",
+          "cited_article_ids": [
+            "5749dbf6fc3c3b6f"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đó là CVE-2026-139934. Lỗ hổng này đã bị khai thác thực tế, cho phép kẻ tấn công từ xa không được ủy quyền thực hiện các thao tác với quyền quản trị viên.",
+          "cited_article_ids": [
+            "5749dbf6fc3c3b6f"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Không dừng lại ở đó, giới công nghệ tuần này còn rúng động bởi sự cố vi phạm CI tại HashiCorp.",
+          "cited_article_ids": [
+            "35fceb293227d244"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Các tài khoản bot của HashiCorp đã bị lạm dụng để lấy trộm các khóa ký phát hành từ hệ thống build pipeline của Terraform và Vault. Việc lộ khóa ký có thể ảnh hưởng rất lớn tới độ tin cậy của phần mềm.",
+          "cited_article_ids": [
+            "35fceb293227d244"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cuối cùng là cảnh báo về các lỗ hổng nghiêm trọng trong PingIDM đang bị tấn công thực tế.",
+          "cited_article_ids": [
+            "3c9ea2d4496a3332"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Các lỗ hổng này cho phép kẻ tấn công nâng cao quyền hạn và thực thi các kịch bản mã tùy ý ngay trên máy chủ IDM.",
+          "cited_article_ids": [
+            "3c9ea2d4496a3332"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Hãy kiểm tra và cập nhật hệ thống ngay lập tức để bảo vệ hạ tầng của bạn. Cảm ơn các bạn đã lắng nghe!",
+          "cited_article_ids": [
+            "cbbda036e5332a22",
+            "38986ea40c4c163b",
+            "5749dbf6fc3c3b6f",
+            "35fceb293227d244",
+            "3c9ea2d4496a3332"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo An Ninh Mạng Hàng Tuần",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO: Hàng loạt lỗ hổng nguy hiểm!",
+        "narration": {
+          "text": "Cảnh báo an ninh mạng khẩn cấp với 5 sự cố nghiêm trọng vừa được phát hiện!",
+          "cited_article_ids": [
+            "cbbda036e5332a22",
+            "38986ea40c4c163b",
+            "5749dbf6fc3c3b6f",
+            "35fceb293227d244",
+            "3c9ea2d4496a3332"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Exchange Server OWA: Zero-Day chưa có bản vá",
+        "narration": {
+          "text": "Lỗ hổng CVE-2026-145693 trên Exchange OWA cho phép chạy JavaScript độc hại chỉ bằng cách mở email.",
+          "cited_article_ids": [
+            "cbbda036e5332a22"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "TeamViewer: CVSS 10.0 Thực thi mã từ xa",
+        "narration": {
+          "text": "TeamViewer cập nhật bản vá cho lỗ hổng CVSS 10.0 CVE-2026-125690 giúp thực thi mã từ xa qua mạng.",
+          "cited_article_ids": [
+            "38986ea40c4c163b"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Azure API Management: CISA đưa vào KEV",
+        "narration": {
+          "text": "CISA thêm CVE-2026-139934 vào KEV vì lỗ hổng này giúp kẻ tấn công chiếm quyền admin từ xa.",
+          "cited_article_ids": [
+            "5749dbf6fc3c3b6f"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "HashiCorp: Lộ khóa ký Terraform & Vault",
+        "narration": {
+          "text": "HashiCorp bị xâm nhập hệ thống CI, lộ khóa ký phát hành cho Terraform và Vault.",
+          "cited_article_ids": [
+            "35fceb293227d244"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "PingIDM: Bị khai thác nâng quyền",
+        "narration": {
+          "text": "Các lỗ hổng nghiêm trọng trên PingIDM bị khai thác để nâng quyền và chạy mã trên máy chủ.",
+          "cited_article_ids": [
+            "3c9ea2d4496a3332"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "Hãy cập nhật bản vá ngay hôm nay!",
+        "narration": {
+          "text": "Kiểm tra và cập nhật thiết bị của bạn ngay lập tức để giữ an toàn!",
+          "cited_article_ids": [
+            "cbbda036e5332a22",
+            "38986ea40c4c163b",
+            "5749dbf6fc3c3b6f",
+            "35fceb293227d244",
+            "3c9ea2d4496a3332"
+          ]
+        },
+        "duration_sec": 8.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "CẬP NHẬT AN NINH MẠNG KÌ NÀY:\n\n1. Microsoft cảnh báo zero-day XSS trên Exchange Server OWA (CVE-2026-145693) chưa có bản vá.\n2. TeamViewer phát hành bản vá cho lỗ hổng CVSS 10.0 (CVE-2026-125690) nguy cơ thực thi mã từ xa.\n3. CISA đưa lỗ hổng Azure API Management (CVE-2026-139934) vào danh mục KEV.\n4. HashiCorp lộ khóa ký cho Terraform và Vault do bot bị lạm dụng.\n5. Các lỗ hổng trên PingIDM bị khai thác để nâng quyền và chạy mã.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#ZeroDay",
+        "#TeamViewer",
+        "#ExchangeServer",
+        "#SecurityNews"
+      ],
+      "cited_article_ids": [
+        "cbbda036e5332a22",
+        "38986ea40c4c163b",
+        "5749dbf6fc3c3b6f",
+        "35fceb293227d244",
+        "3c9ea2d4496a3332"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Điểm tin an ninh mạng mới nhất:\n- Exchange Server OWA dính lỗ hổng zero-day XSS (CVE-2026-145693) bị khai thác qua email độc hại khi chưa có bản vá.\n- TeamViewer vá khẩn cấp chuỗi lỗ hổng nghiêm trọng điểm CVSS 10.0 (CVE-2026-125690) cho phép thực thi mã từ xa qua mạng.\n- CISA bổ sung lỗ hổng Azure API Management (CVE-2026-139934) cho phép chiếm quyền quản trị vào KEV.\n- HashiCorp bị xâm nhập hệ thống CI, làm rò rỉ khóa ký phát hành của Terraform và Vault.\n- PingIDM bị tấn công khai thác lỗ hổng nâng cao đặc quyền và thực thi script tùy ý.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#MicrosoftExchange",
+        "#TeamViewer",
+        "#HashiCorp"
+      ],
+      "cited_article_ids": [
+        "cbbda036e5332a22",
+        "38986ea40c4c163b",
+        "5749dbf6fc3c3b6f",
+        "35fceb293227d244",
+        "3c9ea2d4496a3332"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cảnh báo an toàn thông tin: Lỗ hổng zero-day Exchange OWA chưa có bản vá, TeamViewer dính lỗi CVSS 10.0, Azure API Management bị đưa vào KEV, HashiCorp lộ khóa ký Terraform/Vault và PingIDM đang bị tấn công thực tế!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#TinCongNghe",
+        "#BaoMat",
+        "#CyberSecurity"
+      ],
+      "cited_article_ids": [
+        "cbbda036e5332a22",
+        "38986ea40c4c163b",
+        "5749dbf6fc3c3b6f",
+        "35fceb293227d244",
+        "3c9ea2d4496a3332"
+      ]
+    }
+  ]
+}

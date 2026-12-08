@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:04,371
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng tuần này. Tôi là Minh,
+
+2
+00:00:04,371 --> 00:00:09,566
+và hôm nay chúng ta sẽ cùng điểm qua 5 sự cố an toàn thông tin đáng chú ý vừa được
+
+3
+00:00:09,566 --> 00:00:10,200
+phát hiện.
+
+4
+00:00:10,550 --> 00:00:12,559
+[Lan] Chào Minh và chào quý khán giả.
+
+5
+00:00:12,559 --> 00:00:17,873
+Đầu tiên là một cảnh báo cực kỳ quan trọng từ Microsoft dành cho các quản trị viên
+
+6
+00:00:17,873 --> 00:00:20,270
+hệ thống Exchange Server on-premises.
+
+7
+00:00:20,620 --> 00:00:21,327
+[Minh] Đúng vậy,
+
+8
+00:00:21,327 --> 00:00:27,379
+Microsoft vừa cảnh báo về một lỗ hổng zero-day XSS có mã CVE-2026-145693 trên
+
+9
+00:00:27,379 --> 00:00:30,130
+Outlook Web Access, gọi tắt là OWA.
+
+10
+00:00:30,130 --> 00:00:36,103
+Kẻ tấn công không cần xác thực có thể gửi email độc hại được thiết kế riêng.
+
+11
+00:00:36,103 --> 00:00:40,897
+Khi người dùng mở email trên OWA và đáp ứng một số điều kiện,
+
+12
+00:00:40,897 --> 00:00:46,636
+đoạn mã JavaScript tùy chỉnh sẽ bị thực thi. Hiện tại vẫn chưa có bản vá.
+
+13
+00:00:46,986 --> 00:00:51,652
+[Lan] Thật nguy hiểm khi chưa có bản vá! Tiếp theo là thông tin từ TeamViewer.
+
+14
+00:00:51,652 --> 00:00:56,901
+Họ vừa tung ra bản cập nhật bảo mật cho tất cả các nền tảng hỗ trợ nhằm khắc phục
+
+15
+00:00:56,901 --> 00:00:58,650
+chuỗi lỗ hổng nghiêm trọng.
+
+16
+00:00:59,000 --> 00:01:05,282
+[Minh] Lỗ hổng này được theo dõi dưới mã CVE-2026-125690 và nhận điểm CVSS tuyệt đối là
+
+17
+00:01:05,282 --> 00:01:05,675
+10.0.
+
+18
+00:01:05,675 --> 00:01:12,192
+Khai thác thành công cho phép kẻ tấn công thực thi mã từ xa qua mạng trên các thiết
+
+19
+00:01:12,192 --> 00:01:13,448
+bị bị ảnh hưởng.
+
+20
+00:01:13,798 --> 00:01:19,007
+[Lan] Mức điểm 10.0 cho thấy mức độ nguy hiểm tối đa, mọi người cần cập nhật ngay!
+
+21
+00:01:19,007 --> 00:01:21,817
+Chuyển sang tin tức về điện toán đám mây,
+
+22
+00:01:21,817 --> 00:01:27,300
+cơ quan CISA của Mỹ vừa thêm một lỗ hổng trong Azure API Management vào danh mục
+
+23
+00:01:27,300 --> 00:01:27,574
+KEV.
+
+24
+00:01:27,924 --> 00:01:32,507
+[Minh] Đó là CVE-2026-139934. Lỗ hổng này đã bị khai thác thực tế,
+
+25
+00:01:32,507 --> 00:01:39,032
+cho phép kẻ tấn công từ xa không được ủy quyền thực hiện các thao tác với quyền quản
+
+26
+00:01:39,032 --> 00:01:39,732
+trị viên.
+
+27
+00:01:40,082 --> 00:01:41,398
+[Lan] Không dừng lại ở đó,
+
+28
+00:01:41,398 --> 00:01:46,202
+giới công nghệ tuần này còn rúng động bởi sự cố vi phạm CI tại HashiCorp.
+
+29
+00:01:46,552 --> 00:01:51,757
+[Minh] Các tài khoản bot của HashiCorp đã bị lạm dụng để lấy trộm các khóa ký phát hành từ
+
+30
+00:01:51,757 --> 00:01:54,705
+hệ thống build pipeline của Terraform và Vault.
+
+31
+00:01:54,705 --> 00:01:59,032
+Việc lộ khóa ký có thể ảnh hưởng rất lớn tới độ tin cậy của phần mềm.
+
+32
+00:01:59,382 --> 00:02:04,160
+[Lan] Cuối cùng là cảnh báo về các lỗ hổng nghiêm trọng trong PingIDM đang bị tấn công
+
+33
+00:02:04,160 --> 00:02:04,638
+thực tế.
+
+34
+00:02:04,988 --> 00:02:10,210
+[Minh] Các lỗ hổng này cho phép kẻ tấn công nâng cao quyền hạn và thực thi các kịch bản mã
+
+35
+00:02:10,210 --> 00:02:11,972
+tùy ý ngay trên máy chủ IDM.
+
+36
+00:02:12,322 --> 00:02:17,630
+[Lan] Hãy kiểm tra và cập nhật hệ thống ngay lập tức để bảo vệ hạ tầng của bạn.
+
+37
+00:02:17,630 --> 00:02:19,666
+Cảm ơn các bạn đã lắng nghe!

@@ -1,0 +1,84 @@
+{
+  "run_id": "run-20261208T013956Z-ccec4cb2",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "cbbda036e5332a22",
+        "source_name": "Help Net Security",
+        "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+        "url": "https://helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited",
+        "published_at": "2026-12-07T14:40:49Z",
+        "summary": "Attackers are exploiting a new, still unpatched vulnerability (CVE-2026-145693) in Outlook Web Access (OWA) on on-premises Exchange servers, Microsoft’s Exchange Team warned on Sunday. About CVE-2026-145693 The cross-site scripting (XSS) flaw can be exploited by an unauthenticated attacker who sends a specially crafted email to a user (i.e., to an affected Exchange Server mailbox). “If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed … More → The post Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-08T01:39:54.779146Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Microsoft cảnh báo lỗ hổng zero-day trong Exchange Server OWA đang bị khai thác thực tế qua email mà chưa có bản vá."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "38986ea40c4c163b",
+        "source_name": "The Hacker News",
+        "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+        "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+        "published_at": "2026-12-07T12:56:26Z",
+        "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
+        "fetched_at": "2026-12-08T01:39:53.635126Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "TeamViewer phát hành bản vá khẩn cấp cho lỗ hổng nghiêm trọng đạt điểm CVSS 10.0 có thể cho phép thực thi mã từ xa."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "5749dbf6fc3c3b6f",
+        "source_name": "SecurityWeek",
+        "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+        "url": "https://securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev",
+        "published_at": "2026-12-07T11:03:36Z",
+        "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-08T01:39:54.332823Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "CISA đã thêm lỗ hổng Azure API Management đang bị khai thác thực tế vào danh sách KEV nhằm cảnh báo người dùng nâng cao quyền quản trị."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "35fceb293227d244",
+        "source_name": "Infosecurity Magazine",
+        "title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+        "url": "https://infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys",
+        "published_at": "2026-12-07T16:04:00Z",
+        "summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
+        "fetched_at": "2026-12-08T01:39:54.588419Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Sự cố rò rỉ hệ thống CI của HashiCorp đã làm lộ khóa ký phát hành cho hai công cụ phổ biến Terraform và Vault."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "3c9ea2d4496a3332",
+        "source_name": "SecurityWeek",
+        "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+        "url": "https://securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks",
+        "published_at": "2026-12-07T10:49:47Z",
+        "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-08T01:39:54.332823Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Các lỗ hổng nghiêm trọng trên PingIDM đang bị khai thác trong thực tế cho phép kẻ tấn công leo thang đặc quyền và thực thi kịch bản độc hại."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}
