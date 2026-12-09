@@ -1,0 +1,80 @@
+{
+  "run_id": "run-20261209T021225Z-e1414b50",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "84f11d4a2f91842a",
+        "source_name": "Krebs on Security",
+        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+        "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+        "published_at": "2026-12-09T00:42:14Z",
+        "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+        "fetched_at": "2026-12-09T02:12:22.690431Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Microsoft phát hành bản vá cho hơn 1.300 lỗ hổng bảo mật và cảnh báo về một lỗ hổng zero-day nguy hiểm đang bị khai thác trên Outlook Web Access."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "d49cc446e1bfc307",
+        "source_name": "The Hacker News",
+        "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+        "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+        "published_at": "2026-12-08T13:31:48Z",
+        "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
+        "fetched_at": "2026-12-09T02:12:22.267531Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "Fortra buộc phải thu hồi toàn bộ khóa bản quyền Cobalt Strike sau khi phát hiện một sự cố an ninh mạng do trí tuệ nhân tạo (AI) điều khiển."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "313d92124ffc870a",
+        "source_name": "SecurityWeek",
+        "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+        "url": "https://securityweek.com/hashicorp-restricts-software-releases-following-cyberattack",
+        "published_at": "2026-12-08T13:29:32Z",
+        "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-09T02:12:22.864723Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "HashiCorp hạn chế phát hành phần mềm sau khi kẻ tấn công lợi dụng các tài khoản bot để đánh cắp các thông tin xác thực quan trọng."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "cb0be675e5d0824c",
+        "source_name": "The Hacker News",
+        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+        "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "published_at": "2026-12-08T11:20:18Z",
+        "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+        "fetched_at": "2026-12-09T02:12:22.267531Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Cộng đồng Linux phát hành hơn 2.300 thông báo CVE trong 2 tuần, bao gồm một lỗ hổng cướp cổng TCP đã tồn tại suốt 9 năm qua."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "f23a0febb47cfc2b",
+        "source_name": "SecurityWeek",
+        "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+        "url": "https://securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day",
+        "published_at": "2026-12-08T15:02:56Z",
+        "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-09T02:12:22.864723Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "SAP phát hành bản vá giải quyết 61 lỗ hổng an ninh mạng nghiêm trọng trong đợt cập nhật định kỳ tháng 12/2026."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=1"
+}

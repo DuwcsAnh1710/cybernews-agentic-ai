@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:03,424
+[Minh] Chào mừng các bạn quay trở lại với bản tin an ninh mạng!
+
+2
+00:00:03,424 --> 00:00:08,561
+Hôm nay chúng ta sẽ cập nhật hàng loạt thông tin quan trọng về các bản vá lỗ hổng từ
+
+3
+00:00:08,561 --> 00:00:13,392
+Microsoft, Linux, SAP cũng như các sự cố tấn công mạng tại Fortra và HashiCorp.
+
+4
+00:00:13,742 --> 00:00:18,101
+[Lan] Đầu tiên là thông tin từ Microsoft. Trong đợt Patch Tuesday này,
+
+5
+00:00:18,101 --> 00:00:23,686
+họ đã phát hành bản vá cho hơn 1.300 lỗ hổng bảo mật trong Windows và các phần mềm
+
+6
+00:00:23,686 --> 00:00:28,862
+liên quan. Đây là đợt cập nhật lớn thứ hai từ trước đến nay của họ đấy Minh.
+
+7
+00:00:29,212 --> 00:00:30,286
+[Minh] Đáng lo ngại hơn,
+
+8
+00:00:30,286 --> 00:00:35,277
+Microsoft còn cảnh báo về một lỗ hổng Zero-Day nghiêm trọng chưa có bản vá trên
+
+9
+00:00:35,277 --> 00:00:36,477
+Outlook Web Access.
+
+10
+00:00:36,477 --> 00:00:41,532
+Kẻ tấn công đang khai thác nó để đọc hoặc gửi email từ các hộp thư trên Exchange
+
+11
+00:00:41,532 --> 00:00:42,796
+Server bị ảnh hưởng.
+
+12
+00:00:43,146 --> 00:00:45,348
+[Lan] Tiếp theo là thông tin về Fortra.
+
+13
+00:00:45,348 --> 00:00:50,686
+Họ vừa thu hồi tất cả các khóa bản quyền Cobalt Strike hiện tại sau một sự cố an
+
+14
+00:00:50,686 --> 00:00:54,690
+ninh mạng được mô tả là do trí tuệ nhân tạo (AI) điều khiển.
+
+15
+00:00:55,040 --> 00:00:59,730
+[Minh] Fortra cho biết họ đang điều tra nhưng tin rằng thông tin khách hàng hoặc các gói
+
+16
+00:00:59,730 --> 00:01:02,278
+tải về của Cobalt Strike không bị ảnh hưởng.
+
+17
+00:01:02,278 --> 00:01:05,288
+Họ đã áp dụng các biện pháp phòng ngừa ngay lập tức.
+
+18
+00:01:05,638 --> 00:01:08,421
+[Lan] Một công ty khác cũng gặp sự cố là HashiCorp.
+
+19
+00:01:08,421 --> 00:01:12,874
+Kẻ tấn công đã lạm dụng hai tài khoản bot của họ để đánh cắp các bí mật,
+
+20
+00:01:12,874 --> 00:01:17,326
+bao gồm cả thông tin đăng nhập dùng để ký và phát hành các bản phần mềm.
+
+21
+00:01:17,676 --> 00:01:22,826
+[Minh] Chính vì vậy HashiCorp đã phải hạn chế việc phát hành các phần mềm của mình để đảm
+
+22
+00:01:22,826 --> 00:01:23,580
+bảo an toàn.
+
+23
+00:01:23,930 --> 00:01:29,202
+[Lan] Về phía Linux, chỉ trong hai tuần từ November 24 đến December 7,
+
+24
+00:01:29,202 --> 00:01:32,497
+họ đã phát hành hơn 2.300 thông báo CVE!
+
+25
+00:01:32,497 --> 00:01:37,769
+Trong đó có một lỗ hổng tồn tại suốt 9 năm qua trong nhân Linux,
+
+26
+00:01:37,769 --> 00:01:39,746
+mã hiệu CVE-2026-143532.
+
+27
+00:01:40,096 --> 00:01:45,163
+[Minh] Lỗ hổng này cho phép người dùng local không có quyền quản trị chiếm đoạt cổng TCP mà
+
+28
+00:01:45,163 --> 00:01:47,757
+dịch vụ của người dùng khác đang lắng nghe.
+
+29
+00:01:47,757 --> 00:01:51,496
+Kết quả là các kết nối mới sẽ bị chuyển hướng đến kẻ tấn công.
+
+30
+00:01:51,846 --> 00:01:52,558
+[Lan] Cuối cùng,
+
+31
+00:01:52,558 --> 00:01:58,538
+SAP cũng đã phát hành 38 ghi chú và cố vấn bảo mật mới hoặc cập nhật trong đợt Patch
+
+32
+00:01:58,538 --> 00:02:02,382
+Day December 2026, xử lý tổng cộng 61 lỗ hổng bảo mật.
+
+33
+00:02:02,732 --> 00:02:07,890
+[Minh] Những thông tin trên cho thấy việc cập nhật bản vá và kiểm soát quyền truy cập là vô
+
+34
+00:02:07,890 --> 00:02:11,636
+cùng quan trọng. Cảm ơn các bạn đã lắng nghe bản tin hôm nay!

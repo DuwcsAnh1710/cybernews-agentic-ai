@@ -1,0 +1,312 @@
+{
+  "run_id": "run-20261209T021225Z-e1414b50",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin An ninh mạng: Microsoft, Linux, SAP phát hành bản vá và sự cố bảo mật tại Fortra, HashiCorp",
+    "intro": "Điểm tin an ninh mạng cập nhật các thông tin mới nhất về đợt phát hành bản vá bảo mật quy mô lớn từ Microsoft, Linux và SAP. Bên cạnh đó, bản tin ghi nhận các sự cố an ninh mạng nghiêm trọng liên quan đến Fortra và HashiCorp.",
+    "sections": [
+      {
+        "heading": "Microsoft phát hành bản vá cho hơn 1.300 lỗ hổng và cảnh báo về lỗi Zero-Day trong Exchange",
+        "body": {
+          "text": "Microsoft đã phát hành các cập nhật nhằm khắc phục hơn 1.300 lỗ hổng an ninh mạng (security holes) trong Windows và các phần mềm liên quan, đánh dấu đợt Patch Tuesday lớn thứ hai từ trước đến nay. Đáng chú ý, công ty cảnh báo kẻ tấn công đang khai thác một lỗi hổng nghiêm trọng chưa có bản vá (zero-day) trong Outlook Web Access để đọc hoặc gửi email từ các hòm thư Exchange Server bị ảnh hưởng.",
+          "cited_article_ids": [
+            "84f11d4a2f91842a"
+          ]
+        }
+      },
+      {
+        "heading": "Fortra thu hồi toàn bộ khóa bản quyền Cobalt Strike sau sự cố liên quan đến AI",
+        "body": {
+          "text": "Công ty Fortra đã thu hồi toàn bộ khóa bản quyền (license keys) hiện tại của công cụ Cobalt Strike sau một sự cố an ninh mạng được mô tả là do trí tuệ nhân tạo (AI) điều khiển. Mặc dù quá trình điều tra vẫn đang tiếp diễn, Fortra tin rằng thông tin khách hàng và các gói tải về của Cobalt Strike không bị ảnh hưởng. Trước đó, công ty đã triển khai các biện pháp phòng ngừa ngay lập tức.",
+          "cited_article_ids": [
+            "d49cc446e1bfc307"
+          ]
+        }
+      },
+      {
+        "heading": "HashiCorp hạn chế phát hành phần mềm sau tấn công mạng",
+        "body": {
+          "text": "Kẻ tấn công đã lạm dụng hai tài khoản bot của HashiCorp để đánh cắp các thông tin bí mật, bao gồm cả thông tin xác thực có thể được sử dụng để ký số và phân phối các bản phát hành phần mềm. Sự cố này khiến HashiCorp phải đưa ra các biện pháp hạn chế việc phát hành phần mềm.",
+          "cited_article_ids": [
+            "313d92124ffc870a"
+          ]
+        }
+      },
+      {
+        "heading": "Linux phát hành hơn 2.300 thông báo CVE, bao gồm lỗ hổng chiếm quyền cổng TCP tồn tại 9 năm",
+        "body": {
+          "text": "Một lỗ hổng 9 năm tuổi trong nhân Linux (được theo dõi dưới mã CVE-2026-143532) cho phép người dùng nội bộ không có đặc quyền chiếm quyền kiểm soát cổng TCP mà dịch vụ của người dùng khác đang lắng nghe, khiến các kết nối mới bị chuyển hướng sang kẻ tấn công. Thông báo này được đưa ra trong giai đoạn hai tuần từ November 24 đến December 7, thời điểm dự án Linux phát hành hơn 2.300 thông báo CVE (lỗ hổng và rủi ro an ninh phổ biến).",
+          "cited_article_ids": [
+            "cb0be675e5d0824c"
+          ]
+        }
+      },
+      {
+        "heading": "SAP vá các lỗ hổng nghiêm trọng trong đợt cập nhật tháng 12/2026",
+        "body": {
+          "text": "Hãng sản xuất phần mềm SAP đã phát hành 38 ghi chú và cảnh báo bảo mật mới cũng như bản cập nhật nhằm xử lý tổng cộng 61 lỗ hổng an ninh trong ngày Patch Day December 2026.",
+          "cited_article_ids": [
+            "f23a0febb47cfc2b"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Hàng Ngàn Lỗ Hổng Mới Và Các Sự Cố Đáng Chú Ý",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn quay trở lại với bản tin an ninh mạng! Hôm nay chúng ta sẽ cập nhật hàng loạt thông tin quan trọng về các bản vá lỗ hổng từ Microsoft, Linux, SAP cũng như các sự cố tấn công mạng tại Fortra và HashiCorp.",
+          "cited_article_ids": [
+            "84f11d4a2f91842a",
+            "d49cc446e1bfc307",
+            "313d92124ffc870a",
+            "cb0be675e5d0824c",
+            "f23a0febb47cfc2b"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đầu tiên là thông tin từ Microsoft. Trong đợt Patch Tuesday này, họ đã phát hành bản vá cho hơn 1.300 lỗ hổng bảo mật trong Windows và các phần mềm liên quan. Đây là đợt cập nhật lớn thứ hai từ trước đến nay của họ đấy Minh.",
+          "cited_article_ids": [
+            "84f11d4a2f91842a"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đáng lo ngại hơn, Microsoft còn cảnh báo về một lỗ hổng Zero-Day nghiêm trọng chưa có bản vá trên Outlook Web Access. Kẻ tấn công đang khai thác nó để đọc hoặc gửi email từ các hộp thư trên Exchange Server bị ảnh hưởng.",
+          "cited_article_ids": [
+            "84f11d4a2f91842a"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Tiếp theo là thông tin về Fortra. Họ vừa thu hồi tất cả các khóa bản quyền Cobalt Strike hiện tại sau một sự cố an ninh mạng được mô tả là do trí tuệ nhân tạo (AI) điều khiển.",
+          "cited_article_ids": [
+            "d49cc446e1bfc307"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Fortra cho biết họ đang điều tra nhưng tin rằng thông tin khách hàng hoặc các gói tải về của Cobalt Strike không bị ảnh hưởng. Họ đã áp dụng các biện pháp phòng ngừa ngay lập tức.",
+          "cited_article_ids": [
+            "d49cc446e1bfc307"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Một công ty khác cũng gặp sự cố là HashiCorp. Kẻ tấn công đã lạm dụng hai tài khoản bot của họ để đánh cắp các bí mật, bao gồm cả thông tin đăng nhập dùng để ký và phát hành các bản phần mềm.",
+          "cited_article_ids": [
+            "313d92124ffc870a"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chính vì vậy HashiCorp đã phải hạn chế việc phát hành các phần mềm của mình để đảm bảo an toàn.",
+          "cited_article_ids": [
+            "313d92124ffc870a"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Về phía Linux, chỉ trong hai tuần từ November 24 đến December 7, họ đã phát hành hơn 2.300 thông báo CVE! Trong đó có một lỗ hổng tồn tại suốt 9 năm qua trong nhân Linux, mã hiệu CVE-2026-143532.",
+          "cited_article_ids": [
+            "cb0be675e5d0824c"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Lỗ hổng này cho phép người dùng local không có quyền quản trị chiếm đoạt cổng TCP mà dịch vụ của người dùng khác đang lắng nghe. Kết quả là các kết nối mới sẽ bị chuyển hướng đến kẻ tấn công.",
+          "cited_article_ids": [
+            "cb0be675e5d0824c"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cuối cùng, SAP cũng đã phát hành 38 ghi chú và cố vấn bảo mật mới hoặc cập nhật trong đợt Patch Day December 2026, xử lý tổng cộng 61 lỗ hổng bảo mật.",
+          "cited_article_ids": [
+            "f23a0febb47cfc2b"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Những thông tin trên cho thấy việc cập nhật bản vá và kiểm soát quyền truy cập là vô cùng quan trọng. Cảm ơn các bạn đã lắng nghe bản tin hôm nay!",
+          "cited_article_ids": [
+            "84f11d4a2f91842a",
+            "d49cc446e1bfc307",
+            "313d92124ffc870a",
+            "cb0be675e5d0824c",
+            "f23a0febb47cfc2b"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Tóm Tắt Bảo Mật: Hàng Ngàn Lỗ Hổng Và Sự Cố Công Nghệ",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "BẢO MẬT TUẦN NÀY: NHIỀU NGUY CƠ LỚN",
+        "narration": {
+          "text": "Cùng điểm qua những thông tin bảo mật quan trọng nhất tuần này!",
+          "cited_article_ids": [
+            "84f11d4a2f91842a",
+            "d49cc446e1bfc307",
+            "313d92124ffc870a",
+            "cb0be675e5d0824c",
+            "f23a0febb47cfc2b"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "MICROSOFT VÁ 1.300+ LỖ HỔNG",
+        "narration": {
+          "text": "Microsoft vá hơn 1.300 lỗ hổng và cảnh báo lỗi Zero-Day trên Outlook Web Access đang bị khai thác.",
+          "cited_article_ids": [
+            "84f11d4a2f91842a"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "FORTRA THU HỒI KEY COBALT STRIKE",
+        "narration": {
+          "text": "Fortra thu hồi toàn bộ khóa bản quyền Cobalt Strike sau đợt tấn công nghi do AI thực hiện.",
+          "cited_article_ids": [
+            "d49cc446e1bfc307"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "HASHICORP BỊ TẤN CÔNG BOT ACCOUNT",
+        "narration": {
+          "text": "HashiCorp bị đánh cắp thông tin ký phát hành qua hai tài khoản bot, buộc phải hạn chế ra mắt phần mềm.",
+          "cited_article_ids": [
+            "313d92124ffc870a"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "LINUX VÁ LỖ HỔNG TCP 9 NĂM TUỔI",
+        "narration": {
+          "text": "Linux ra mắt hơn 2.300 CVE, bao gồm lỗ hổng CVE-2026-143532 giúp chiếm quyền cổng TCP tồn tại 9 năm.",
+          "cited_article_ids": [
+            "cb0be675e5d0824c"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "SAP VÁ 61 LỖ HỔNG MỚI",
+        "narration": {
+          "text": "SAP cập nhật 38 ghi chú bảo mật để khắc phục 61 lỗ hổng trong đợt Patch Day December 2026.",
+          "cited_article_ids": [
+            "f23a0febb47cfc2b"
+          ]
+        },
+        "duration_sec": 13.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "CẬP NHẬT HỆ THỐNG NGAY HÔM NAY!",
+        "narration": {
+          "text": "Hãy luôn kiểm tra và cập nhật các bản vá mới nhất để bảo vệ hệ thống của bạn!",
+          "cited_article_ids": [
+            "84f11d4a2f91842a",
+            "d49cc446e1bfc307",
+            "313d92124ffc870a",
+            "cb0be675e5d0824c",
+            "f23a0febb47cfc2b"
+          ]
+        },
+        "duration_sec": 10.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Cập nhật an ninh mạng quan trọng: Microsoft phát hành bản vá cho hơn 1.300 lỗ hổng và cảnh báo về lỗi zero-day trong Outlook Web Access. Linux công bố hơn 2.300 CVE bao gồm lỗi chiếm cổng TCP tồn tại 9 năm (CVE-2026-143532). Fortra thu hồi toàn bộ khóa bản quyền Cobalt Strike sau sự cố an ninh do AI điều khiển, trong khi HashiCorp bị tấn công qua tài khoản bot. SAP cũng đã phát hành bản vá cho 61 lỗ hổng.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#BaoMatInformation",
+        "#PatchTuesday",
+        "#Microsoft",
+        "#Linux"
+      ],
+      "cited_article_ids": [
+        "84f11d4a2f91842a",
+        "d49cc446e1bfc307",
+        "313d92124ffc870a",
+        "cb0be675e5d0824c",
+        "f23a0febb47cfc2b"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Điểm tin an ninh mạng hôm nay cập nhật những thông tin mới nhất về hạ tầng và phần mềm:\n- Microsoft phát hành bản vá kỷ lục cho hơn 1.300 lỗ hổng và cảnh báo vụ khai thác zero-day trên Outlook Web Access đối với Exchange Server.\n- Fortra thu hồi toàn bộ khóa bản quyền công cụ Cobalt Strike do sự cố liên quan đến AI.\n- HashiCorp bị tấn công lạm dụng tài khoản bot làm lộ thông tin xác thực ký phát hành phần mềm.\n- Linux kernel vá lỗ hổng 9 năm tuổi CVE-2026-143532 trong chuỗi phát hành hơn 2.300 CVE.\n- SAP khắc phục 61 lỗ hổng trong đợt Patch Day.",
+      "hashtags": [
+        "#CyberSecurity",
+        "#TinTucBaoMat",
+        "#Microsoft",
+        "#Linux",
+        "#CobaltStrike"
+      ],
+      "cited_article_ids": [
+        "84f11d4a2f91842a",
+        "d49cc446e1bfc307",
+        "313d92124ffc870a",
+        "cb0be675e5d0824c",
+        "f23a0febb47cfc2b"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cập nhật an ninh mạng: Microsoft vá 1.300+ lỗi và cảnh báo zero-day OWA. Fortra hủy key Cobalt Strike do sự cố AI. HashiCorp bị lạm dụng bot account. Linux vá lỗi chiếm cổng TCP 9 năm tuổi (CVE-2026-143532). SAP vá 61 lỗ hổng.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CongNghe",
+        "#BaoMat",
+        "#TikTokNews"
+      ],
+      "cited_article_ids": [
+        "84f11d4a2f91842a",
+        "d49cc446e1bfc307",
+        "313d92124ffc870a",
+        "cb0be675e5d0824c",
+        "f23a0febb47cfc2b"
+      ]
+    }
+  ]
+}
