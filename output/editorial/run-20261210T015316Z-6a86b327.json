@@ -1,0 +1,300 @@
+{
+  "run_id": "run-20261210T015316Z-6a86b327",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: Microsoft sửa lỗi nghiêm trọng NemesIIS và hàng loạt bản vá từ Linux, Web-browser",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật các thông tin quan trọng về các lỗ hổng bảo mật mới công bố. Nổi bật là bản vá NemesIIS của Microsoft ảnh hưởng hàng triệu máy chủ, lỗ hổng 26 năm trong glibc của Linux, kỹ thuật vượt khỏi môi trường cô lập container trên gVisor, cùng các cập nhật từ Ivanti, Chrome và Firefox.",
+    "sections": [
+      {
+        "heading": "Microsoft phát hành bản vá cho lỗ hổng NemesIIS (CVE-2026-142748)",
+        "body": {
+          "text": "Trong kỳ Patch Tuesday cuối năm 2026, Microsoft đã phát hành các bản vá và biện pháp giảm thiểu cho hơn 1.300 lỗ hổng bảo mật. Đáng chú ý nhất là lỗ hổng nghiêm trọng mang tên NemesIIS (CVE-2026-142748), ảnh hưởng đến IIS web server và ASP.NET. Lỗ hổng này cho phép thực thi mã từ xa (RCE - Remote Code Execution, khả năng chạy mã trái phép từ xa) trước khi xác thực. Theo VulnCheck, lỗi này ảnh hưởng đến hàng triệu máy chủ kết nối Internet, mang lại đường hướng khai thác vô cùng đơn giản chỉ với một yêu cầu duy nhất.",
+          "cited_article_ids": [
+            "f13dc8a9f2a8d097"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng 26 năm trong glibc đe dọa hệ điều hành Ubuntu và Debian",
+        "body": {
+          "text": "Các nhà quản trị thư viện GNU C Library (glibc) vừa công khai lỗ hổng CVE-2026-136270 (điểm CVSS: 7.8) tồn tại từ năm 2000. Lỗ hổng này ảnh hưởng từ phiên bản glibc 2.2, cho phép kẻ tấn công cục bộ leo thang đặc quyền (Privilege Escalation, việc chiếm quyền cao hơn trên hệ thống) thông qua các chương trình setuid. Thư viện glibc đi kèm với hầu hết các hệ điều hành Linux lớn, và hiện bản vá đã có sẵn cho các bản phân phối Ubuntu và Debian.",
+          "cited_article_ids": [
+            "180c455b0154719c"
+          ]
+        }
+      },
+      {
+        "heading": "Chuỗi 4 lỗ hổng gVisor cho phép thoát khỏi môi trường cô lập container",
+        "body": {
+          "text": "Các nghiên cứu sinh tại nền tảng Xint đã phát hiện chuỗi 4 lỗ hổng trong gVisor – giải pháp sandbox (môi trường cô lập an toàn để chạy mã chưa kiểm duyệt) mã nguồn mở của Google. Chuỗi lỗi này cho phép một container độc hại vượt khỏi cơ chế cô lập và thực thi mã dưới quyền root (quyền quản trị cao nhất) trên máy host. Cuộc tấn công hoạt động thành công ngay ở cấu hình mặc định của gVisor. Bản vá cuối cùng đã được phát hành vào tuần trước.",
+          "cited_article_ids": [
+            "e0e092095812203b"
+          ]
+        }
+      },
+      {
+        "heading": "Tấn công nhắm vào Ivanti ITSM ngay sau khi công bố lỗ hổng mức tối đa",
+        "body": {
+          "text": "Mạng lưới bẫy hệ thống (honeypot - hệ thống giả lập để thu hút kẻ tấn công) đã ghi nhận hành vi tìm cách khai thác Ivanti ITSM chỉ một ngày sau khi một lỗ hổng có mức độ nghiêm trọng tối đa (điểm CVSS 10) được công khai. Tuy nhiên, mã lỗi cụ thể bị kẻ tấn công nhắm tới trong đợt thử nghiệm khai thác này vẫn chưa được làm rõ.",
+          "cited_article_ids": [
+            "9a77919bc9cdabdb"
+          ]
+        }
+      },
+      {
+        "heading": "Chrome và Firefox phát hành cập nhật khắc phục 387 lỗ hổng",
+        "body": {
+          "text": "Các bản cập nhật trình duyệt mới nhất dành cho Chrome và Firefox đã xử lý tổng cộng 387 lỗ hổng an ninh mạng. Trong đó, gần 170 lỗi được xếp loại ở mức độ nghiêm trọng cao và rất cao (critical và high-severity). Cho đến thời điểm hiện tại, chưa có lỗ hổng nào trong số này bị ghi nhận là đã bị khai thác thực tế trên không gian mạng.",
+          "cited_article_ids": [
+            "8999daf59f9c2615"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Lỗ Hổng NemesIIS Về RCE Và Các Cập Nhật Bảo Mật Quan Trọng",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn quay trở lại với bản tin an ninh mạng! Tôi là Minh, đồng hành cùng tôi hôm nay là Lan. Hôm nay chúng ta có rất nhiều thông tin cập nhật quan trọng về các lỗ hổng bảo mật nghiêm trọng vừa được vá.",
+          "cited_article_ids": [
+            "f13dc8a9f2a8d097",
+            "180c455b0154719c",
+            "e0e092095812203b",
+            "9a77919bc9cdabdb",
+            "8999daf59f9c2615"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào khán giả! Đúng vậy, tin tức đầu tiên vô cùng đáng chú ý đến từ Microsoft trong đợt Patch Tuesday cuối năm 2026. Họ đã sửa hơn 1.300 lỗ hổng, nổi bật nhất là lỗi NemesIIS có mã CVE-2026-142748.",
+          "cited_article_ids": [
+            "f13dc8a9f2a8d097"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Lỗ hổng NemesIIS này nguy hiểm như thế nào vậy Lan? Tôi nghe nói nó ảnh hưởng tới cả IIS, SharePoint và Exchange đúng không?",
+          "cited_article_ids": [
+            "f13dc8a9f2a8d097"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chính xác! Đây là lỗ hổng thực thi mã từ xa RCE tiền xác thực nghiêm trọng, ảnh hưởng đến web server IIS và framework ASP.NET classic. Theo VulnCheck, nó ảnh hưởng tới hàng triệu máy chủ kết nối internet và mở ra con đường khai thác cực kỳ dễ dàng.",
+          "cited_article_ids": [
+            "f13dc8a9f2a8d097"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Thật đáng lo ngại! Không chỉ Microsoft, hệ điều hành Linux cũng vừa ghi nhận một lỗ hổng tồn tại tới 26 năm trong thư viện glibc, mã hiệu CVE-2026-136270 với điểm CVSS 7.8.",
+          "cited_article_ids": [
+            "180c455b0154719c"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Tồn tại từ tháng 11 năm 2000, lỗ hổng này ảnh hưởng đến các phiên bản glibc từ 2.2 trở đi, cho phép kẻ tấn công cục bộ leo thang quyền hạn thông qua các chương trình setuid. Rất may là Ubuntu và Debian đã phát hành bản vá.",
+          "cited_article_ids": [
+            "180c455b0154719c"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chuyển sang mảng container, các nhà nghiên cứu tại Xint vừa phát hiện chuỗi 4 lỗ hổng trong gVisor – sandbox mã nguồn mở của Google. Kẻ tấn công có thể thoát khỏi sandbox và chiếm quyền root trên máy host trong cấu hình mặc định.",
+          "cited_article_ids": [
+            "e0e092095812203b"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Bản vá cuối cùng cho gVisor đã được phát hành tuần trước rồi. Nhưng với hệ thống Ivanti ITSM, nguy cơ vẫn đang hiện hữu khi các bẫy honeypot vừa phát hiện cuộc tấn công khai thác chỉ một ngày sau khi lỗ hổng điểm CVSS 10 tối đa được công bố.",
+          "cited_article_ids": [
+            "9a77919bc9cdabdb"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Dù chưa rõ chính xác lỗ hổng nào bị nhắm tới, người dùng Ivanti cần nâng cao cảnh giác. Tin tốt là Chrome và Firefox cũng vừa cập nhật để sửa tổng cộng 387 lỗ hổng, bao gồm gần 170 lỗi nghiêm trọng và mức độ cao, chưa có lỗi nào bị khai thác thực tế.",
+          "cited_article_ids": [
+            "8999daf59f9c2615"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Hãy nhớ luôn cập nhật phần mềm và hệ thống của bạn ngay lập tức để giữ an toàn. Cảm ơn các bạn đã lắng nghe bản tin hôm nay!",
+          "cited_article_ids": [
+            "f13dc8a9f2a8d097",
+            "180c455b0154719c",
+            "e0e092095812203b",
+            "9a77919bc9cdabdb",
+            "8999daf59f9c2615"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo Nóng: Hàng Loạt Lỗ Hổng Bảo Mật Nguy Hiểm Vừa Được Công Bố",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "Cảnh Báo Bảo Mật Nóng!",
+        "narration": {
+          "text": "Cảnh báo nóng! Hàng loạt lỗ hổng nguy hiểm vừa được phát hiện trên nhiều hệ thống lớn.",
+          "cited_article_ids": [
+            "f13dc8a9f2a8d097",
+            "180c455b0154719c",
+            "e0e092095812203b",
+            "9a77919bc9cdabdb",
+            "8999daf59f9c2615"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Microsoft Sửa Lỗi NemesIIS (CVE-2026-142748)",
+        "narration": {
+          "text": "Microsoft sửa lỗ hổng NemesIIS CVE-2026-142748 gây thực thi mã từ xa RCE trên hàng triệu máy chủ IIS.",
+          "cited_article_ids": [
+            "f13dc8a9f2a8d097"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Lỗi glibc Tồn Tại 26 Năm (CVE-2026-136270)",
+        "narration": {
+          "text": "Thư viện glibc trên Linux dính lỗ hổng 26 năm tuổi CVE-2026-136270 cho phép leo thang quyền hạn.",
+          "cited_article_ids": [
+            "180c455b0154719c"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Thoát Sandbox gVisor Chiếm Quyền Root",
+        "narration": {
+          "text": "Các nhà nghiên cứu chuỗi 4 lỗ hổng gVisor để thoát sandbox và chiếm quyền root trên máy host.",
+          "cited_article_ids": [
+            "e0e092095812203b"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Ivanti ITSM Bị Tấn Công Ngay Lập Tức",
+        "narration": {
+          "text": "Hacker tấn công Ivanti ITSM ngay một ngày sau khi phát hiện lỗ hổng đạt điểm CVSS 10.",
+          "cited_article_ids": [
+            "9a77919bc9cdabdb"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Chrome & Firefox Vá 387 Lỗ Hổng",
+        "narration": {
+          "text": "Chrome và Firefox phát hành cập nhật vá tổng cộng 387 lỗ hổng bảo mật.",
+          "cited_article_ids": [
+            "8999daf59f9c2615"
+          ]
+        },
+        "duration_sec": 13.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "Cập Nhật Hệ Thống Ngay Lập Tức!",
+        "narration": {
+          "text": "Hãy kiểm tra và cập nhật thiết bị của bạn ngay hôm nay để tự bảo vệ!",
+          "cited_article_ids": [
+            "f13dc8a9f2a8d097",
+            "180c455b0154719c",
+            "e0e092095812203b",
+            "9a77919bc9cdabdb",
+            "8999daf59f9c2615"
+          ]
+        },
+        "duration_sec": 10.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Cập nhật an ninh mạng nổi bật: Microsoft vá lỗ hổng NemesIIS (CVE-2026-142748) nguy hiểm ảnh hưởng hàng triệu máy chủ IIS. Bên cạnh đó, Linux phát hành bản vá cho lỗ hổng glibc đã tồn tại 26 năm, gVisor sửa lỗi vượt rào container, và trình duyệt Chrome, Firefox phát hành bản vá cho 387 lỗ hổng mới! Đọc ngay chi tiết bên dưới.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#MicrosoftPatch",
+        "#CyberSecurity",
+        "#glibc",
+        "#Vulnerability"
+      ],
+      "cited_article_ids": [
+        "f13dc8a9f2a8d097",
+        "180c455b0154719c",
+        "e0e092095812203b",
+        "9a77919bc9cdabdb",
+        "8999daf59f9c2615"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Tổng hợp tin tức an ninh mạng mới nhất:\n- Microsoft phát hành Patch Tuesday sửa lỗ hổng NemesIIS (CVE-2026-142748) hỗ trợ RCE trước xác thực trên IIS.\n- Phát hiện lỗ hổng 26 năm tuổi trong thư viện glibc của Linux ảnh hưởng Ubuntu và Debian (CVE-2026-136270).\n- Chuỗi 4 lỗ hổng gVisor giúp container vượt rào chiếm quyền root máy host.\n- Honeypot ghi nhận đợt tấn công Ivanti ITSM ngay sau khi lộ điểm CVSS 10.\n- Chrome và Firefox vá 387 lỗ hổng bảo mật.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#TinTucCongNghe",
+        "#PatchTuesday",
+        "#SecurityUpdate"
+      ],
+      "cited_article_ids": [
+        "f13dc8a9f2a8d097",
+        "180c455b0154719c",
+        "e0e092095812203b",
+        "9a77919bc9cdabdb",
+        "8999daf59f9c2615"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Tin an ninh mạng hot: Microsoft vá lỗi NemesIIS (CVE-2026-142748) ảnh hưởng hàng triệu máy chủ! Linux sửa lỗi glibc 26 năm tuổi. Chrome & Firefox vá 387 lỗ hổng!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#SecurityNews",
+        "#TechNews",
+        "#Hacking"
+      ],
+      "cited_article_ids": [
+        "f13dc8a9f2a8d097",
+        "180c455b0154719c",
+        "8999daf59f9c2615"
+      ]
+    }
+  ]
+}

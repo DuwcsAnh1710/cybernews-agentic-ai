@@ -1,0 +1,82 @@
+{
+  "run_id": "run-20261210T015316Z-6a86b327",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "f13dc8a9f2a8d097",
+        "source_name": "Help Net Security",
+        "title": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
+        "url": "https://helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday",
+        "published_at": "2026-12-09T11:55:49Z",
+        "summary": "Marking the last Patch Tuesday of 2026, Microsoft released fixes and/or mitigations for over 1,300 vulnerabilities, including “NemesIIS” (CVE-2026-142748) – a critical bug that, according to VulnCheck, affects millions of internet-facing hosts and “provides a refreshingly straightforward path to exploitation”. About NemesIIS CVE-2026-142748 is a pre-authentication remote code execution vulnerability affecting Microsoft’s IIS web server and “classic” ASP.NET, a server-side framework for building websites, web apps and web services, which is part of the Microsoft … More → The post Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-10T01:53:14.737637Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng cực kỳ nghiêm trọng 'NemesIIS' (CVE-2026-142748) ảnh hưởng đến IIS, SharePoint và Exchange cho phép thực thi mã từ xa chỉ bằng một yêu cầu."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "180c455b0154719c",
+        "source_name": "The Hacker News",
+        "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+        "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+        "published_at": "2026-12-09T14:54:01Z",
+        "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+        "fetched_at": "2026-12-10T01:53:13.749982Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng tồn tại 26 năm trong thư viện glibc cho phép kẻ tấn công cục bộ leo thang đặc quyền trên các hệ điều hành phổ biến như Ubuntu và Debian."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "e0e092095812203b",
+        "source_name": "The Hacker News",
+        "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+        "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+        "published_at": "2026-12-09T12:40:00Z",
+        "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+        "fetched_at": "2026-12-10T01:53:13.749982Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Các nhà nghiên cứu đã kết hợp bốn lỗ hổng trong gVisor của Google để thoát khỏi môi trường sandbox của container và chiếm quyền root trên máy chủ."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "9a77919bc9cdabdb",
+        "source_name": "SecurityWeek",
+        "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+        "url": "https://securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light",
+        "published_at": "2026-12-09T14:23:45Z",
+        "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-10T01:53:14.241723Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Kẻ tấn công bắt đầu nhắm mục tiêu vào Ivanti ITSM chỉ một ngày sau khi lỗ hổng có mức độ nghiêm trọng tối đa được công bố."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "8999daf59f9c2615",
+        "source_name": "SecurityWeek",
+        "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+        "url": "https://securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities",
+        "published_at": "2026-12-09T11:30:21Z",
+        "summary": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-10T01:53:14.241723Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Cập nhật mới cho các trình duyệt Chrome và Firefox đã vá tới 387 lỗ hổng, bao gồm gần 170 lỗi ở mức độ nghiêm trọng và cao."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=1"
+}

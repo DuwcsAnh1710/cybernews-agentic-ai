@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:03,546
+[Minh] Chào mừng các bạn quay trở lại với bản tin an ninh mạng!
+
+2
+00:00:03,546 --> 00:00:06,522
+Tôi là Minh, đồng hành cùng tôi hôm nay là Lan.
+
+3
+00:00:06,522 --> 00:00:11,714
+Hôm nay chúng ta có rất nhiều thông tin cập nhật quan trọng về các lỗ hổng bảo mật
+
+4
+00:00:11,714 --> 00:00:13,296
+nghiêm trọng vừa được vá.
+
+5
+00:00:13,646 --> 00:00:16,855
+[Lan] Chào Minh và chào khán giả! Đúng vậy,
+
+6
+00:00:16,855 --> 00:00:23,880
+tin tức đầu tiên vô cùng đáng chú ý đến từ Microsoft trong đợt Patch Tuesday cuối
+
+7
+00:00:23,880 --> 00:00:24,661
+năm 2026.
+
+8
+00:00:24,661 --> 00:00:31,598
+Họ đã sửa hơn 1.300 lỗ hổng, nổi bật nhất là lỗi NemesIIS có mã CVE-2026-142748.
+
+9
+00:00:31,948 --> 00:00:35,481
+[Minh] Lỗ hổng NemesIIS này nguy hiểm như thế nào vậy Lan?
+
+10
+00:00:35,481 --> 00:00:40,468
+Tôi nghe nói nó ảnh hưởng tới cả IIS, SharePoint và Exchange đúng không?
+
+11
+00:00:40,818 --> 00:00:46,027
+[Lan] Chính xác! Đây là lỗ hổng thực thi mã từ xa RCE tiền xác thực nghiêm trọng,
+
+12
+00:00:46,027 --> 00:00:51,167
+ảnh hưởng đến web server IIS và framework ASP.NET classic. Theo VulnCheck,
+
+13
+00:00:51,167 --> 00:00:56,793
+nó ảnh hưởng tới hàng triệu máy chủ kết nối internet và mở ra con đường khai thác
+
+14
+00:00:56,793 --> 00:00:57,834
+cực kỳ dễ dàng.
+
+15
+00:00:58,184 --> 00:01:01,460
+[Minh] Thật đáng lo ngại! Không chỉ Microsoft,
+
+16
+00:01:01,460 --> 00:01:08,348
+hệ điều hành Linux cũng vừa ghi nhận một lỗ hổng tồn tại tới 26 năm trong thư viện
+
+17
+00:01:08,348 --> 00:01:12,464
+glibc, mã hiệu CVE-2026-136270 với điểm CVSS 7.8.
+
+18
+00:01:12,814 --> 00:01:14,734
+[Lan] Tồn tại từ tháng 11 năm 2000,
+
+19
+00:01:14,734 --> 00:01:18,706
+lỗ hổng này ảnh hưởng đến các phiên bản glibc từ 2.2 trở đi,
+
+20
+00:01:18,706 --> 00:01:24,134
+cho phép kẻ tấn công cục bộ leo thang quyền hạn thông qua các chương trình setuid.
+
+21
+00:01:24,134 --> 00:01:27,310
+Rất may là Ubuntu và Debian đã phát hành bản vá.
+
+22
+00:01:27,660 --> 00:01:29,232
+[Minh] Chuyển sang mảng container,
+
+23
+00:01:29,232 --> 00:01:34,066
+các nhà nghiên cứu tại Xint vừa phát hiện chuỗi 4 lỗ hổng trong gVisor – sandbox mã
+
+24
+00:01:34,066 --> 00:01:35,231
+nguồn mở của Google.
+
+25
+00:01:35,231 --> 00:01:39,948
+Kẻ tấn công có thể thoát khỏi sandbox và chiếm quyền root trên máy host trong cấu
+
+26
+00:01:39,948 --> 00:01:40,764
+hình mặc định.
+
+27
+00:01:41,114 --> 00:01:45,051
+[Lan] Bản vá cuối cùng cho gVisor đã được phát hành tuần trước rồi.
+
+28
+00:01:45,051 --> 00:01:47,052
+Nhưng với hệ thống Ivanti ITSM,
+
+29
+00:01:47,052 --> 00:01:52,473
+nguy cơ vẫn đang hiện hữu khi các bẫy honeypot vừa phát hiện cuộc tấn công khai thác
+
+30
+00:01:52,473 --> 00:01:56,474
+chỉ một ngày sau khi lỗ hổng điểm CVSS 10 tối đa được công bố.
+
+31
+00:01:56,824 --> 00:01:59,884
+[Minh] Dù chưa rõ chính xác lỗ hổng nào bị nhắm tới,
+
+32
+00:01:59,884 --> 00:02:02,672
+người dùng Ivanti cần nâng cao cảnh giác.
+
+33
+00:02:02,672 --> 00:02:07,840
+Tin tốt là Chrome và Firefox cũng vừa cập nhật để sửa tổng cộng 387 lỗ hổng,
+
+34
+00:02:07,840 --> 00:02:11,036
+bao gồm gần 170 lỗi nghiêm trọng và mức độ cao,
+
+35
+00:02:11,036 --> 00:02:13,552
+chưa có lỗi nào bị khai thác thực tế.
+
+36
+00:02:13,902 --> 00:02:19,251
+[Lan] Hãy nhớ luôn cập nhật phần mềm và hệ thống của bạn ngay lập tức để giữ an toàn.
+
+37
+00:02:19,251 --> 00:02:22,230
+Cảm ơn các bạn đã lắng nghe bản tin hôm nay!
