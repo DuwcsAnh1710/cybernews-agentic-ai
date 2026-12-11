@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "style": "hallmark-gouache",
+  "beats": {
+    "seg07_b2": {
+      "file": "seg07_b2.jpg",
+      "prompt": "a government bulletin board with pinned paper warning notices and a red ribbon, an analyst reading one closely; in the background, a cutaway drawing of a computer as a layered building, the deepest foundation floor highlighted in vermilion. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a government bulletin board with pinned paper warning notices and a red ribbon, an analyst reading one closely; in the background, a cutaway drawing of a computer as a layered building, the deepest foundation floor highlighted in vermilion",
+      "text": "Đáng chú ý là lỗ hổng này bị nhắm mục tiêu trong các cuộc tấn công có sự hỗ trợ của mô hình ngôn ngữ lớn LLM.",
+      "text_hash": "15be1fc02945",
+      "provider": "pollinations"
+    }
+  }
+}

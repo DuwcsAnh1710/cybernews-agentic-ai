@@ -1,0 +1,82 @@
+{
+  "run_id": "run-20261211T025314Z-061c5f65",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "9c4e2559dc9615d9",
+        "source_name": "The Hacker News",
+        "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+        "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+        "published_at": "2026-12-10T18:44:25Z",
+        "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+        "fetched_at": "2026-12-11T02:53:12.070324Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng CVE-2026-147577 trên Fortinet FortiManager và FortiAnalyzer đang bị khai thác thực tế cho phép thực thi mã từ xa không cần xác thực."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "7439ef6d511e00b4",
+        "source_name": "The Hacker News",
+        "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+        "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+        "published_at": "2026-12-10T18:18:28Z",
+        "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+        "fetched_at": "2026-12-11T02:53:12.070324Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Palo Alto Networks cảnh báo lỗ hổng xác thực chữ ký SAML trên PAN-OS (CVE-2026-0342) đang bị khai thác thực tế làm gián đoạn hệ thống tường lửa."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "0063add2f599b5e5",
+        "source_name": "SecurityWeek",
+        "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+        "url": "https://securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev",
+        "published_at": "2026-12-10T14:28:05Z",
+        "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-11T02:53:12.409283Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng Race Condition trong nhân Linux (CVE-2026-52910) bị tấn công hỗ trợ bởi LLM đã được CISA thêm vào danh sách lỗ hổng bị khai thác tích cực."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "57fa9b51a3e43a22",
+        "source_name": "Help Net Security",
+        "title": "HCP Terraform breached, HashiCorp suspends service to contain intrusion",
+        "url": "https://helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended",
+        "published_at": "2026-12-10T13:32:38Z",
+        "summary": "Unauthorized access inside HCP Terraform has led IBM subsidiary HashiCorp to suspend the cloud service, days after the company disclosed malicious activity in its build systems. “An investigation is underway in accordance with our established incident response process and steps have been taken to contain the activity, including suspending HCP Terraform services,” reads the security bulletin. HCP Terraform, previously known as Terraform Cloud and Terraform SaaS, is HashiCorp’s cloud-based service for Terraform, a tool companies … More → The post HCP Terraform breached, HashiCorp suspends service to contain intrusion appeared first on Help Net Security .",
+        "fetched_at": "2026-12-11T02:53:12.772331Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "HashiCorp buộc phải tạm ngưng dịch vụ cloud HCP Terraform do sự cố truy cập trái phép vào hệ thống."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "3f3877bdf8dab69a",
+        "source_name": "SecurityWeek",
+        "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+        "url": "https://securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs",
+        "published_at": "2026-12-10T12:14:25Z",
+        "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-11T02:53:12.409283Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Phần mềm độc hại Turntag nhắm vào hệ thống điều khiển công nghiệp (ICS) đã tấn công hơn 2.000 thiết bị PLC trên toàn cầu."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=3"
+}

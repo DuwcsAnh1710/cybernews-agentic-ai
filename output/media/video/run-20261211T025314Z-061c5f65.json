@@ -1,0 +1,1067 @@
+{
+  "run_id": "run-20261211T025314Z-061c5f65",
+  "video_title": "Cảnh Báo An Ninh Mạng: Lỗ Hổng Thiết Bị Và Mã Độc Turntag",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "width": 1080,
+  "height": 1920,
+  "voice": "vi-VN-NamMinhNeural",
+  "audio_source": "podcast-sliced",
+  "aesthetic": "hallmark-editorial-v2",
+  "under_one_minute": true,
+  "total_duration_sec": 53.808,
+  "scene_count": 6,
+  "preview_only": false,
+  "scenes": [
+    {
+      "scene_no": 1,
+      "speaker": "Minh",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Phát hiện khai thác lỗ hổng bỏ qua xác thực trên Fortinet FortiManager và FortiAnalyzer",
+      "narration": "[Minh] Chào mừng các bạn đến với bản tin an ninh mạng hôm nay. Tôi là Minh, đồng hành cùng chị Lan.",
+      "duration_sec": 6.768,
+      "start_sec": 0.0,
+      "end_sec": 6.768,
+      "slide_image": "run-20261211T025314Z-061c5f65_scenes/scene_01.png",
+      "words": [
+        {
+          "w": "Chào",
+          "s": 0.3,
+          "e": 0.505
+        },
+        {
+          "w": "mừng",
+          "s": 0.505,
+          "e": 0.71
+        },
+        {
+          "w": "các",
+          "s": 0.71,
+          "e": 0.9
+        },
+        {
+          "w": "bạn",
+          "s": 0.9,
+          "e": 1.089
+        },
+        {
+          "w": "đến",
+          "s": 1.089,
+          "e": 1.279
+        },
+        {
+          "w": "với",
+          "s": 1.279,
+          "e": 1.468
+        },
+        {
+          "w": "bản",
+          "s": 1.468,
+          "e": 1.658
+        },
+        {
+          "w": "tin",
+          "s": 1.658,
+          "e": 1.847
+        },
+        {
+          "w": "an",
+          "s": 1.847,
+          "e": 2.021
+        },
+        {
+          "w": "ninh",
+          "s": 2.021,
+          "e": 2.226
+        },
+        {
+          "w": "mạng",
+          "s": 2.226,
+          "e": 2.431
+        },
+        {
+          "w": "hôm",
+          "s": 2.431,
+          "e": 2.621
+        },
+        {
+          "w": "nay.",
+          "s": 2.621,
+          "e": 2.81
+        },
+        {
+          "w": "Tôi",
+          "s": 3.86,
+          "e": 4.037
+        },
+        {
+          "w": "là",
+          "s": 4.037,
+          "e": 4.199
+        },
+        {
+          "w": "Minh,",
+          "s": 4.199,
+          "e": 4.39
+        },
+        {
+          "w": "đồng",
+          "s": 4.73,
+          "e": 4.976
+        },
+        {
+          "w": "hành",
+          "s": 4.976,
+          "e": 5.221
+        },
+        {
+          "w": "cùng",
+          "s": 5.221,
+          "e": 5.467
+        },
+        {
+          "w": "chị",
+          "s": 5.467,
+          "e": 5.693
+        },
+        {
+          "w": "Lan.",
+          "s": 5.693,
+          "e": 5.92
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 6.768,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 2,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Phát hiện khai thác lỗ hổng bỏ qua xác thực trên Fortinet FortiManager và FortiAnalyzer",
+      "narration": "[Lan] Đúng vậy, điểm CVSS lên tới 9.6. Đây là lỗi bỏ qua xác thực trong giao diện quản trị, cho phép kẻ tấn công chưa xác thực thực thi mã từ xa và hiện đã bị khai thác trong thực tế.",
+      "duration_sec": 12.456,
+      "start_sec": 7.008,
+      "end_sec": 19.464,
+      "slide_image": "run-20261211T025314Z-061c5f65_scenes/scene_02.png",
+      "words": [
+        {
+          "w": "Đúng",
+          "s": 0.19,
+          "e": 0.455
+        },
+        {
+          "w": "vậy,",
+          "s": 0.455,
+          "e": 0.7
+        },
+        {
+          "w": "điểm",
+          "s": 1.04,
+          "e": 1.312
+        },
+        {
+          "w": "CVSS",
+          "s": 1.312,
+          "e": 1.584
+        },
+        {
+          "w": "lên",
+          "s": 1.584,
+          "e": 1.835
+        },
+        {
+          "w": "tới",
+          "s": 1.835,
+          "e": 2.086
+        },
+        {
+          "w": "9.6.",
+          "s": 2.086,
+          "e": 2.505
+        },
+        {
+          "w": "Đây",
+          "s": 2.807,
+          "e": 3.058
+        },
+        {
+          "w": "là",
+          "s": 3.058,
+          "e": 3.288
+        },
+        {
+          "w": "lỗi",
+          "s": 3.288,
+          "e": 3.539
+        },
+        {
+          "w": "bỏ",
+          "s": 3.539,
+          "e": 3.77
+        },
+        {
+          "w": "qua",
+          "s": 3.77,
+          "e": 4.021
+        },
+        {
+          "w": "xác",
+          "s": 4.021,
+          "e": 4.272
+        },
+        {
+          "w": "thực",
+          "s": 4.272,
+          "e": 4.544
+        },
+        {
+          "w": "trong",
+          "s": 4.544,
+          "e": 4.836
+        },
+        {
+          "w": "giao",
+          "s": 4.836,
+          "e": 5.108
+        },
+        {
+          "w": "diện",
+          "s": 5.108,
+          "e": 5.38
+        },
+        {
+          "w": "quản",
+          "s": 5.38,
+          "e": 5.652
+        },
+        {
+          "w": "trị,",
+          "s": 5.652,
+          "e": 5.903
+        },
+        {
+          "w": "cho",
+          "s": 6.054,
+          "e": 6.305
+        },
+        {
+          "w": "phép",
+          "s": 6.305,
+          "e": 6.577
+        },
+        {
+          "w": "kẻ",
+          "s": 6.577,
+          "e": 6.807
+        },
+        {
+          "w": "tấn",
+          "s": 6.807,
+          "e": 7.058
+        },
+        {
+          "w": "công",
+          "s": 7.058,
+          "e": 7.33
+        },
+        {
+          "w": "chưa",
+          "s": 7.33,
+          "e": 7.602
+        },
+        {
+          "w": "xác",
+          "s": 7.602,
+          "e": 7.853
+        },
+        {
+          "w": "thực",
+          "s": 7.853,
+          "e": 8.125
+        },
+        {
+          "w": "thực",
+          "s": 8.125,
+          "e": 8.397
+        },
+        {
+          "w": "thi",
+          "s": 8.397,
+          "e": 8.648
+        },
+        {
+          "w": "mã",
+          "s": 8.648,
+          "e": 8.878
+        },
+        {
+          "w": "từ",
+          "s": 8.878,
+          "e": 9.108
+        },
+        {
+          "w": "xa",
+          "s": 9.108,
+          "e": 9.339
+        },
+        {
+          "w": "và",
+          "s": 9.339,
+          "e": 9.569
+        },
+        {
+          "w": "hiện",
+          "s": 9.569,
+          "e": 9.841
+        },
+        {
+          "w": "đã",
+          "s": 9.841,
+          "e": 10.071
+        },
+        {
+          "w": "bị",
+          "s": 10.071,
+          "e": 10.302
+        },
+        {
+          "w": "khai",
+          "s": 10.302,
+          "e": 10.573
+        },
+        {
+          "w": "thác",
+          "s": 10.573,
+          "e": 10.845
+        },
+        {
+          "w": "trong",
+          "s": 10.845,
+          "e": 11.138
+        },
+        {
+          "w": "thực",
+          "s": 11.138,
+          "e": 11.41
+        },
+        {
+          "w": "tế.",
+          "s": 11.41,
+          "e": 11.64
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 12.456,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 3,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Palo Alto Networks cảnh báo lỗ hổng SAML trên PAN-OS bị khai thác gây gián đoạn tường lửa",
+      "narration": "[Lan] Lỗ hổng này liên quan đến việc xác thực chữ ký không đúng trong tính năng xác thực SAML, có thể gây gián đoạn hoạt động của tường lửa và cũng đang bị tấn công thực tế.",
+      "duration_sec": 9.624,
+      "start_sec": 19.704,
+      "end_sec": 29.328,
+      "slide_image": "run-20261211T025314Z-061c5f65_scenes/scene_03.png",
+      "words": [
+        {
+          "w": "Lỗ",
+          "s": 0.22,
+          "e": 0.428
+        },
+        {
+          "w": "hổng",
+          "s": 0.428,
+          "e": 0.674
+        },
+        {
+          "w": "này",
+          "s": 0.674,
+          "e": 0.901
+        },
+        {
+          "w": "liên",
+          "s": 0.901,
+          "e": 1.147
+        },
+        {
+          "w": "quan",
+          "s": 1.147,
+          "e": 1.393
+        },
+        {
+          "w": "đến",
+          "s": 1.393,
+          "e": 1.62
+        },
+        {
+          "w": "việc",
+          "s": 1.62,
+          "e": 1.866
+        },
+        {
+          "w": "xác",
+          "s": 1.866,
+          "e": 2.093
+        },
+        {
+          "w": "thực",
+          "s": 2.093,
+          "e": 2.339
+        },
+        {
+          "w": "chữ",
+          "s": 2.339,
+          "e": 2.566
+        },
+        {
+          "w": "ký",
+          "s": 2.566,
+          "e": 2.774
+        },
+        {
+          "w": "không",
+          "s": 2.774,
+          "e": 3.039
+        },
+        {
+          "w": "đúng",
+          "s": 3.039,
+          "e": 3.285
+        },
+        {
+          "w": "trong",
+          "s": 3.285,
+          "e": 3.549
+        },
+        {
+          "w": "tính",
+          "s": 3.549,
+          "e": 3.795
+        },
+        {
+          "w": "năng",
+          "s": 3.795,
+          "e": 4.041
+        },
+        {
+          "w": "xác",
+          "s": 4.041,
+          "e": 4.268
+        },
+        {
+          "w": "thực",
+          "s": 4.268,
+          "e": 4.514
+        },
+        {
+          "w": "SAML,",
+          "s": 4.514,
+          "e": 4.76
+        },
+        {
+          "w": "có",
+          "s": 5.11,
+          "e": 5.295
+        },
+        {
+          "w": "thể",
+          "s": 5.295,
+          "e": 5.498
+        },
+        {
+          "w": "gây",
+          "s": 5.498,
+          "e": 5.7
+        },
+        {
+          "w": "gián",
+          "s": 5.7,
+          "e": 5.919
+        },
+        {
+          "w": "đoạn",
+          "s": 5.919,
+          "e": 6.138
+        },
+        {
+          "w": "hoạt",
+          "s": 6.138,
+          "e": 6.357
+        },
+        {
+          "w": "động",
+          "s": 6.357,
+          "e": 6.576
+        },
+        {
+          "w": "của",
+          "s": 6.576,
+          "e": 6.778
+        },
+        {
+          "w": "tường",
+          "s": 6.778,
+          "e": 7.013
+        },
+        {
+          "w": "lửa",
+          "s": 7.013,
+          "e": 7.216
+        },
+        {
+          "w": "và",
+          "s": 7.216,
+          "e": 7.401
+        },
+        {
+          "w": "cũng",
+          "s": 7.401,
+          "e": 7.62
+        },
+        {
+          "w": "đang",
+          "s": 7.62,
+          "e": 7.839
+        },
+        {
+          "w": "bị",
+          "s": 7.839,
+          "e": 8.024
+        },
+        {
+          "w": "tấn",
+          "s": 8.024,
+          "e": 8.227
+        },
+        {
+          "w": "công",
+          "s": 8.227,
+          "e": 8.446
+        },
+        {
+          "w": "thực",
+          "s": 8.446,
+          "e": 8.665
+        },
+        {
+          "w": "tế.",
+          "s": 8.665,
+          "e": 8.85
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 9.624,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 4,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "CISA KEV bổ sung lỗ hổng Linux Kernel liên quan đến các cuộc tấn công hỗ trợ bởi LLM",
+      "narration": "[Lan] Đây là lỗi race condition có thể dẫn đến thực thi mã tùy ý với quyền root. Đáng chú ý là lỗ hổng này bị nhắm mục tiêu trong các cuộc tấn công có sự hỗ trợ của mô hình ngôn ngữ lớn LLM.",
+      "duration_sec": 12.6,
+      "start_sec": 29.568,
+      "end_sec": 42.168,
+      "slide_image": "run-20261211T025314Z-061c5f65_scenes/scene_04.png",
+      "words": [
+        {
+          "w": "Đây",
+          "s": 0.24,
+          "e": 0.494
+        },
+        {
+          "w": "là",
+          "s": 0.494,
+          "e": 0.727
+        },
+        {
+          "w": "lỗi",
+          "s": 0.727,
+          "e": 0.98
+        },
+        {
+          "w": "race",
+          "s": 0.98,
+          "e": 1.255
+        },
+        {
+          "w": "condition",
+          "s": 1.255,
+          "e": 1.635
+        },
+        {
+          "w": "có",
+          "s": 1.635,
+          "e": 1.868
+        },
+        {
+          "w": "thể",
+          "s": 1.868,
+          "e": 2.121
+        },
+        {
+          "w": "dẫn",
+          "s": 2.121,
+          "e": 2.375
+        },
+        {
+          "w": "đến",
+          "s": 2.375,
+          "e": 2.629
+        },
+        {
+          "w": "thực",
+          "s": 2.629,
+          "e": 2.904
+        },
+        {
+          "w": "thi",
+          "s": 2.904,
+          "e": 3.157
+        },
+        {
+          "w": "mã",
+          "s": 3.157,
+          "e": 3.39
+        },
+        {
+          "w": "tùy",
+          "s": 3.39,
+          "e": 3.644
+        },
+        {
+          "w": "ý",
+          "s": 3.644,
+          "e": 3.856
+        },
+        {
+          "w": "với",
+          "s": 3.856,
+          "e": 4.109
+        },
+        {
+          "w": "quyền",
+          "s": 4.109,
+          "e": 4.405
+        },
+        {
+          "w": "root.",
+          "s": 4.405,
+          "e": 4.68
+        },
+        {
+          "w": "Đáng",
+          "s": 5.65,
+          "e": 5.895
+        },
+        {
+          "w": "chú",
+          "s": 5.895,
+          "e": 6.122
+        },
+        {
+          "w": "ý",
+          "s": 6.122,
+          "e": 6.311
+        },
+        {
+          "w": "là",
+          "s": 6.311,
+          "e": 6.519
+        },
+        {
+          "w": "lỗ",
+          "s": 6.519,
+          "e": 6.727
+        },
+        {
+          "w": "hổng",
+          "s": 6.727,
+          "e": 6.973
+        },
+        {
+          "w": "này",
+          "s": 6.973,
+          "e": 7.199
+        },
+        {
+          "w": "bị",
+          "s": 7.199,
+          "e": 7.407
+        },
+        {
+          "w": "nhắm",
+          "s": 7.407,
+          "e": 7.653
+        },
+        {
+          "w": "mục",
+          "s": 7.653,
+          "e": 7.88
+        },
+        {
+          "w": "tiêu",
+          "s": 7.88,
+          "e": 8.125
+        },
+        {
+          "w": "trong",
+          "s": 8.125,
+          "e": 8.389
+        },
+        {
+          "w": "các",
+          "s": 8.389,
+          "e": 8.616
+        },
+        {
+          "w": "cuộc",
+          "s": 8.616,
+          "e": 8.861
+        },
+        {
+          "w": "tấn",
+          "s": 8.861,
+          "e": 9.088
+        },
+        {
+          "w": "công",
+          "s": 9.088,
+          "e": 9.334
+        },
+        {
+          "w": "có",
+          "s": 9.334,
+          "e": 9.542
+        },
+        {
+          "w": "sự",
+          "s": 9.542,
+          "e": 9.75
+        },
+        {
+          "w": "hỗ",
+          "s": 9.75,
+          "e": 9.958
+        },
+        {
+          "w": "trợ",
+          "s": 9.958,
+          "e": 10.184
+        },
+        {
+          "w": "của",
+          "s": 10.184,
+          "e": 10.411
+        },
+        {
+          "w": "mô",
+          "s": 10.411,
+          "e": 10.619
+        },
+        {
+          "w": "hình",
+          "s": 10.619,
+          "e": 10.864
+        },
+        {
+          "w": "ngôn",
+          "s": 10.864,
+          "e": 11.11
+        },
+        {
+          "w": "ngữ",
+          "s": 11.11,
+          "e": 11.337
+        },
+        {
+          "w": "lớn",
+          "s": 11.337,
+          "e": 11.563
+        },
+        {
+          "w": "LLM.",
+          "s": 11.563,
+          "e": 11.79
+        }
+      ],
+      "illustrations": [
+        {
+          "file": "seg07_b2.jpg",
+          "start_sec": 0.0,
+          "end_sec": 5.3,
+          "caption": "Ảnh minh họa biên tập"
+        },
+        {
+          "file": "seg07_b2.jpg",
+          "start_sec": 5.3,
+          "end_sec": 12.6,
+          "caption": "Minh họa AI theo lời thoại, tạo bằng Pollinations Flux"
+        }
+      ]
+    },
+    {
+      "scene_no": 5,
+      "speaker": "Lan",
+      "category_label": "Bản tin phân tích an ninh mạng",
+      "on_screen_text": "Mã độc ICS thứ 10 'Turntag' tấn công hàng trăm thiết bị PLC trên toàn thế giới",
+      "narration": "[Lan] Chiến dịch tấn công này đã nhắm vào hơn 2.000 bộ điều khiển công nghiệp PLC trên toàn thế giới, gây ảnh hưởng nghiêm trọng đến hạ tầng.",
+      "duration_sec": 7.656,
+      "start_sec": 42.408,
+      "end_sec": 50.064,
+      "slide_image": "run-20261211T025314Z-061c5f65_scenes/scene_05.png",
+      "words": [
+        {
+          "w": "Chiến",
+          "s": 0.3,
+          "e": 0.546
+        },
+        {
+          "w": "dịch",
+          "s": 0.546,
+          "e": 0.775
+        },
+        {
+          "w": "tấn",
+          "s": 0.775,
+          "e": 0.986
+        },
+        {
+          "w": "công",
+          "s": 0.986,
+          "e": 1.215
+        },
+        {
+          "w": "này",
+          "s": 1.215,
+          "e": 1.427
+        },
+        {
+          "w": "đã",
+          "s": 1.427,
+          "e": 1.62
+        },
+        {
+          "w": "nhắm",
+          "s": 1.62,
+          "e": 1.849
+        },
+        {
+          "w": "vào",
+          "s": 1.849,
+          "e": 2.06
+        },
+        {
+          "w": "hơn",
+          "s": 2.06,
+          "e": 2.272
+        },
+        {
+          "w": "2.000",
+          "s": 2.272,
+          "e": 2.659
+        },
+        {
+          "w": "bộ",
+          "s": 2.659,
+          "e": 2.853
+        },
+        {
+          "w": "điều",
+          "s": 2.853,
+          "e": 3.082
+        },
+        {
+          "w": "khiển",
+          "s": 3.082,
+          "e": 3.328
+        },
+        {
+          "w": "công",
+          "s": 3.328,
+          "e": 3.557
+        },
+        {
+          "w": "nghiệp",
+          "s": 3.557,
+          "e": 3.821
+        },
+        {
+          "w": "PLC",
+          "s": 3.821,
+          "e": 4.032
+        },
+        {
+          "w": "trên",
+          "s": 4.032,
+          "e": 4.261
+        },
+        {
+          "w": "toàn",
+          "s": 4.261,
+          "e": 4.49
+        },
+        {
+          "w": "thế",
+          "s": 4.49,
+          "e": 4.701
+        },
+        {
+          "w": "giới,",
+          "s": 4.701,
+          "e": 4.93
+        },
+        {
+          "w": "gây",
+          "s": 5.28,
+          "e": 5.47
+        },
+        {
+          "w": "ảnh",
+          "s": 5.47,
+          "e": 5.66
+        },
+        {
+          "w": "hưởng",
+          "s": 5.66,
+          "e": 5.881
+        },
+        {
+          "w": "nghiêm",
+          "s": 5.881,
+          "e": 6.119
+        },
+        {
+          "w": "trọng",
+          "s": 6.119,
+          "e": 6.34
+        },
+        {
+          "w": "đến",
+          "s": 6.34,
+          "e": 6.53
+        },
+        {
+          "w": "hạ",
+          "s": 6.53,
+          "e": 6.704
+        },
+        {
+          "w": "tầng.",
+          "s": 6.704,
+          "e": 6.91
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 7.656,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 6,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Phát hiện khai thác lỗ hổng bỏ qua xác thực trên Fortinet FortiManager và FortiAnalyzer",
+      "narration": "[Lan] Xin chào và hẹn gặp lại trong các tập tiếp theo!",
+      "duration_sec": 3.504,
+      "start_sec": 50.304,
+      "end_sec": 53.808,
+      "slide_image": "run-20261211T025314Z-061c5f65_scenes/scene_06.png",
+      "words": [
+        {
+          "w": "Xin",
+          "s": 0.32,
+          "e": 0.538
+        },
+        {
+          "w": "chào",
+          "s": 0.538,
+          "e": 0.774
+        },
+        {
+          "w": "và",
+          "s": 0.774,
+          "e": 0.974
+        },
+        {
+          "w": "hẹn",
+          "s": 0.974,
+          "e": 1.192
+        },
+        {
+          "w": "gặp",
+          "s": 1.192,
+          "e": 1.41
+        },
+        {
+          "w": "lại",
+          "s": 1.41,
+          "e": 1.628
+        },
+        {
+          "w": "trong",
+          "s": 1.628,
+          "e": 1.882
+        },
+        {
+          "w": "các",
+          "s": 1.882,
+          "e": 2.1
+        },
+        {
+          "w": "tập",
+          "s": 2.1,
+          "e": 2.318
+        },
+        {
+          "w": "tiếp",
+          "s": 2.318,
+          "e": 2.554
+        },
+        {
+          "w": "theo!",
+          "s": 2.554,
+          "e": 2.79
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 3.504,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    }
+  ],
+  "files": {
+    "video": "run-20261211T025314Z-061c5f65.mp4",
+    "subtitles": "run-20261211T025314Z-061c5f65.srt",
+    "metadata": "run-20261211T025314Z-061c5f65.json",
+    "cover": "run-20261211T025314Z-061c5f65_cover.png",
+    "hyperframes": "run-20261211T025314Z-061c5f65_hyperframes"
+  },
+  "created_at": "2026-12-11T02:56:34.013618+00:00"
+}

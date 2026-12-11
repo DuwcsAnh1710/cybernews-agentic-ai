@@ -1,0 +1,347 @@
+{
+  "run_id": "run-20261211T025314Z-061c5f65",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: Nhiều lỗ hổng nghiêm trọng bị khai thác và mã độc Turntag tấn công ICS",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật các thông tin quan trọng về lỗ hổng nghiêm trọng trên thiết bị Fortinet và Palo Alto Networks đang bị khai thác thực tế. Bên cạnh đó là các cảnh báo về lỗ hổng Linux Kernel trong danh sách CISA KEV, sự cố truy cập trái phép tại HCP Terraform và mã độc Turntag tấn công hệ thống điều khiển công nghiệp.",
+    "sections": [
+      {
+        "heading": "Phát hiện khai thác lỗ hổng bỏ qua xác thực trên Fortinet FortiManager và FortiAnalyzer",
+        "body": {
+          "text": "Fortinet vừa công bố lỗ hổng nghiêm trọng CVE-2026-147577 (điểm CVSS: 9.6) ảnh hưởng đến FortiManager và FortiAnalyzer đang bị khai thác thực tế. Lỗ hổng này liên quan đến lỗi bỏ qua xác thực (authentication bypass - cơ chế xác minh danh tính người dùng bị lọt lưới) trong giao diện quản trị administrative interface. Việc xác thực không đúng cách (CWE-287) cho phép kẻ tấn công chưa xác thực thực thi mã trái phép trên hệ thống.",
+          "cited_article_ids": [
+            "9c4e2559dc9615d9"
+          ]
+        }
+      },
+      {
+        "heading": "Palo Alto Networks cảnh báo lỗ hổng SAML trên PAN-OS bị khai thác gây gián đoạn tường lửa",
+        "body": {
+          "text": "Palo Alto Networks đã công bố chi tiết về lỗ hổng an ninh nghiêm trọng CVE-2026-0342 (điểm CVSS: 8.3) trong phần mềm PAN-OS đang bị khai thác thực tế. Đây là lỗ hổng kiểm tra chữ ký không đúng cách (improper signature validation) trong tính năng xác thực SAML (Security Assertion Markup Language). Lỗi này cho phép kẻ tấn công gây gián đoạn hoạt động của các hệ thống tường lửa.",
+          "cited_article_ids": [
+            "7439ef6d511e00b4"
+          ]
+        }
+      },
+      {
+        "heading": "CISA KEV bổ sung lỗ hổng Linux Kernel liên quan đến các cuộc tấn công hỗ trợ bởi LLM",
+        "body": {
+          "text": "CISA đã thêm lỗ hổng race condition (tình trạng tranh chấp tài nguyên) mang mã hiệu CVE-2026-52910 trên Linux Kernel vào danh mục KEV (Known Exploited Vulnerabilities). Lỗ hổng này đang bị nhắm mục tiêu trong các cuộc tấn công có sự hỗ trợ của mô hình ngôn ngữ lớn (LLM-assisted attacks) và có thể dẫn đến việc thực thi mã tùy ý với quyền truy cập cao nhất (root privileges).",
+          "cited_article_ids": [
+            "0063add2f599b5e5"
+          ]
+        }
+      },
+      {
+        "heading": "HCP Terraform bị truy cập trái phép khiến HashiCorp phải tạm dừng dịch vụ",
+        "body": {
+          "text": "HashiCorp, công ty con của IBM, đã tạm dừng dịch vụ đám mây HCP Terraform (trước đây là Terraform Cloud) nhằm ngăn chặn sự cố truy cập trái phép. Động thái này diễn ra vài ngày sau khi công ty phát hiện hoạt động độc hại trong hệ thống build. HashiCorp đang tiến hành điều tra theo quy trình ứng cứu sự cố và áp dụng các biện pháp thắt chặt an ninh.",
+          "cited_article_ids": [
+            "57fa9b51a3e43a22"
+          ]
+        }
+      },
+      {
+        "heading": "Mã độc ICS thứ 10 'Turntag' tấn công hàng trăm thiết bị PLC trên toàn thế giới",
+        "body": {
+          "text": "Mã độc công nghiệp ICS (Industrial Control Systems) mới được ghi nhận có tên 'Turntag' đã xuất hiện trong một chiến dịch tấn công quy mô lớn. Mã độc này đã nhắm mục tiêu vào hơn 2.000 bộ điều khiển công nghiệp (PLCs - Programmable Logic Controllers) trên toàn thế giới, đánh dấu là phần mềm độc hại ICS thứ 10 được phát hiện.",
+          "cited_article_ids": [
+            "3f3877bdf8dab69a"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Lỗ Hổng Thiết Bị Doanh Nghiệp Và Mã Độc Turntag",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng hôm nay. Tôi là Minh, đồng hành cùng chị Lan.",
+          "cited_article_ids": [
+            "9c4e2559dc9615d9",
+            "7439ef6d511e00b4",
+            "0063add2f599b5e5",
+            "57fa9b51a3e43a22",
+            "3f3877bdf8dab69a"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào tất cả các bạn. Hôm nay chúng ta có nhiều thông tin quan trọng về các lỗ hổng đang bị khai thác thực tế.",
+          "cited_article_ids": [
+            "9c4e2559dc9615d9",
+            "7439ef6d511e00b4",
+            "0063add2f599b5e5",
+            "57fa9b51a3e43a22",
+            "3f3877bdf8dab69a"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đầu tiên là cảnh báo khẩn từ Fortinet. Họ vừa công bố lỗ hổng nghiêm trọng CVE-2026-147577 trên FortiManager và FortiAnalyzer.",
+          "cited_article_ids": [
+            "9c4e2559dc9615d9"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đúng vậy, điểm CVSS lên tới 9.6. Đây là lỗi bỏ qua xác thực trong giao diện quản trị, cho phép kẻ tấn công chưa xác thực thực thi mã từ xa và hiện đã bị khai thác trong thực tế.",
+          "cited_article_ids": [
+            "9c4e2559dc9615d9"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Không chỉ Fortinet, Palo Alto Networks cũng cảnh báo về lỗ hổng CVE-2026-0342 trên phần mềm PAN-OS với điểm CVSS 8.3.",
+          "cited_article_ids": [
+            "7439ef6d511e00b4"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Lỗ hổng này liên quan đến việc xác thực chữ ký không đúng trong tính năng xác thực SAML, có thể gây gián đoạn hoạt động của tường lửa và cũng đang bị tấn công thực tế.",
+          "cited_article_ids": [
+            "7439ef6d511e00b4"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Tiếp theo là thông tin từ CISA khi họ bổ sung lỗ hổng Linux Kernel CVE-2026-52910 vào danh mục KEV.",
+          "cited_article_ids": [
+            "0063add2f599b5e5"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đây là lỗi race condition có thể dẫn đến thực thi mã tùy ý với quyền root. Đáng chú ý là lỗ hổng này bị nhắm mục tiêu trong các cuộc tấn công có sự hỗ trợ của mô hình ngôn ngữ lớn LLM.",
+          "cited_article_ids": [
+            "0063add2f599b5e5"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chuyển sang mảng dịch vụ đám mây, HashiCorp - công ty con của IBM - vừa tạm dừng dịch vụ HCP Terraform do bị truy cập trái phép.",
+          "cited_article_ids": [
+            "57fa9b51a3e43a22"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Sự cố này xảy ra vài ngày sau khi họ phát hiện hoạt động độc hại trong hệ thống build. Họ đã chủ động tạm dừng dịch vụ để ngăn chặn và điều tra theo quy trình.",
+          "cited_article_ids": [
+            "57fa9b51a3e43a22"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Cuối cùng là tin tức về an ninh hệ thống điều khiển công nghiệp ICS. Mã độc Turntag - mẫu mã độc ICS thứ 10 được ghi nhận - vừa được phát hiện.",
+          "cited_article_ids": [
+            "3f3877bdf8dab69a"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chiến dịch tấn công này đã nhắm vào hơn 2.000 bộ điều khiển công nghiệp PLC trên toàn thế giới, gây ảnh hưởng nghiêm trọng đến hạ tầng.",
+          "cited_article_ids": [
+            "3f3877bdf8dab69a"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Các sự cố trên cho thấy tầm quan trọng của việc cập nhật bản vá và giám sát hệ thống liên tục. Cảm ơn các bạn đã lắng nghe.",
+          "cited_article_ids": [
+            "9c4e2559dc9615d9",
+            "7439ef6d511e00b4",
+            "0063add2f599b5e5",
+            "57fa9b51a3e43a22",
+            "3f3877bdf8dab69a"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Xin chào và hẹn gặp lại trong các tập tiếp theo!",
+          "cited_article_ids": [
+            "9c4e2559dc9615d9",
+            "7439ef6d511e00b4",
+            "0063add2f599b5e5",
+            "57fa9b51a3e43a22",
+            "3f3877bdf8dab69a"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo An Ninh Mạng: Lỗ Hổng Thiết Bị Và Mã Độc Turntag",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO AN NINH MẠNG MỚI NHẤT",
+        "narration": {
+          "text": "Cùng điểm qua những sự cố an ninh mạng nghiêm trọng vừa được ghi nhận!",
+          "cited_article_ids": [
+            "9c4e2559dc9615d9",
+            "7439ef6d511e00b4",
+            "0063add2f599b5e5",
+            "57fa9b51a3e43a22",
+            "3f3877bdf8dab69a"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Fortinet CVE-2026-147577 (CVSS 9.6)",
+        "narration": {
+          "text": "Fortinet cảnh báo lỗ hổng CVE-2026-147577 trên FortiManager cho phép chiếm quyền điều khiển đang bị khai thác.",
+          "cited_article_ids": [
+            "9c4e2559dc9615d9"
+          ]
+        },
+        "duration_sec": 13.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Palo Alto PAN-OS CVE-2026-0342",
+        "narration": {
+          "text": "Palo Alto Networks cảnh báo lỗi xác thực SAML CVE-2026-0342 gây gián đoạn tường lửa PAN-OS.",
+          "cited_article_ids": [
+            "7439ef6d511e00b4"
+          ]
+        },
+        "duration_sec": 13.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Linux Kernel CVE-2026-52910 vào CISA KEV",
+        "narration": {
+          "text": "CISA thêm lỗi Linux Kernel CVE-2026-52910 vào KEV do bị tấn công hỗ trợ bởi LLM để chiếm quyền root.",
+          "cited_article_ids": [
+            "0063add2f599b5e5"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "HCP Terraform Tạm Dừng Dịch Vụ",
+        "narration": {
+          "text": "HashiCorp tạm dừng dịch vụ HCP Terraform sau khi phát hiện truy cập trái phép vào hệ thống.",
+          "cited_article_ids": [
+            "57fa9b51a3e43a22"
+          ]
+        },
+        "duration_sec": 13.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Mã Độc ICS Turntag Tấn Công PLC",
+        "narration": {
+          "text": "Mã độc ICS thứ 10 Turntag vừa bị phát hiện đã tấn công hơn 2.000 bộ điều khiển PLC toàn cầu.",
+          "cited_article_ids": [
+            "3f3877bdf8dab69a"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "CẬP NHẬT BẢN VÁ NGAY HÔM NAY!",
+        "narration": {
+          "text": "Hãy kiểm tra và cập nhật bản vá an ninh ngay lập tức để bảo vệ hệ thống của bạn!",
+          "cited_article_ids": [
+            "9c4e2559dc9615d9",
+            "7439ef6d511e00b4",
+            "0063add2f599b5e5",
+            "57fa9b51a3e43a22",
+            "3f3877bdf8dab69a"
+          ]
+        },
+        "duration_sec": 10.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Cập nhật an ninh mạng nổi bật:\n- Fortinet & Palo Alto Networks cảnh báo các lỗ hổng nghiêm trọng (CVE-2026-147577, CVE-2026-0342) đang bị khai thác thực tế.\n- CISA thêm lỗ hổng Linux Kernel (CVE-2026-52910) vào danh sách KEV do nguy cơ tấn công hỗ trợ bởi LLM.\n- HashiCorp tạm dừng HCP Terraform sau sự cố thâm nhập.\n- Phát hiện mã độc ICS Turntag tấn công hơn 2.000 thiết bị PLC toàn cầu.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#Fortinet",
+        "#PaloAlto",
+        "#Linux",
+        "#Turntag"
+      ],
+      "cited_article_ids": [
+        "9c4e2559dc9615d9",
+        "7439ef6d511e00b4",
+        "0063add2f599b5e5",
+        "57fa9b51a3e43a22",
+        "3f3877bdf8dab69a"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Tổng hợp tin tức an ninh mạng mới nhất:\n\n1. Fortinet công bố lỗ hổng bỏ qua xác thực CVE-2026-147577 trên FortiManager và FortiAnalyzer đang bị khai thác.\n2. Palo Alto Networks cảnh báo lỗ hổng SAML CVE-2026-0342 ảnh hưởng thiết bị PAN-OS.\n3. Lỗ hổng Linux Kernel CVE-2026-52910 bị tấn công thông qua sự hỗ trợ của LLM đã được CISA đưa vào KEV.\n4. HashiCorp tạm ngưng HCP Terraform để cô lập sự cố truy cập trái phép.\n5. Mã độc Turntag nhắm vào hơn 2.000 bộ điều khiển PLC trên toàn thế giới.",
+      "hashtags": [
+        "#TinTucAnNinhMang",
+        "#LoiHongPhanMem",
+        "#HCPTerraform",
+        "#ICSMalware"
+      ],
+      "cited_article_ids": [
+        "9c4e2559dc9615d9",
+        "7439ef6d511e00b4",
+        "0063add2f599b5e5",
+        "57fa9b51a3e43a22",
+        "3f3877bdf8dab69a"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Tin an ninh mạng HOT: Khai thác lỗ hổng Fortinet & Palo Alto Networks; CISA thêm lỗ hổng Linux vào KEV; HCP Terraform dừng dịch vụ do sự cố; Mã độc Turntag tấn công 2.000 PLC!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#SecurityNews",
+        "#TechNews",
+        "#HackerNews"
+      ],
+      "cited_article_ids": [
+        "9c4e2559dc9615d9",
+        "7439ef6d511e00b4",
+        "0063add2f599b5e5",
+        "57fa9b51a3e43a22",
+        "3f3877bdf8dab69a"
+      ]
+    }
+  ]
+}
