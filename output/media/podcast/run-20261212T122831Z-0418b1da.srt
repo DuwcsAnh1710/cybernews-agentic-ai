@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:04,615
+[Minh] Chào mừng các bạn đến với bản tin An toàn thông tin tuần này! Tôi là Minh,
+
+2
+00:00:04,615 --> 00:00:09,792
+và hôm nay chúng ta sẽ điểm qua những sự cố an ninh mạng nổi bật vừa được ghi nhận.
+
+3
+00:00:10,142 --> 00:00:12,430
+[Lan] Chào anh Minh và các khán giả.
+
+4
+00:00:12,430 --> 00:00:18,532
+Thông tin đầu tiên cực kỳ khẩn cấp dành cho các quản trị viên hệ thống Microsoft
+
+5
+00:00:18,532 --> 00:00:24,329
+IIS. Microsoft vừa phải phát hành một bản vá khẩn ngoài kế hoạch cho lỗ hổng
+
+6
+00:00:24,329 --> 00:00:25,550
+CVE-2026-105519.
+
+7
+00:00:25,900 --> 00:00:29,638
+[Minh] Đúng vậy Lan. Lỗ hổng path equivalence này có điểm CVSS 8.1,
+
+8
+00:00:29,638 --> 00:00:34,747
+cho phép kẻ tấn công chưa xác thực vượt qua các hạn chế truy cập ứng dụng chỉ bằng
+
+9
+00:00:34,747 --> 00:00:36,927
+cách gửi yêu cầu được tạo đặc biệt.
+
+10
+00:00:36,927 --> 00:00:42,160
+Lỗ hổng này đang bị khai thác thực tế nên các quản trị viên vừa vá lỗi NemesIIS tuần
+
+11
+00:00:42,160 --> 00:00:43,780
+này lại cần cập nhật ngay.
+
+12
+00:00:44,130 --> 00:00:47,846
+[Lan] Chuyển sang tin tức về các vụ rò rỉ dữ liệu quy mô lớn,
+
+13
+00:00:47,846 --> 00:00:53,318
+công ty Avant vừa xác nhận một sự cố lộ dữ liệu ảnh hưởng đến gần 11 triệu người.
+
+14
+00:00:53,318 --> 00:00:57,642
+Đây được đánh giá là một trong những vụ rò rỉ lớn nhất năm 2026.
+
+15
+00:00:57,992 --> 00:00:58,947
+[Minh] Không chỉ Avant,
+
+16
+00:00:58,947 --> 00:01:03,842
+GitHub mới đây cũng lên tiếng xác nhận dữ liệu khách hàng đã bị lấy cắp trong cuộc
+
+17
+00:01:03,842 --> 00:01:07,961
+tấn công mạng hồi tháng 5. Một đơn vị đánh giá độc lập phát hiện tên,
+
+18
+00:01:07,961 --> 00:01:12,916
+thông tin liên hệ công việc và chi tiết tài khoản nằm trong số 4.300 repository nội
+
+19
+00:01:12,916 --> 00:01:14,528
+bộ bị kẻ tấn công sao chép.
+
+20
+00:01:14,878 --> 00:01:20,817
+[Lan] Một thông tin đáng chú ý khác liên quan đến công cụ phát triển phần mềm Vite.
+
+21
+00:01:20,817 --> 00:01:27,142
+Các tin tặc đang khai thác lỗ hổng nghiêm trọng CVE-2026-140097 với điểm CVSS 9.1.
+
+22
+00:01:27,492 --> 00:01:31,895
+[Minh] Lỗ hổng thoát ký tự không đúng cách này cho phép kẻ tấn công phát tán bộ tải
+
+23
+00:01:31,895 --> 00:01:33,575
+shellcode bằng ngôn ngữ Rust,
+
+24
+00:01:33,575 --> 00:01:38,152
+từ đó triển khai framework chỉ huy và kiểm soát Havoc trên các máy chủ bị chiếm
+
+25
+00:01:38,152 --> 00:01:42,324
+đoạt. Đáng chú ý là shellcode này được ẩn trong dữ liệu hóa học của pin.
+
+26
+00:01:42,674 --> 00:01:44,911
+[Lan] Cuối cùng là thông tin về HashiCorp.
+
+27
+00:01:44,911 --> 00:01:50,006
+Công ty thuộc sở hữu của IBM này vừa xác nhận dịch vụ HCP Terraform bị xâm nhập đã
+
+28
+00:01:50,006 --> 00:01:55,226
+ảnh hưởng đến một nhóm nhỏ khách hàng và họ đã thông báo trực tiếp tới các nạn nhân.
+
+29
+00:01:55,576 --> 00:02:00,635
+[Minh] Dịch vụ HCP Terraform đã phải ngừng hoạt động từ thứ Tư sau khi phát hiện truy cập
+
+30
+00:02:00,635 --> 00:02:03,967
+trái phép và hiện vẫn chưa có thời điểm mở lại cụ thể.
+
+31
+00:02:03,967 --> 00:02:09,088
+Cảm ơn các bạn đã lắng nghe bản tin, hãy luôn chủ động cập nhật các bản vá an toàn!

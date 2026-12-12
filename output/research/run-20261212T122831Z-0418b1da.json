@@ -1,0 +1,84 @@
+{
+  "run_id": "run-20261212T122831Z-0418b1da",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "ef243d870f3f30ff",
+        "source_name": "Help Net Security",
+        "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+        "url": "https://helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation",
+        "published_at": "2026-12-11T10:30:49Z",
+        "summary": "Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned. The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access restrictions by sending a specially crafted request. “Depending on how an application is configured, exploitation could expose sensitive … More → The post Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-12T12:28:29.351079Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Microsoft đã phát hành bản vá khẩn cấp cho lỗ hổng IIS mới (CVE-2026-105519) đang bị khai thác tích cực ngoài thực tế."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "19047f8859728e7b",
+        "source_name": "SecurityWeek",
+        "title": "Avant Data Breach Impacts Close to 11 Million People",
+        "url": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
+        "published_at": "2026-12-11T11:54:55Z",
+        "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-12T12:28:28.925476Z",
+        "topics_matched": [
+          "data breach"
+        ]
+      },
+      "relevance_reason": "Vụ rò rỉ dữ liệu tại công ty tài chính Avant ảnh hưởng đến gần 11 triệu người, trở thành một trong những sự cố lộ dữ liệu lớn nhất năm."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "05135b739b79bc5b",
+        "source_name": "The Hacker News",
+        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "published_at": "2026-12-11T16:41:37Z",
+        "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+        "fetched_at": "2026-12-12T12:28:28.215156Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Kẻ tấn công đang khai thác lỗ hổng nghiêm trọng trong công cụ build Vite để triển khai Havoc C2 thông qua mã shellcode ẩn trong dữ liệu pin."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "4e897eff3b0ce097",
+        "source_name": "The Hacker News",
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "published_at": "2026-12-12T10:53:27Z",
+        "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+        "fetched_at": "2026-12-12T12:28:28.215156Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "HashiCorp xác nhận sự cố gián đoạn dịch vụ HCP Terraform kéo dài nhiều ngày là do bị tấn công mạng xâm nhập làm ảnh hưởng dữ liệu khách hàng."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "2b3b86f93e9eefa8",
+        "source_name": "SecurityWeek",
+        "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+        "url": "https://securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack",
+        "published_at": "2026-12-11T13:32:50Z",
+        "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-12T12:28:28.925476Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "GitHub xác nhận dữ liệu khách hàng doanh nghiệp bị đánh cắp sau khi khoảng 4.300 kho lưu trữ nội bộ bị kẻ tấn công sao chép."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}

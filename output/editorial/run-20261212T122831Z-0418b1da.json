@@ -1,0 +1,291 @@
+{
+  "run_id": "run-20261212T122831Z-0418b1da",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: Microsoft phát hành bản vá khẩn cấp, Avant và GitHub lộ dữ liệu",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật thông tin về bản vá khẩn cấp từ Microsoft cho dịch vụ IIS, lỗ hổng nghiêm trọng trên công cụ Vite bị khai thác và sự cố vi phạm dữ liệu quy mô lớn ảnh hưởng đến Avant, HashiCorp cùng GitHub.",
+    "sections": [
+      {
+        "heading": "Microsoft phát hành bản vá khẩn cấp cho lỗ hổng IIS (CVE-2026-105519)",
+        "body": {
+          "text": "Microsoft vừa cảnh báo và phát hành bản vá ngoài kế hoạch khẩn cấp cho lỗ hổng CVE-2026-105519 (điểm CVSS 8.1) trong dịch vụ Internet Information Services (IIS). Đây là lỗi path equivalence (tương đương đường dẫn) cho phép kẻ tấn công chưa xác thực vượt qua các hạn chế truy cập ứng dụng bằng cách gửi yêu cầu được cấu trúc đặc biệt, qua đó có thể làm lộ thông tin nhạy cảm tùy thuộc vào cấu hình hệ thống.",
+          "cited_article_ids": [
+            "ef243d870f3f30ff"
+          ]
+        }
+      },
+      {
+        "heading": "Sự cố vi phạm dữ liệu tại Avant ảnh hưởng gần 11 triệu người",
+        "body": {
+          "text": "Avant đã trải qua một sự cố vi phạm dữ liệu quy mô lớn, ảnh hưởng đến gần 11 triệu người dùng. Sự cố này được ghi nhận là một trong những vụ rò rỉ dữ liệu lớn nhất được công bố trong năm 2026.",
+          "cited_article_ids": [
+            "19047f8859728e7b"
+          ]
+        }
+      },
+      {
+        "heading": "Kẻ tấn công khai thác lỗ hổng nghiêm trọng trên Vite để triển khai Havoc",
+        "body": {
+          "text": "Hệ thống an ninh phát hiện các đối tượng đe dọa đang khai thác lỗ hổng nghiêm trọng CVE-2026-140097 (điểm CVSS 9.1) - một lỗi thoát ký tự không đúng (improper escaping) trong công cụ xây dựng giao diện và máy chủ phát triển Vite. Lỗ hổng này bị lợi dụng để phân phối bộ tải shellcode viết bằng Rust nhằm triển khai khung điều khiển Havoc command-and-control (C2) lên các máy chủ bị xâm nhập.",
+          "cited_article_ids": [
+            "05135b739b79bc5b"
+          ]
+        }
+      },
+      {
+        "heading": "HashiCorp xác nhận dịch vụ HCP Terraform bị xâm nhập và ngưng hoạt động",
+        "body": {
+          "text": "HashiCorp, công ty thuộc sở hữu của IBM, đã xác nhận sự cố truy cập trái phép vào dịch vụ đám mây HCP Terraform làm ảnh hưởng đến một nhóm nhỏ khách hàng. Dịch vụ này đã phải tạm ngưng hoạt động từ thứ Tư để xử lý sự cố.",
+          "cited_article_ids": [
+            "4e897eff3b0ce097"
+          ]
+        }
+      },
+      {
+        "heading": "GitHub xác nhận dữ liệu khách hàng bị mất trong đợt tấn công mạng tháng 5",
+        "body": {
+          "text": "GitHub đã xác nhận thông qua kết quả đánh giá của bên thứ ba rằng thông tin dữ liệu khách hàng bao gồm tên, liên hệ công việc và chi tiết tài khoản nằm trong khoảng 4.300 kho lưu trữ nội bộ (repositories) đã bị hacker sao chép trong cuộc tấn công vào tháng 5.",
+          "cited_article_ids": [
+            "2b3b86f93e9eefa8"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm tin Bảo mật Công nghệ: Sự cố IIS, Rò rỉ Dữ liệu và Lỗ hổng Vite",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin An toàn thông tin tuần này! Tôi là Minh, và hôm nay chúng ta sẽ điểm qua những sự cố an ninh mạng nổi bật vừa được ghi nhận.",
+          "cited_article_ids": [
+            "ef243d870f3f30ff",
+            "19047f8859728e7b",
+            "05135b739b79bc5b",
+            "4e897eff3b0ce097",
+            "2b3b86f93e9eefa8"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào anh Minh và các khán giả. Thông tin đầu tiên cực kỳ khẩn cấp dành cho các quản trị viên hệ thống Microsoft IIS. Microsoft vừa phải phát hành một bản vá khẩn ngoài kế hoạch cho lỗ hổng CVE-2026-105519.",
+          "cited_article_ids": [
+            "ef243d870f3f30ff"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy Lan. Lỗ hổng path equivalence này có điểm CVSS 8.1, cho phép kẻ tấn công chưa xác thực vượt qua các hạn chế truy cập ứng dụng chỉ bằng cách gửi yêu cầu được tạo đặc biệt. Lỗ hổng này đang bị khai thác thực tế nên các quản trị viên vừa vá lỗi NemesIIS tuần này lại cần cập nhật ngay.",
+          "cited_article_ids": [
+            "ef243d870f3f30ff"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chuyển sang tin tức về các vụ rò rỉ dữ liệu quy mô lớn, công ty Avant vừa xác nhận một sự cố lộ dữ liệu ảnh hưởng đến gần 11 triệu người. Đây được đánh giá là một trong những vụ rò rỉ lớn nhất năm 2026.",
+          "cited_article_ids": [
+            "19047f8859728e7b"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Không chỉ Avant, GitHub mới đây cũng lên tiếng xác nhận dữ liệu khách hàng đã bị lấy cắp trong cuộc tấn công mạng hồi tháng 5. Một đơn vị đánh giá độc lập phát hiện tên, thông tin liên hệ công việc và chi tiết tài khoản nằm trong số 4.300 repository nội bộ bị kẻ tấn công sao chép.",
+          "cited_article_ids": [
+            "2b3b86f93e9eefa8"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Một thông tin đáng chú ý khác liên quan đến công cụ phát triển phần mềm Vite. Các tin tặc đang khai thác lỗ hổng nghiêm trọng CVE-2026-140097 với điểm CVSS 9.1.",
+          "cited_article_ids": [
+            "05135b739b79bc5b"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Lỗ hổng thoát ký tự không đúng cách này cho phép kẻ tấn công phát tán bộ tải shellcode bằng ngôn ngữ Rust, từ đó triển khai framework chỉ huy và kiểm soát Havoc trên các máy chủ bị chiếm đoạt. Đáng chú ý là shellcode này được ẩn trong dữ liệu hóa học của pin.",
+          "cited_article_ids": [
+            "05135b739b79bc5b"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cuối cùng là thông tin về HashiCorp. Công ty thuộc sở hữu của IBM này vừa xác nhận dịch vụ HCP Terraform bị xâm nhập đã ảnh hưởng đến một nhóm nhỏ khách hàng và họ đã thông báo trực tiếp tới các nạn nhân.",
+          "cited_article_ids": [
+            "4e897eff3b0ce097"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Dịch vụ HCP Terraform đã phải ngừng hoạt động từ thứ Tư sau khi phát hiện truy cập trái phép và hiện vẫn chưa có thời điểm mở lại cụ thể. Cảm ơn các bạn đã lắng nghe bản tin, hãy luôn chủ động cập nhật các bản vá an toàn!",
+          "cited_article_ids": [
+            "ef243d870f3f30ff",
+            "19047f8859728e7b",
+            "05135b739b79bc5b",
+            "4e897eff3b0ce097",
+            "2b3b86f93e9eefa8"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Tổng hợp tin tức Bảo mật Cần chú ý",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "Cảnh báo bảo mật công nghệ mới nhất!",
+        "narration": {
+          "text": "Điểm qua những sự cố an ninh mạng nghiêm trọng vừa diễn ra!",
+          "cited_article_ids": [
+            "ef243d870f3f30ff",
+            "19047f8859728e7b",
+            "05135b739b79bc5b",
+            "4e897eff3b0ce097",
+            "2b3b86f93e9eefa8"
+          ]
+        },
+        "duration_sec": 5.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Bản vá khẩn IIS: CVE-2026-105519",
+        "narration": {
+          "text": "Microsoft khẩn cấp vá lỗ hổng CVE-2026-105519 trên IIS đang bị khai thác thực tế.",
+          "cited_article_ids": [
+            "ef243d870f3f30ff"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Avant rò rỉ dữ liệu 11 triệu người",
+        "narration": {
+          "text": "Avant lộ dữ liệu gần 11 triệu người, vụ việc lớn hàng đầu năm 2026.",
+          "cited_article_ids": [
+            "19047f8859728e7b"
+          ]
+        },
+        "duration_sec": 10.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Lỗ hổng Vite CVE-2026-140097 điểm 9.1",
+        "narration": {
+          "text": "Lỗ hổng Vite CVE-2026-140097 bị khai thác để cài đặt Havoc C2 framework.",
+          "cited_article_ids": [
+            "05135b739b79bc5b"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "HCP Terraform bị gián đoạn do vi phạm",
+        "narration": {
+          "text": "HCP Terraform của HashiCorp bị truy cập trái phép, ảnh hưởng một số khách hàng.",
+          "cited_article_ids": [
+            "4e897eff3b0ce097"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "GitHub xác nhận đánh cắp 4.300 repo",
+        "narration": {
+          "text": "GitHub xác nhận dữ liệu khách hàng trong 4.300 repository bị đánh cắp hồi tháng 5.",
+          "cited_article_ids": [
+            "2b3b86f93e9eefa8"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "Cập nhật bản vá ngay hôm nay!",
+        "narration": {
+          "text": "Hãy luôn cập nhật bản vá bảo mật mới nhất để bảo vệ hệ thống của bạn!",
+          "cited_article_ids": [
+            "ef243d870f3f30ff",
+            "19047f8859728e7b",
+            "05135b739b79bc5b",
+            "4e897eff3b0ce097",
+            "2b3b86f93e9eefa8"
+          ]
+        },
+        "duration_sec": 7.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "CẬP NHẬT AN NINH MẠNG NỔI BẬT\n\n- Microsoft vá khẩn cấp lỗ hổng IIS (CVE-2026-105519) đang bị khai thác.\n- Sự cố Avant làm rò rỉ dữ liệu của gần 11 triệu người.\n- Lỗ hổng nghiêm trọng CVE-2026-140097 trên Vite bị lợi dụng để cài đặt khung Havoc C2.\n- Dịch vụ HCP Terraform của HashiCorp ngưng hoạt động do bị truy cập trái phép.\n- GitHub xác nhận 4.300 repository nội bộ bị truy cập làm rò rỉ thông tin khách hàng.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#Microsoft",
+        "#Vite",
+        "#DataBreach",
+        "#GitHub"
+      ],
+      "cited_article_ids": [
+        "ef243d870f3f30ff",
+        "19047f8859728e7b",
+        "05135b739b79bc5b",
+        "4e897eff3b0ce097",
+        "2b3b86f93e9eefa8"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Bản tin An toàn thông tin hôm nay cập nhật các sự cố bảo mật mới nhất:\n\n1. Microsoft tung bản vá khẩn cấp cho lỗ hổng path equivalence (CVE-2026-105519) trên IIS.\n2. Avant công bố sự cố lộ dữ liệu ảnh hưởng gần 11 triệu người.\n3. Lỗ hổng CVE-2026-140097 trong Vite bị khai thác để phát tán Havoc C2.\n4. HashiCorp gián đoạn dịch vụ HCP Terraform do cuộc tấn công mạng.\n5. GitHub xác nhận rò rỉ dữ liệu từ 4.300 kho lưu trữ nội bộ bị đánh cắp.",
+      "hashtags": [
+        "#CyberSecurity",
+        "#BaoMatTinHoc",
+        "#TinTucCongNghe",
+        "#Vulnerabilities"
+      ],
+      "cited_article_ids": [
+        "ef243d870f3f30ff",
+        "19047f8859728e7b",
+        "05135b739b79bc5b",
+        "4e897eff3b0ce097",
+        "2b3b86f93e9eefa8"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Điểm tin bảo mật: Microsoft phát hành bản vá khẩn IIS, Avant rò rỉ dữ liệu 11 triệu người, lỗ hổng Vite bị khai thác cài Havoc C2 và GitHub xác nhận rò rỉ dữ liệu từ 4.300 kho lưu trữ nội bộ.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#BaoMat",
+        "#TechNews"
+      ],
+      "cited_article_ids": [
+        "ef243d870f3f30ff",
+        "19047f8859728e7b",
+        "05135b739b79bc5b",
+        "2b3b86f93e9eefa8"
+      ]
+    }
+  ]
+}
