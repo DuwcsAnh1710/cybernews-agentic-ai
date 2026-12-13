@@ -1,0 +1,82 @@
+{
+  "run_id": "run-20261213T055056Z-eb76bd63",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "4a9f734ad5b74671",
+        "source_name": "Infosecurity Magazine",
+        "title": "Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw",
+        "url": "https://infosecurity-magazine.com/news/microsoft-exploitation-critical-iss",
+        "published_at": "2026-12-11T11:20:00Z",
+        "summary": "Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS",
+        "fetched_at": "2026-12-13T05:50:53.875641Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Microsoft phát hành bản cập nhật khẩn cấp cảnh báo về lỗ hổng IIS cực kỳ nghiêm trọng thứ hai đang bị khai thác tích cực trong thực tế."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "05135b739b79bc5b",
+        "source_name": "The Hacker News",
+        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "published_at": "2026-12-11T16:41:37Z",
+        "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+        "fetched_at": "2026-12-13T05:50:53.313567Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Kẻ tấn công đang khai thác lỗ hổng nghiêm trọng trong công cụ lập trình Vite để phát tán mã độc Havoc thông qua dữ liệu pin."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "19047f8859728e7b",
+        "source_name": "SecurityWeek",
+        "title": "Avant Data Breach Impacts Close to 11 Million People",
+        "url": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
+        "published_at": "2026-12-11T11:54:55Z",
+        "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-13T05:50:53.627541Z",
+        "topics_matched": [
+          "data breach"
+        ]
+      },
+      "relevance_reason": "Vụ rò rỉ dữ liệu tại Avant làm ảnh hưởng gần 11 triệu người, trở thành một trong những sự cố lộ dữ liệu lớn nhất trong năm 2026."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "4e897eff3b0ce097",
+        "source_name": "The Hacker News",
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "published_at": "2026-12-12T10:53:27Z",
+        "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+        "fetched_at": "2026-12-13T05:50:53.313567Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "HashiCorp xác nhận dịch vụ HCP Terraform bị xâm nhập ảnh hưởng đến một số khách hàng và khiến dịch vụ phải ngưng hoạt động."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "87edb950ee93328e",
+        "source_name": "Infosecurity Magazine",
+        "title": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
+        "url": "https://infosecurity-magazine.com/news/china-hackers-exploit-microsoft",
+        "published_at": "2026-12-11T13:15:00Z",
+        "summary": "Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle",
+        "fetched_at": "2026-12-13T05:50:53.875641Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Hacker liên quan đến Trung Quốc bị phát hiện đã khai thác lỗ hổng Microsoft SharePoint từ hai tháng trước khi có bản vá chính thức."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=2; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}

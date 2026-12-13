@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:05,215
+[Minh] Xin chào các bạn nghe đài, chào mừng trở lại với bản tin an toàn thông tin hôm nay.
+
+2
+00:00:05,215 --> 00:00:07,226
+Tôi là Minh, đồng hành cùng Lan.
+
+3
+00:00:07,226 --> 00:00:12,441
+Hôm nay chúng ta có rất nhiều tin tức an ninh mạng đáng chú ý từ các vụ tấn công lỗ
+
+4
+00:00:12,441 --> 00:00:15,960
+hổng phần mềm cho đến những vụ rò rỉ dữ liệu quy mô lớn.
+
+5
+00:00:16,310 --> 00:00:21,372
+[Lan] Chào Minh và xin chào quý khán giả. Đầu tiên là tin tức khẩn cấp từ Microsoft.
+
+6
+00:00:21,372 --> 00:00:26,758
+Họ vừa phát ra cảnh báo yêu cầu người dùng cập nhật khẩn cấp cho một lỗ hổng nghiêm
+
+7
+00:00:26,758 --> 00:00:32,144
+trọng thứ hai liên quan đến ISS, chỉ ít ngày sau khi công bố thông tin về NemesIIS.
+
+8
+00:00:32,144 --> 00:00:34,934
+Lỗ hổng này hiện đang bị khai thác thực tế.
+
+9
+00:00:35,284 --> 00:00:40,713
+[Minh] Tiếp theo là một lỗ hổng nghiêm trọng trong công cụ lập trình giao diện Vite.
+
+10
+00:00:40,713 --> 00:00:46,565
+Lỗ hổng CVE-2026-140097 với điểm CVSS 9.1 liên quan đến lỗi thoát ký tự không đúng.
+
+11
+00:00:46,565 --> 00:00:51,642
+Kẻ tấn công đã khai thác nó để phát tán bộ tải shellcode viết bằng Rust,
+
+12
+00:00:51,642 --> 00:00:53,969
+ẩn trong dữ liệu hóa học của pin,
+
+13
+00:00:53,969 --> 00:00:57,988
+nhằm triển khai framework C2 Havoc lên thiết bị nạn nhân.
+
+14
+00:00:58,338 --> 00:01:02,651
+[Lan] Đáng chú ý không kém là tin tức về vụ rò rỉ dữ liệu tại Avant.
+
+15
+00:01:02,651 --> 00:01:05,781
+Vụ việc này ảnh hưởng tới gần 11 triệu người,
+
+16
+00:01:05,781 --> 00:01:11,346
+trở thành một trong những vụ rò rỉ dữ liệu lớn nhất được công bố trong năm 2026.
+
+17
+00:01:11,696 --> 00:01:16,617
+[Minh] Chuyển sang lĩnh vực hạ tầng đám mây, HashiCorp - công ty thuộc sở hữu của IBM -
+
+18
+00:01:16,617 --> 00:01:19,693
+đã xác nhận vụ xâm nhập vào dịch vụ HCP Terraform.
+
+19
+00:01:19,693 --> 00:01:24,614
+Sự cố ảnh hưởng đến một nhóm nhỏ khách hàng và khiến dịch vụ này phải ngừng hoạt
+
+20
+00:01:24,614 --> 00:01:26,336
+động từ thứ Tư để khắc phục.
+
+21
+00:01:26,686 --> 00:01:27,229
+[Lan] Cuối cùng,
+
+22
+00:01:27,229 --> 00:01:31,623
+các nghiên cứu sinh từ Google Cloud phát hiện nhóm hacker Plume Castle có liên hệ
+
+23
+00:01:31,623 --> 00:01:36,072
+với Trung Quốc đã khai thác lỗ hổng Microsoft SharePoint để tấn công các tổ chức ở
+
+24
+00:01:36,072 --> 00:01:39,598
+Bắc Mỹ và Châu Âu, trước khi bản vá được phát hành tới hai tháng.
+
+25
+00:01:39,948 --> 00:01:44,930
+[Minh] Những sự kiện này cho thấy tầm quan trọng của việc duy trì cập nhật bản vá và giám
+
+26
+00:01:44,930 --> 00:01:49,548
+sát hệ thống liên tục. Cảm ơn Lan và hẹn gặp lại các bạn trong số tiếp theo!

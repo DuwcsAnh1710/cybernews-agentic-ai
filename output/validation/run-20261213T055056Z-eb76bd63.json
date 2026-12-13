@@ -1,0 +1,56 @@
+{
+  "run_id": "run-20261213T055056Z-eb76bd63",
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "W_PODCAST_LENGTH",
+      "severity": "warning",
+      "path": "podcast.segments",
+      "message": "Total podcast words (377) outside target range [480, 720] (target 600 ± 20%)",
+      "evidence": "377 words (expected 480-720)"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[2].body.text",
+      "message": "Section body word count (51) outside allowed range [60, 120]",
+      "evidence": "51 words"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[3].body.text",
+      "message": "Section body word count (59) outside allowed range [60, 120]",
+      "evidence": "59 words"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[4].body.text",
+      "message": "Section body word count (56) outside allowed range [60, 120]",
+      "evidence": "56 words"
+    },
+    {
+      "code": "W_CLAIM_NOT_IN_SOURCE",
+      "severity": "warning",
+      "path": "digest.sections[3].body.text",
+      "message": "Claim review (not_in_source): Nguồn A4 xác nhận HashiCorp là công ty thuộc sở hữu của IBM ('IBM-owned company'), không phải là một công cụ.",
+      "evidence": "công cụ thuộc sở hữu của IBM"
+    },
+    {
+      "code": "W_CLAIM_NOT_IN_SOURCE",
+      "severity": "warning",
+      "path": "podcast.segments[5].line.text",
+      "message": "Claim review (not_in_source): Nguồn A5 ghi nhận 'Google Cloud researchers' (các nhà nghiên cứu của Google Cloud), không phải 'nghiên cứu sinh'.",
+      "evidence": "các nghiên cứu sinh từ Google Cloud"
+    }
+  ],
+  "checks_run": [
+    "layer1_structural",
+    "layer2_source_consistency",
+    "layer3_llm_claim_review (findings=2, dropped=0)"
+  ],
+  "llm_review": "done",
+  "scope_note": "Structural and source-consistency checks against RSS title/summary only. Facts are NOT independently verified."
+}
