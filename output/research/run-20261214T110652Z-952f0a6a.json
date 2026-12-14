@@ -1,0 +1,80 @@
+{
+  "run_id": "run-20261214T110652Z-952f0a6a",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "7bb9572f2d6a1cc7",
+        "source_name": "The Hacker News",
+        "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+        "published_at": "2026-12-14T07:57:25Z",
+        "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+        "fetched_at": "2026-12-14T10:58:57.692450Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Kẻ tấn công đang khai thác lỗ hổng nghiêm trọng trong Vite để cài cắm mã độc nhắm vào các công cụ lập trình AI phổ biến như Claude Code và OpenAI Codex."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "bdbb29cc4393c9f1",
+        "source_name": "Infosecurity Magazine",
+        "title": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
+        "url": "https://infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis",
+        "published_at": "2026-12-14T08:57:00Z",
+        "summary": "A Chinese threat actor has accessed 80+ US government sites exploiting NemesIIS with ARTEX",
+        "fetched_at": "2026-12-14T10:58:58.269451Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Hơn 80 trang web chính phủ Mỹ đã bị xâm nhập bởi nhóm tấn công mạng Trung Quốc khai thác lỗ hổng NemesIIS và ARTEX."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "61c2d53483995818",
+        "source_name": "The Hacker News",
+        "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+        "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+        "published_at": "2026-12-14T07:48:35Z",
+        "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+        "fetched_at": "2026-12-14T10:58:57.692450Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Mitel phát hành kịch bản gia cố khẩn cấp cho các lỗ hổng đang bị khai thác tích cực trên MiCollab và MiVoice Business Solution Virtual Instance."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "a2072bea96451200",
+        "source_name": "SecurityWeek",
+        "title": "Five European Airlines Disclose Customer Data Breaches",
+        "url": "https://securityweek.com/five-european-airlines-disclose-customer-data-breaches",
+        "published_at": "2026-12-14T09:02:47Z",
+        "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-14T10:58:58.027228Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Sự cố rò rỉ dữ liệu tại nhà cung cấp thanh toán APEXX Global đã làm lộ thông tin cá nhân của hơn 575.000 khách hàng thuộc năm hãng hàng không châu Âu."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "beac42e0726b99d0",
+        "source_name": "Help Net Security",
+        "title": "Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency",
+        "url": "https://helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services",
+        "published_at": "2026-12-14T10:05:56Z",
+        "summary": "The UK’s nuclear fusion research agency has confirmed it switched off some of its Microsoft services after a cyber incident. Based at Culham in Oxfordshire, the UK Atomic Energy Authority (UKAEA) is the country’s national fusion energy research laboratory and leads the development of fusion as a sustainable energy source. “We can confirm that following a cyber security incident, we have closed some of our Microsoft services as a precautionary measure. All our operational sites … More → The post Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency appeared first on Help Net Security .",
+        "fetched_at": "2026-12-14T10:58:58.431191Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Cơ quan nghiên cứu năng lượng hạt nhân của Anh phải tắt một số dịch vụ Microsoft sau khi gặp sự cố an ninh mạng."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=3; candidates_available=19; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=2"
+}
