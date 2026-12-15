@@ -1,0 +1,84 @@
+{
+  "run_id": "run-20261215T014216Z-1515546a",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "89f4fff0c56d76b6",
+        "source_name": "The Hacker News",
+        "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+        "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+        "published_at": "2026-12-14T17:01:55Z",
+        "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+        "fetched_at": "2026-12-15T01:42:13.475663Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng trên Microsoft 365 bị lạm dụng để giả mạo hơn 100 thương hiệu lớn và vượt qua các cơ chế xác thực email nhằm đưa thư độc hại vào hộp thư người dùng."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "9fcded28440da80f",
+        "source_name": "Help Net Security",
+        "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+        "url": "https://helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware",
+        "published_at": "2026-12-14T12:18:45Z",
+        "summary": "Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing to compromised US government servers. From cryptominers to ransomware Acronis has counted at least eight distinct operations using the same public exploit, all apparently financially motivated or opportunistic. One deploys WinWatchdog, an EDR killer … More → The post NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers appeared first on Help Net Security .",
+        "fetched_at": "2026-12-15T01:42:14.369627Z",
+        "topics_matched": [
+          "ransomware"
+        ]
+      },
+      "relevance_reason": "Các cuộc tấn công khai thác lỗ hổng NemesIIS trên máy chủ IIS của chính phủ Mỹ đang leo thang thành mã độc mã hóa dữ liệu và sử dụng trí tuệ nhân tạo để xâm nhập."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "9e75034026ba8206",
+        "source_name": "SecurityWeek",
+        "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+        "url": "https://securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication",
+        "published_at": "2026-12-14T13:30:05Z",
+        "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-15T01:42:13.913558Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng thực thi mã từ xa nghiêm trọng trên Vite (CVE-2026-140097) đã bị các kẻ tấn công khai thác triệt để trước khi công bố mã CVE."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "03ade0e1c4da372e",
+        "source_name": "The Hacker News",
+        "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+        "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+        "published_at": "2026-12-14T13:16:08Z",
+        "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+        "fetched_at": "2026-12-15T01:42:13.475663Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Gói thư viện zotero-mcp-server chính thức bị chiếm quyền điều khiển để phát tán mã độc tải về cho cả hai hệ điều hành Windows và macOS."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "a4dc86bc65070288",
+        "source_name": "The Record",
+        "title": "International law enforcement maneuver takes down Akira ransomware gang",
+        "url": "https://therecord.media/akira-ransomware-takedown",
+        "published_at": "2026-12-14T17:09:00Z",
+        "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+        "fetched_at": "2026-12-15T01:42:13.569317Z",
+        "topics_matched": [
+          "ransomware"
+        ]
+      },
+      "relevance_reason": "Chiến dịch phối hợp thực thi pháp luật quốc tế đã triệt phá hạ tầng và đánh sập nhóm mã độc độc hại Akira."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}

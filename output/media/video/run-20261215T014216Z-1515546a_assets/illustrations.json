@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "style": "hallmark-gouache",
+  "beats": {
+    "seg00_b1": {
+      "file": "seg00_b1.jpg",
+      "prompt": "a crack running through a stone wall, a small figure inspecting it with a lantern. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a crack running through a stone wall, a small figure inspecting it with a lantern",
+      "text": "Chào mừng các bạn đến với bản tin an ninh mạng tuần này! Tôi là Minh, cùng đồng hành với cô bạn đồng nghiệp quen thuộc là Lan.",
+      "text_hash": "bfc3320a1857",
+      "provider": "pollinations"
+    },
+    "seg05_b2": {
+      "file": "seg05_b2.jpg",
+      "prompt": "filing cabinets wrapped in heavy chains with a padlock, scattered papers on an office floor; in the background, paper records slipping out of a cracked archive box onto a desk, a magnifying glass nearby. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "filing cabinets wrapped in heavy chains with a padlock, scattered papers on an office floor; in the background, paper records slipping out of a cracked archive box onto a desk, a magnifying glass nearby",
+      "text": "Sau chiến dịch kéo dài 3 năm hợp tác giữa nhiều quốc gia, các cơ quan chức năng đã triệt phá thành công băng nhóm ransomware Akira, một trong những nhóm tội phạm mạng nguy hiểm nhất kể từ khi xuất hiện vào năm 2023.",
+      "text_hash": "91636964352d",
+      "provider": "pollinations"
+    }
+  }
+}

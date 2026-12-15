@@ -1,0 +1,64 @@
+{
+  "run_id": "run-20261215T014216Z-1515546a",
+  "passed": false,
+  "errors": [
+    {
+      "code": "E_NUMBER_UNSUPPORTED",
+      "severity": "error",
+      "path": "digest.sections[0].body.text",
+      "message": "Number '10' not found in cited source text",
+      "evidence": "10"
+    },
+    {
+      "code": "E_NUMBER_UNSUPPORTED",
+      "severity": "error",
+      "path": "podcast.segments[1].line.text",
+      "message": "Number '10' not found in cited source text",
+      "evidence": "10"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[2].body.text",
+      "message": "Section body word count (49) outside allowed range [60, 120]",
+      "evidence": "49 words"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[3].body.text",
+      "message": "Section body word count (58) outside allowed range [60, 120]",
+      "evidence": "58 words"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "video.scenes[1].on_screen_text",
+      "message": "Term 'M365' not found in cited source text and not allowlisted",
+      "evidence": "M365"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "video.scenes[3].narration.text",
+      "message": "Term 'RCE' not found in cited source text and not allowlisted",
+      "evidence": "RCE"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "captions[1].text",
+      "message": "Term 'Windows/macOS' not found in cited source text and not allowlisted",
+      "evidence": "Windows/macOS"
+    }
+  ],
+  "checks_run": [
+    "layer1_structural",
+    "layer2_source_consistency",
+    "layer3_llm_claim_review (skipped)"
+  ],
+  "llm_review": "skipped",
+  "scope_note": "Structural and source-consistency checks against RSS title/summary only. Facts are NOT independently verified."
+}

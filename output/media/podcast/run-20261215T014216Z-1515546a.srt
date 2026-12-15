@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:03,688
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng tuần này!
+
+2
+00:00:03,688 --> 00:00:08,232
+Tôi là Minh, cùng đồng hành với cô bạn đồng nghiệp quen thuộc là Lan.
+
+3
+00:00:08,232 --> 00:00:13,172
+Hôm nay chúng ta sẽ cập nhật hàng loạt sự cố bảo mật nóng hổi liên quan tới
+
+4
+00:00:13,172 --> 00:00:15,872
+Microsoft 365, lỗ hổng IIS, công cụ Vite,
+
+5
+00:00:15,872 --> 00:00:19,824
+gói mã nguồn Zotero và chiến dịch triệt phá băng nhóm Akira.
+
+6
+00:00:20,174 --> 00:00:21,937
+[Lan] Chào anh Minh và các bạn!
+
+7
+00:00:21,937 --> 00:00:26,381
+Đầu tiên là chiến dịch SoftSeal được công ty Guardio phát hiện.
+
+8
+00:00:26,381 --> 00:00:29,696
+Các cuộc tấn công bắt đầu từ tháng 10 năm 2026,
+
+9
+00:00:29,696 --> 00:00:34,422
+lợi dụng Microsoft 365 để vượt qua các lớp kiểm tra xác thực email.
+
+10
+00:00:34,422 --> 00:00:40,347
+Kẻ tấn công đã giả mạo hơn 100 thương hiệu lớn như GitHub, Cisco, Accenture, Hilton,
+
+11
+00:00:40,347 --> 00:00:42,110
+American Airlines và UBS,
+
+12
+00:00:42,110 --> 00:00:47,894
+gửi đi hàng chục triệu email độc hại lọt trực tiếp vào hộp thư đến của người dùng.
+
+13
+00:00:48,244 --> 00:00:53,574
+[Minh] Tiếp theo là diễn biến nguy hiểm từ lỗ hổng NemesIIS mã hiệu CVE-2026-142748 trên
+
+14
+00:00:53,574 --> 00:00:54,298
+IIS server.
+
+15
+00:00:54,298 --> 00:00:59,167
+Sophos và Huntress xác nhận các cuộc tấn công đã leo thang sang triển khai
+
+16
+00:00:59,167 --> 00:00:59,891
+ransomware.
+
+17
+00:00:59,891 --> 00:01:05,089
+Microsoft quan sát thấy framework tấn công tự động ARTEX được sử dụng rộng rãi,
+
+18
+00:01:05,089 --> 00:01:10,550
+trong khi hạ tầng của kẻ tấn công được phát hiện liên quan tới máy chủ chính phủ Mỹ
+
+19
+00:01:10,550 --> 00:01:11,340
+bị xâm nhập.
+
+20
+00:01:11,340 --> 00:01:16,670
+Acronis ghi nhận ít nhất 8 chiến dịch khai thác mã nguồn mở công khai này để trục
+
+21
+00:01:16,670 --> 00:01:21,340
+lợi tài chính, bao gồm cả việc cài đặt công cụ diệt EDR là WinWatchdog.
+
+22
+00:01:21,690 --> 00:01:26,621
+[Lan] Một lỗ hổng đáng chú ý khác là CVE-2026-140097 trên công cụ Vite.
+
+23
+00:01:26,621 --> 00:01:32,994
+Lỗ hổng nghiêm trọng này cho phép kẻ tấn công chưa xác thực thực thi mã từ xa (RCE).
+
+24
+00:01:32,994 --> 00:01:39,063
+Điều đáng lo ngại là nó đã bị khai thác thực tế ngay trước khi mã CVE chính thức
+
+25
+00:01:39,063 --> 00:01:40,050
+được công bố.
+
+26
+00:01:40,400 --> 00:01:45,160
+[Minh] Chuỗi cung ứng mã nguồn mở cũng bị tấn công. Gói Python zotero-mcp-server,
+
+27
+00:01:45,160 --> 00:01:50,435
+vốn dùng để kết nối các trợ lý AI với ứng dụng quản lý tài liệu nghiên cứu Zotero,
+
+28
+00:01:50,435 --> 00:01:52,236
+đã bị chiếm quyền kiểm soát.
+
+29
+00:01:52,236 --> 00:01:57,511
+Kẻ tấn công đã chèn mã độc vào gói này nhằm phát tán malware loader nhắm vào cả hệ
+
+30
+00:01:57,511 --> 00:01:59,312
+điều hành Windows lẫn macOS.
+
+31
+00:01:59,662 --> 00:02:03,681
+[Lan] Cuối cùng là tin tức tích cực từ lực lượng thực thi pháp luật quốc tế.
+
+32
+00:02:03,681 --> 00:02:06,954
+Sau chiến dịch kéo dài 3 năm hợp tác giữa nhiều quốc gia,
+
+33
+00:02:06,954 --> 00:02:11,145
+các cơ quan chức năng đã triệt phá thành công băng nhóm ransomware Akira,
+
+34
+00:02:11,145 --> 00:02:15,910
+một trong những nhóm tội phạm mạng nguy hiểm nhất kể từ khi xuất hiện vào năm 2023.
+
+35
+00:02:16,260 --> 00:02:20,925
+[Minh] Những sự kiện trên cho thấy sự phức tạp từ các cuộc tấn công giả mạo email,
+
+36
+00:02:20,925 --> 00:02:23,973
+lỗ hổng ứng dụng cho đến chuỗi cung ứng phần mềm.
+
+37
+00:02:23,973 --> 00:02:29,135
+Hãy luôn cập nhật bản vá bảo mật và kiểm tra cẩn thận các gói thư viện mã nguồn mở.
+
+38
+00:02:29,135 --> 00:02:30,876
+Cảm ơn các bạn đã lắng nghe!

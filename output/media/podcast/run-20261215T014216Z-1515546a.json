@@ -1,0 +1,101 @@
+{
+  "run_id": "run-20261215T014216Z-1515546a",
+  "backend": {
+    "name": "edge-tts",
+    "version": "active"
+  },
+  "assembler": {
+    "name": "pure-python-mp3",
+    "version": "active"
+  },
+  "options": {
+    "pause_diff_speaker_ms": 350,
+    "pause_same_speaker_ms": 200,
+    "allow_unvalidated": true,
+    "force": true
+  },
+  "voices": {
+    "Minh": "vi-VN-NamMinhNeural",
+    "Lan": "vi-VN-HoaiMyNeural"
+  },
+  "segments": [
+    {
+      "index": 0,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 305,
+      "word_count": 66,
+      "start_sec": 0.0,
+      "end_sec": 19.824,
+      "duration_sec": 19.824
+    },
+    {
+      "index": 1,
+      "speaker": "Lan",
+      "voice": "vi-VN-HoaiMyNeural",
+      "char_count": 399,
+      "word_count": 81,
+      "start_sec": 20.174,
+      "end_sec": 47.894,
+      "duration_sec": 27.72
+    },
+    {
+      "index": 2,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 511,
+      "word_count": 103,
+      "start_sec": 48.244,
+      "end_sec": 81.34,
+      "duration_sec": 33.096
+    },
+    {
+      "index": 3,
+      "speaker": "Lan",
+      "voice": "vi-VN-HoaiMyNeural",
+      "char_count": 245,
+      "word_count": 54,
+      "start_sec": 81.69,
+      "end_sec": 100.05,
+      "duration_sec": 18.36
+    },
+    {
+      "index": 4,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 298,
+      "word_count": 62,
+      "start_sec": 100.4,
+      "end_sec": 119.312,
+      "duration_sec": 18.912
+    },
+    {
+      "index": 5,
+      "speaker": "Lan",
+      "voice": "vi-VN-HoaiMyNeural",
+      "char_count": 286,
+      "word_count": 61,
+      "start_sec": 119.662,
+      "end_sec": 135.91,
+      "duration_sec": 16.248
+    },
+    {
+      "index": 6,
+      "speaker": "Minh",
+      "voice": "vi-VN-NamMinhNeural",
+      "char_count": 238,
+      "word_count": 55,
+      "start_sec": 136.26,
+      "end_sec": 150.876,
+      "duration_sec": 14.616
+    }
+  ],
+  "total_duration_sec": 150.936,
+  "files": {
+    "audio": "run-20261215T014216Z-1515546a.mp3",
+    "subtitles": "run-20261215T014216Z-1515546a.srt",
+    "metadata": "run-20261215T014216Z-1515546a.json"
+  },
+  "created_at": "2026-12-15T01:44:50.107696+00:00",
+  "note": "WARNING: Synthesized from unvalidated editorial package."
+}
