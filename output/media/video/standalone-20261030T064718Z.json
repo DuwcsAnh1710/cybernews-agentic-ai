@@ -765,10 +765,10 @@
       ],
       "illustrations": [
         {
-          "file": null,
+          "file": "seg05_b1.jpg",
           "start_sec": 0.0,
           "end_sec": 7.72,
-          "caption": "Ảnh minh họa biên tập"
+          "caption": "Minh họa AI theo lời thoại, tạo bằng Pollinations Flux"
         },
         {
           "file": null,
@@ -1052,5 +1052,5 @@
     "cover": "standalone-20261030T064718Z_cover.png",
     "hyperframes": "standalone-20261030T064718Z_hyperframes"
   },
-  "created_at": "2026-12-14T14:27:35.287590+00:00"
+  "created_at": "2026-12-15T17:16:57.916793+00:00"
 }
