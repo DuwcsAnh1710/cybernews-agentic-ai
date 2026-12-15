@@ -1,0 +1,107 @@
+1
+00:00:00,300 --> 00:00:01,658
+Minh: Chào mừng các bạn đến với bản
+
+2
+00:00:01,658 --> 00:00:02,810
+tin An ninh mạng hôm nay.
+
+3
+00:00:03,880 --> 00:00:04,340
+Tôi là Minh,
+
+4
+00:00:04,660 --> 00:00:06,158
+và hôm nay chúng ta sẽ cùng
+
+5
+00:00:06,158 --> 00:00:07,656
+MC Lan cập nhật những sự cố
+
+6
+00:00:07,656 --> 00:00:09,190
+bảo mật nóng hổi nhất vừa qua.
+
+7
+00:00:10,506 --> 00:00:12,405
+Lan: Tiếp theo là cảnh báo từ Lupovis
+
+8
+00:00:12,405 --> 00:00:14,282
+về Vite dev server dành cho các
+
+9
+00:00:14,282 --> 00:00:15,156
+dự án JavaScript.
+
+10
+00:00:16,186 --> 00:00:18,349
+Kẻ tấn công đang tìm kiếm các
+
+11
+00:00:18,349 --> 00:00:20,613
+máy chủ phát triển Vite công khai
+
+12
+00:00:20,613 --> 00:00:22,926
+để khai thác lỗ hổng CVE-2026-140097.
+
+13
+00:00:23,856 --> 00:00:24,596
+Đây là lỗi mã hóa hoặc thoát
+
+14
+00:00:24,596 --> 00:00:25,006
+dữ liệu đầu ra,
+
+15
+00:00:25,116 --> 00:00:27,511
+cho phép gửi yêu cầu HTTP đặc
+
+16
+00:00:27,511 --> 00:00:29,796
+biệt để thực thi mã từ xa,
+
+17
+00:00:30,146 --> 00:00:31,774
+cài backdoor và đánh cắp thông tin
+
+18
+00:00:31,774 --> 00:00:33,116
+xác thực AI cũng như cloud.
+
+19
+00:00:34,396 --> 00:00:35,767
+Lan: Một tin vui cho cộng đồng an
+
+20
+00:00:35,767 --> 00:00:38,318
+ninh mạng: nhóm Ransomware Akira vừa bị
+
+21
+00:00:38,318 --> 00:00:41,040
+triệt phá. Cơ quan điều tra đã
+
+22
+00:00:41,040 --> 00:00:42,666
+bắt giữ một nghi phạm tại Romania,
+
+23
+00:00:43,046 --> 00:00:44,595
+thu giữ hoặc làm gián đoạn hơn
+
+24
+00:00:44,595 --> 00:00:46,171
+300 máy chủ và tên miền của
+
+25
+00:00:46,171 --> 00:00:47,896
+nhà cung cấp dịch vụ bulletproof hosting,
+
+26
+00:00:48,286 --> 00:00:50,410
+đồng thời thu giữ hơn 3,2 triệu
+
+27
+00:00:50,410 --> 00:00:50,676
+USD.

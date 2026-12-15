@@ -1,0 +1,287 @@
+{
+  "run_id": "run-20261215T193441Z-3f596116",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin An ninh mạng: Tác nhân AI khai thác Citrix NetScaler, Lỗ hổng Vite dev server và Triệt phá Akira Ransomware",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật các diễn biến quan trọng liên quan đến các cuộc tấn công khai thác lỗ hổng nghiêm trọng và chiến dịch triệt phá tội phạm mạng. Các phát hiện bao gồm việc tác nhân nghi là AI khai thác Citrix NetScaler, nguy cơ từ máy chủ Vite dev, bản vá quy mô lớn của Apple, sự can thiệp của pháp luật vào nhóm Akira Ransomware, và tấn công chuỗi cung ứng trên GitHub Actions.",
+    "sections": [
+      {
+        "heading": "Tác nhân nghi là AI khai thác lỗ hổng nghiêm trọng trên Citrix NetScaler",
+        "body": {
+          "text": "Theo Defused Cyber, một tác nhân đe dọa dạng agentic (tự điều khiển) đang khai thác lỗ hổng bảo mật nghiêm trọng CVE-2026-141110 (điểm CVSS: 9.4) vừa được vá trên Citrix NetScaler Service Virtual Machine (SVM). Lỗ hổng này cho phép kẻ tấn công chưa xác thực bỏ qua các kiểm soát xác thực (authentication controls) và truy cập vào các tài nguyên bị hạn chế trên thiết bị, dẫn đến việc lấy trộm cấu hình trong cuộc tấn công kéo dài sáu giờ.",
+          "cited_article_ids": [
+            "0523098e828357b0"
+          ]
+        }
+      },
+      {
+        "heading": "Khởi động cuộc tấn công qua máy chủ Vite dev bằng lỗ hổng CVE-2026-140097",
+        "body": {
+          "text": "Công ty thông tin đe dọa Lupovis cảnh báo kẻ tấn công đang tìm kiếm các máy chủ phát triển Vite công khai để khai thác lỗ hổng CVE-2026-140097. Đây là lỗ hổng liên quan đến xử lý mã hóa hoặc thoát đầu ra (Improper Encoding or Escaping of Output), cho phép kẻ tấn công chưa xác thực thực thi mã bằng cách gửi yêu cầu HTTP đặc biệt đến máy chủ Vite dev công khai. Mục đích là cài đặt mã độc cửa sau (backdoors) và đánh cắp thông tin xác thực đám mây cũng như AI.",
+          "cited_article_ids": [
+            "26a33c9efca4a8e6"
+          ]
+        }
+      },
+      {
+        "heading": "Apple phát hành bản vá cho 347 lỗ hổng bảo mật, bao gồm lỗ hổng Chrome",
+        "body": {
+          "text": "Apple đã phát hành các bản vá cho tổng cộng 347 lỗ hổng, trong đó có một lỗ hổng từng bị khai thác trên trình duyệt Chrome. Phần lớn các lỗ hổng này ảnh hưởng đến hệ điều hành macOS. Chúng bao gồm các lỗi nguy hiểm có thể dẫn đến thực thi mã từ xa (remote code execution), quyền truy cập gốc (root access) và khả năng bỏ qua cơ chế bảo mật Gatekeeper.",
+          "cited_article_ids": [
+            "8b82670a721fb0a2"
+          ]
+        }
+      },
+      {
+        "heading": "Triệt phá hạ tầng Akira Ransomware và bắt giữ nhà cung cấp hosting chống đạn",
+        "body": {
+          "text": "Cơ quan điều tra đã gián đoạn hoạt động của nhóm mã độc tống tiền Akira Ransomware. Trong chiến dịch này, lực lượng chức năng đã bắt giữ một nghi phạm tại Romania, thu giữ hoặc làm gián đoạn hơn 300 máy chủ và tên miền, đồng thời thu giữ hơn 3,2 triệu USD. Cuộc điều tra cũng nhắm vào nhà cung cấp dịch vụ bulletproof hosting (dịch vụ lưu trữ chống đạn) hỗ trợ hoạt động tội phạm.",
+          "cited_article_ids": [
+            "05a0dd0ba9e501e4"
+          ]
+        }
+      },
+      {
+        "heading": "Tấn công chuỗi cung ứng Bex tiết lộ dữ liệu bí mật ra GitHub Actions logs",
+        "body": {
+          "text": "Các nhà nghiên cứu an ninh mạng vừa phát hiện một cuộc tấn công chuỗi cung ứng (software supply chain attack) nhắm vào kho lưu trữ \"bex-co/bex\". Kẻ tấn công đã chèn các đoạn mã thu thập thông tin xác thực vào 4 kịch bản tích hợp liên tục (CI scripts), đồng thời sửa đổi trình ẩn dữ liệu nhạy cảm (log redactor) của kho lưu trữ để trích xuất và công khai dữ liệu bí mật ra các nhật ký xây dựng của GitHub Actions.",
+          "cited_article_ids": [
+            "4697d64897f313be"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm tin An ninh mạng: Từ lỗ hổng Citrix, Vite đến các bản vá lớn của Apple",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin An ninh mạng hôm nay. Tôi là Minh, và hôm nay chúng ta sẽ cùng MC Lan cập nhật những sự cố bảo mật nóng hổi nhất vừa qua.",
+          "cited_article_ids": [
+            "0523098e828357b0",
+            "26a33c9efca4a8e6",
+            "8b82670a721fb0a2",
+            "05a0dd0ba9e501e4",
+            "4697d64897f313be"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Xin chào Minh và chào tất cả khán giả! Hôm nay chúng ta có thông tin quan trọng về các vụ khai thác lỗ hổng nghiêm trọng cũng như đợt truy quét tội phạm mạng lớn.",
+          "cited_article_ids": [
+            "0523098e828357b0",
+            "26a33c9efca4a8e6",
+            "8b82670a721fb0a2",
+            "05a0dd0ba9e501e4",
+            "4697d64897f313be"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đầu tiên là thông tin từ Defused Cyber liên quan đến Citrix NetScaler Service Virtual Machine. Một nhân tố đe dọa dạng AI agent được nghi ngờ đang khai thác lỗ hổng CVE-2026-141110 với điểm CVSS 9.4. Lỗ hổng này cho phép kẻ tấn công chưa xác thực vượt qua cơ chế kiểm soát đăng nhập để truy cập tài nguyên bị hạn chế và đánh cắp cấu hình chỉ trong đợt tấn công kéo dài sáu giờ.",
+          "cited_article_ids": [
+            "0523098e828357b0"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Tiếp theo là cảnh báo từ Lupovis về Vite dev server dành cho các dự án JavaScript. Kẻ tấn công đang tìm kiếm các máy chủ phát triển Vite công khai để khai thác lỗ hổng CVE-2026-140097. Đây là lỗi mã hóa hoặc thoát dữ liệu đầu ra, cho phép gửi yêu cầu HTTP đặc biệt để thực thi mã từ xa, cài backdoor và đánh cắp thông tin xác thực AI cũng như cloud.",
+          "cited_article_ids": [
+            "26a33c9efca4a8e6"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chuyển sang Apple, hãng vừa phát hành bản vá cho tổng cộng 347 lỗ hổng, trong đó có một lỗ hổng đã bị khai thác trên Chrome. Phần lớn các lỗi này ảnh hưởng đến macOS, bao gồm các nguy cơ thực thi mã từ xa, chiếm quyền root và vượt qua cơ chế Gatekeeper.",
+          "cited_article_ids": [
+            "8b82670a721fb0a2"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Một tin vui cho cộng đồng an ninh mạng: nhóm Ransomware Akira vừa bị triệt phá. Cơ quan điều tra đã bắt giữ một nghi phạm tại Romania, thu giữ hoặc làm gián đoạn hơn 300 máy chủ và tên miền của nhà cung cấp dịch vụ bulletproof hosting, đồng thời thu giữ hơn 3,2 triệu USD.",
+          "cited_article_ids": [
+            "05a0dd0ba9e501e4"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Cuối cùng là một đợt tấn công chuỗi cung ứng nhắm vào kho mã nguồn bex-co/bex. Kẻ tấn công đã đưa các commit độc hại để chèn hook thu thập thông tin xác thực vào 4 kịch bản CI và chỉnh sửa bộ xóa dữ liệu nhạy cảm trong log của chính kho mã, khiến dữ liệu bị trích xuất thẳng ra public log của GitHub Actions.",
+          "cited_article_ids": [
+            "4697d64897f313be"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Các sự cố trên cho thấy tầm quan trọng của việc vá lỗ hổng kịp thời và kiểm soát chặt chẽ quy trình CI/CD. Cảm ơn các bạn đã lắng nghe bản tin hôm nay!",
+          "cited_article_ids": [
+            "0523098e828357b0",
+            "26a33c9efca4a8e6",
+            "8b82670a721fb0a2",
+            "05a0dd0ba9e501e4",
+            "4697d64897f313be"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cập Nhật An Ninh Mạng Hot Nhat",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "Cảnh Báo Nóng: An Ninh Mạng Vừa Qua!",
+        "narration": {
+          "text": "Điểm qua những sự kiện an ninh mạng nổi bật nhất ngay bây giờ!",
+          "cited_article_ids": [
+            "0523098e828357b0",
+            "26a33c9efca4a8e6",
+            "8b82670a721fb0a2",
+            "05a0dd0ba9e501e4",
+            "4697d64897f313be"
+          ]
+        },
+        "duration_sec": 5.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Citrix NetScaler Flaw (CVE-2026-141110)",
+        "narration": {
+          "text": "AI agent nghi ngờ khai thác lỗ hổng Citrix NetScaler để lấy cấu hình trong 6 giờ.",
+          "cited_article_ids": [
+            "0523098e828357b0"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Lỗ Hổng Vite Dev Server (CVE-2026-140097)",
+        "narration": {
+          "text": "Vite dev server bị tấn công qua HTTP request, lộ thông tin xác thực cloud và AI.",
+          "cited_article_ids": [
+            "26a33c9efca4a8e6"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Apple Vá 347 Lỗ Hổng macOS",
+        "narration": {
+          "text": "Apple vá 347 lỗ hổng bao gồm thực thi mã từ xa và lỗi từng bị khai thác trên Chrome.",
+          "cited_article_ids": [
+            "8b82670a721fb0a2"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Triệt Phá Akira Ransomware",
+        "narration": {
+          "text": "Bắt nghi phạm tại Romania, thu giữ 300 máy chủ và hơn 3,2 triệu USD của Akira Ransomware.",
+          "cited_article_ids": [
+            "05a0dd0ba9e501e4"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Tấn Công Chuỗi Cung Ứng Bex",
+        "narration": {
+          "text": "Kho mã bex bị tấn công, làm rò rỉ secret ra log công khai của GitHub Actions.",
+          "cited_article_ids": [
+            "4697d64897f313be"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "Hãy Cập Nhật Bản Vá Mới Nhất!",
+        "narration": {
+          "text": "Hãy luôn vá lỗ hổng kịp thời và theo dõi kênh để cập nhật tin tức mới nhất!",
+          "cited_article_ids": [
+            "0523098e828357b0",
+            "26a33c9efca4a8e6",
+            "8b82670a721fb0a2",
+            "05a0dd0ba9e501e4",
+            "4697d64897f313be"
+          ]
+        },
+        "duration_sec": 5.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Điểm tin An ninh mạng mới nhất! Tác nhân nghi là AI đã khai thác lỗ hổng Citrix NetScaler (CVE-2026-141110) để lấy trộm cấu hình. Lỗ hổng CVE-2026-140097 trên Vite dev server cũng đang bị khai thác để cài cửa sau và chiếm đoạt tài khoản đám mây/AI. Trong khi đó, Apple đã vá 347 lỗ hổng trên macOS, và chiến dịch quốc tế đã triệt phá hạ tầng Akira Ransomware, bắt giữ nghi phạm tại Romania cùng tài sản 3.2 triệu USD.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#Citrix",
+        "#Vite",
+        "#Apple",
+        "#AkiraRansomware"
+      ],
+      "cited_article_ids": [
+        "0523098e828357b0",
+        "26a33c9efca4a8e6",
+        "8b82670a721fb0a2",
+        "05a0dd0ba9e501e4"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Tổng hợp tin tức An toàn thông tin đáng chú ý:\n1. Khai thác AI agent: Lỗ hổng CVE-2026-141110 trên Citrix NetScaler SVM cho phép bỏ qua xác thực và chiếm đoạt cấu hình.\n2. Cảnh báo lỗ hổng Vite: CVE-2026-140097 trên Vite dev server bị tấn công để cài backdoor và lấy trộm thông tin xác thực.\n3. Apple cập nhật lớn: Phát hành bản vá cho 347 lỗ hổng, vá các lỗi thực thi mã từ xa và Gatekeeper bypass trên macOS.\n4. Triệt phá Akira Ransomware: Thu giữ hơn 300 máy chủ/tên miền và 3.2 triệu USD tại Romania.\n5. Tấn công chuỗi cung ứng: Kho lưu trữ bex-co/bex bị can thiệp kịch bản CI để rò rỉ dữ liệu qua GitHub Actions logs.",
+      "hashtags": [
+        "#CyberSecurity",
+        "#TinTucAnNinhMang",
+        "#AkiraRansomware",
+        "#ApplePatch",
+        "#CitrixFlaw"
+      ],
+      "cited_article_ids": [
+        "0523098e828357b0",
+        "26a33c9efca4a8e6",
+        "8b82670a721fb0a2",
+        "05a0dd0ba9e501e4",
+        "4697d64897f313be"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cập nhật an ninh mạng: Khai thác Citrix NetScaler bằng AI, lộ hổng Vite dev server cài backdoor, Apple vá 347 lỗi macOS và triệt phá hạ tầng Akira Ransomware thu giữ 3.2 triệu USD!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#VapeDev",
+        "#Citrix",
+        "#AkiraRansomware"
+      ],
+      "cited_article_ids": [
+        "0523098e828357b0",
+        "26a33c9efca4a8e6",
+        "8b82670a721fb0a2",
+        "05a0dd0ba9e501e4"
+      ]
+    }
+  ]
+}

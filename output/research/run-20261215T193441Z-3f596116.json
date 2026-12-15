@@ -1,0 +1,88 @@
+{
+  "run_id": "run-20261215T193441Z-3f596116",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "0523098e828357b0",
+        "source_name": "The Hacker News",
+        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+        "published_at": "2026-12-15T12:35:00Z",
+        "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+        "fetched_at": "2026-12-15T19:34:35.368543Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng bảo mật nghiêm trọng trong Citrix NetScaler đang bị các tác nhân đe dọa khai thác thực tế để chiếm đoạt cấu hình hệ thống."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "26a33c9efca4a8e6",
+        "source_name": "Help Net Security",
+        "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+        "url": "https://helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited",
+        "published_at": "2026-12-15T13:14:58Z",
+        "summary": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encoding or Escaping of Output vulnerability that allows unauthenticated attackers to achieve code execution by sending a specially crafted HTTP request to vulnerable internet-facing Vite development servers (for JavaScript projects), was disclosed on GitHub on November 10, 2026. CISA added … More → The post Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-15T19:34:36.372818Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng CVE-2026-140097 trên máy chủ phát triển Vite đang bị khai thác tích cực để cài mã độc và đánh cắp thông tin xác thực đám mây cũng như AI."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "8b82670a721fb0a2",
+        "source_name": "SecurityWeek",
+        "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+        "url": "https://securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
+        "published_at": "2026-12-15T12:28:46Z",
+        "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-15T19:34:35.937317Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Apple đã vá 347 lỗ hổng bảo mật trên hệ điều hành của mình, bao gồm một lỗ hổng trình duyệt Chrome đang bị khai thác thực tế."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "05a0dd0ba9e501e4",
+        "source_name": "SecurityWeek",
+        "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+        "url": "https://securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested",
+        "published_at": "2026-12-15T11:29:22Z",
+        "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-15T19:34:35.937317Z",
+        "topics_matched": [
+          "ransomware"
+        ]
+      },
+      "relevance_reason": "Chiến dịch phối hợp quốc tế đã triệt phá hạ tầng nhóm mã độc tống tiền Akira và bắt giữ nhà cung cấp dịch vụ lưu trữ dịch vụ phi pháp."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "4697d64897f313be",
+        "source_name": "The Hacker News",
+        "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+        "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+        "published_at": "2026-12-15T16:22:43Z",
+        "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
+        "fetched_at": "2026-12-15T19:34:35.368543Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "Cuộc tấn công chuỗi cung ứng trên mã nguồn bex đã làm rò rỉ bí mật sản xuất thông qua nhật ký GitHub Actions công khai."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=1"
+}

@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:04,459
+[Minh] Chào mừng các bạn đến với bản tin An ninh mạng hôm nay. Tôi là Minh,
+
+2
+00:00:04,459 --> 00:00:09,770
+và hôm nay chúng ta sẽ cùng MC Lan cập nhật những sự cố bảo mật nóng hổi nhất vừa
+
+3
+00:00:09,770 --> 00:00:10,032
+qua.
+
+4
+00:00:10,382 --> 00:00:12,679
+[Lan] Xin chào Minh và chào tất cả khán giả!
+
+5
+00:00:12,679 --> 00:00:17,575
+Hôm nay chúng ta có thông tin quan trọng về các vụ khai thác lỗ hổng nghiêm trọng
+
+6
+00:00:17,575 --> 00:00:20,054
+cũng như đợt truy quét tội phạm mạng lớn.
+
+7
+00:00:20,404 --> 00:00:25,644
+[Minh] Đầu tiên là thông tin từ Defused Cyber liên quan đến Citrix NetScaler Service
+
+8
+00:00:25,644 --> 00:00:26,733
+Virtual Machine.
+
+9
+00:00:26,733 --> 00:00:31,429
+Một nhân tố đe dọa dạng AI agent được nghi ngờ đang khai thác lỗ hổng
+
+10
+00:00:31,429 --> 00:00:33,743
+CVE-2026-141110 với điểm CVSS 9.4.
+
+11
+00:00:33,743 --> 00:00:39,323
+Lỗ hổng này cho phép kẻ tấn công chưa xác thực vượt qua cơ chế kiểm soát đăng nhập
+
+12
+00:00:39,323 --> 00:00:44,835
+để truy cập tài nguyên bị hạn chế và đánh cắp cấu hình chỉ trong đợt tấn công kéo
+
+13
+00:00:44,835 --> 00:00:45,652
+dài sáu giờ.
+
+14
+00:00:46,002 --> 00:00:51,621
+[Lan] Tiếp theo là cảnh báo từ Lupovis về Vite dev server dành cho các dự án JavaScript.
+
+15
+00:00:51,621 --> 00:00:57,377
+Kẻ tấn công đang tìm kiếm các máy chủ phát triển Vite công khai để khai thác lỗ hổng
+
+16
+00:00:57,377 --> 00:01:01,557
+CVE-2026-140097. Đây là lỗi mã hóa hoặc thoát dữ liệu đầu ra,
+
+17
+00:01:01,557 --> 00:01:05,394
+cho phép gửi yêu cầu HTTP đặc biệt để thực thi mã từ xa,
+
+18
+00:01:05,394 --> 00:01:09,642
+cài backdoor và đánh cắp thông tin xác thực AI cũng như cloud.
+
+19
+00:01:09,992 --> 00:01:14,566
+[Minh] Chuyển sang Apple, hãng vừa phát hành bản vá cho tổng cộng 347 lỗ hổng,
+
+20
+00:01:14,566 --> 00:01:17,916
+trong đó có một lỗ hổng đã bị khai thác trên Chrome.
+
+21
+00:01:17,916 --> 00:01:23,069
+Phần lớn các lỗi này ảnh hưởng đến macOS, bao gồm các nguy cơ thực thi mã từ xa,
+
+22
+00:01:23,069 --> 00:01:26,096
+chiếm quyền root và vượt qua cơ chế Gatekeeper.
+
+23
+00:01:26,446 --> 00:01:31,521
+[Lan] Một tin vui cho cộng đồng an ninh mạng: nhóm Ransomware Akira vừa bị triệt phá.
+
+24
+00:01:31,521 --> 00:01:34,990
+Cơ quan điều tra đã bắt giữ một nghi phạm tại Romania,
+
+25
+00:01:34,990 --> 00:01:40,065
+thu giữ hoặc làm gián đoạn hơn 300 máy chủ và tên miền của nhà cung cấp dịch vụ
+
+26
+00:01:40,065 --> 00:01:43,726
+bulletproof hosting, đồng thời thu giữ hơn 3,2 triệu USD.
+
+27
+00:01:44,076 --> 00:01:48,477
+[Minh] Cuối cùng là một đợt tấn công chuỗi cung ứng nhắm vào kho mã nguồn bex-co/bex.
+
+28
+00:01:48,477 --> 00:01:53,216
+Kẻ tấn công đã đưa các commit độc hại để chèn hook thu thập thông tin xác thực vào 4
+
+29
+00:01:53,216 --> 00:01:57,504
+kịch bản CI và chỉnh sửa bộ xóa dữ liệu nhạy cảm trong log của chính kho mã,
+
+30
+00:01:57,504 --> 00:02:01,284
+khiến dữ liệu bị trích xuất thẳng ra public log của GitHub Actions.
+
+31
+00:02:01,634 --> 00:02:07,023
+[Lan] Các sự cố trên cho thấy tầm quan trọng của việc vá lỗ hổng kịp thời và kiểm soát
+
+32
+00:02:07,023 --> 00:02:11,738
+chặt chẽ quy trình CI/CD. Cảm ơn các bạn đã lắng nghe bản tin hôm nay!
