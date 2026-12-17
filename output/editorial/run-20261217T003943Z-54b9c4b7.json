@@ -1,0 +1,315 @@
+{
+  "run_id": "run-20261217T003943Z-54b9c4b7",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: Lỗ hổng nghiêm trọng trên Cisco, Linux, SAP và NemesIIS bị khai thác thực tế",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật các lỗ hổng nghiêm trọng đang bị khai thác thực tế trên nhiều nền tảng lớn. Các sự cố liên quan đến Cisco ASA/FTD, nhân Linux, SAP NetWeaver và lỗ hổng NemesIIS đang ảnh hưởng trực tiếp đến nhiều hệ thống doanh nghiệp.",
+    "sections": [
+      {
+        "heading": "Cisco cảnh báo lỗ hổng CVSS 10.0 trên ASA và FTD Firewalls bị khai thác",
+        "body": {
+          "text": "Cisco đã đưa ra cảnh báo về lỗ hổng CVE-2026-131524 với điểm CVSS 10.0 nằm trong máy chủ web VPN trên phần mềm Cisco Secure Firewall ASA và FTD. Kẻ tấn công từ xa không cần xác thực (unauthenticated) có thể chạy mã với quyền root hoặc làm sập thiết bị khi tính năng remote-access VPN (mạng riêng ảo truy cập từ xa) được bật.",
+          "cited_article_ids": [
+            "18a8f2f67d7b8ddc"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng 'Dirty Wrap' trên Linux cho phép người dùng thường chiếm quyền Root",
+        "body": {
+          "text": "Lỗ hổng CVE-2026-145930, còn gọi là Dirty Wrap, nằm trong thành phần kTLS (phần nhân Linux xử lý mã hóa TLS) của nhân Linux. Lỗ hổng này cho phép người dùng cục bộ không có đặc quyền nâng quyền root trên các hệ điều hành bị ảnh hưởng và thậm chí có thể thoát khỏi container Docker ra máy chủ (host) trong một số điều kiện nhất định.",
+          "cited_article_ids": [
+            "9899deee36c60c27"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng SAP NetWeaver SAML bị khai thác chiếm quyền Super User",
+        "body": {
+          "text": "Onapsis cảnh báo lỗ hổng CVE-2026-120017 trong SAP NetWeaver AS ABAP cho phép kẻ tấn công từ xa không cần xác thực giả mạo phản hồi xác thực SAML 2.0. Kẻ tấn công đang lợi dụng lỗ hổng này để đăng nhập dưới dạng tài khoản super user (quyền tối cao) như SAP* và DDIC trên nền tảng ứng dụng doanh nghiệp.",
+          "cited_article_ids": [
+            "ba1d61743c32803a"
+          ]
+        }
+      },
+      {
+        "heading": "Các nhóm mã độc tống tiền khai thác lỗ hổng NemesIIS trong vòng một phút",
+        "body": {
+          "text": "CISA và các nghiên cứu viên an ninh mạng cảnh báo nhiều nhóm hacker đang tích cực khai thác lỗ hổng NemesIIS. Kẻ tấn công có thể triển khai ransomware (mã độc tống tiền) chỉ trong vòng một phút sau khi xâm nhập ban đầu thành công vào hệ thống.",
+          "cited_article_ids": [
+            "688d050c9b7d7e9c"
+          ]
+        }
+      },
+      {
+        "heading": "Trend Micro bị xâm nhập thông qua lỗ hổng NemesIIS",
+        "body": {
+          "text": "Trend Micro ghi nhận sự cố bị tấn công thông qua lỗ hổng NemesIIS trên một máy chủ IIS của công ty. Kẻ tấn công đã khai thác lỗ hổng này để lấy trộm tên đăng nhập, mật khẩu và thông tin liên hệ trên cổng thông tin đối tác (partner portal).",
+          "cited_article_ids": [
+            "521b4c6954212375"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Lỗ Hổng Nghiêm Trọng Và Các Độc Chiêu Tấn Công Nhanh Chóng",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng tuần này! Tôi là Minh, và hôm nay chúng ta sẽ cùng cô bạn đồng hành Lan điểm qua hàng loạt lỗ hổng bảo mật cực kỳ nguy hiểm đang bị khai thác thực tế.",
+          "cited_article_ids": [
+            "18a8f2f67d7b8ddc",
+            "9899deee36c60c27",
+            "ba1d61743c32803a",
+            "688d050c9b7d7e9c",
+            "521b4c6954212375"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào anh Minh và các bạn nghe đài. Hôm nay tin tức thực sự rất đáng lo ngại, đặc biệt là thông tin Cisco vừa cảnh báo về một lỗ hổng CVSS 10.0 tuyệt đối đúng không anh?",
+          "cited_article_ids": [
+            "18a8f2f67d7b8ddc"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy Lan. Cisco đã đưa ra cảnh báo về CVE-2026-131524 nằm trong phần mềm ASA và FTD Firewalls. Lỗ hổng này xảy ra ở máy chủ web VPN khi tính năng VPN truy cập từ xa được bật. Kẻ tấn công từ xa không cần đăng nhập vẫn có thể thực thi mã với quyền root hoặc làm sập thiết bị.",
+          "cited_article_ids": [
+            "18a8f2f67d7b8ddc"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đáng sợ thật! Không chỉ thiết bị mạng, kernel của Linux cũng gặp sự cố nghiêm trọng với tên gọi 'Dirty Wrap', mã CVE-2026-145930. Lỗ hổng nằm trong kTLS - bộ phận xử lý mã hóa TLS trong kernel.",
+          "cited_article_ids": [
+            "9899deee36c60c27"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng thế, kẻ tấn công nội bộ không có thẩm quyền có thể leo thang chiếm quyền root trên các hệ điều hành Linux lớn. Thậm chí nhà nghiên cứu còn báo cáo có thể thoát khỏi container Docker ra máy host trong một số điều kiện.",
+          "cited_article_ids": [
+            "9899deee36c60c27"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chưa dừng lại ở đó, hệ thống ứng dụng doanh nghiệp SAP NetWeaver AS ABAP cũng đang bị tấn công qua lỗ hổng SAML 2.0 có mã CVE-2026-120017. Lỗ hổng cho phép kẻ tấn công từ xa giả mạo phản hồi xác thực SAML.",
+          "cited_article_ids": [
+            "ba1d61743c32803a"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Theo Onapsis, kẻ tấn công dùng lỗ hổng này để đăng nhập vào các tài khoản siêu quản trị viên như SAP* và DDIC mà không cần qua xác thực. Đây thực sự là thảm họa cho bảo mật doanh nghiệp.",
+          "cited_article_ids": [
+            "ba1d61743c32803a"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Nói về độ nhanh của đợt tấn công thì phải nhắc tới lỗ hổng 'NemesIIS'. CISA và các nhà nghiên cứu cảnh báo các băng nhóm mã độc mã hóa dữ liệu đã triển khai ransomware trong vòng một phút sau khi xâm nhập ban đầu.",
+          "cited_article_ids": [
+            "688d050c9b7d7e9c"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "NemesIIS thực sự đang hoành hành. Ngay cả công ty an ninh mạng Trend Micro cũng vừa xác nhận một máy chủ IIS của họ bị khai thác lỗ hổng NemesIIS. Kẻ tấn công đã lấy đi tên người dùng, mật khẩu và thông tin liên hệ trên cổng đối tác của họ.",
+          "cited_article_ids": [
+            "521b4c6954212375"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Những sự cố này là lời thức tỉnh cho tất cả các quản trị viên hệ thống. Đã đến lúc phải cập nhật bản vá và rà soát hệ thống ngay lập tức.",
+          "cited_article_ids": [
+            "18a8f2f67d7b8ddc",
+            "9899deee36c60c27",
+            "ba1d61743c32803a",
+            "688d050c9b7d7e9c",
+            "521b4c6954212375"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Cảm ơn Lan và cảm ơn các bạn đã lắng nghe bản tin hôm nay. Hãy tiếp tục theo dõi để cập nhật những thông tin an toàn thông tin mới nhất nhé!",
+          "cited_article_ids": [
+            "18a8f2f67d7b8ddc",
+            "9899deee36c60c27",
+            "ba1d61743c32803a",
+            "688d050c9b7d7e9c",
+            "521b4c6954212375"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo Nóng: 5 Lỗ Hổng Bảo Mật Nguy Hiểm Đang Bị Khai Thác",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO BẢO MẬT NÓNG!",
+        "narration": {
+          "text": "Cảnh báo an ninh mạng! Hàng loạt lỗ hổng nghiêm trọng đang bị kẻ tấn công khai thác thực tế!",
+          "cited_article_ids": [
+            "18a8f2f67d7b8ddc",
+            "9899deee36c60c27",
+            "ba1d61743c32803a",
+            "688d050c9b7d7e9c",
+            "521b4c6954212375"
+          ]
+        },
+        "duration_sec": 6.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Cisco ASA & FTD: Lỗ hổng CVSS 10.0",
+        "narration": {
+          "text": "Cisco cảnh báo lỗ hổng CVE-2026-131524 điểm 10 tuyệt đối trên ASA và FTD VPN, cho phép chiếm quyền root từ xa.",
+          "cited_article_ids": [
+            "18a8f2f67d7b8ddc"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Linux 'Dirty Wrap': Lỗ hổng kTLS",
+        "narration": {
+          "text": "Lỗ hổng 'Dirty Wrap' CVE-2026-145930 trong Linux kTLS giúp người dùng thường chiếm quyền root và thoát khỏi Docker.",
+          "cited_article_ids": [
+            "9899deee36c60c27"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "SAP NetWeaver: Giả mạo SAML 2.0",
+        "narration": {
+          "text": "Kẻ tấn công khai thác CVE-2026-120017 để giả mạo SAML và chiếm quyền siêu quản trị viên SAP* và DDIC.",
+          "cited_article_ids": [
+            "ba1d61743c32803a"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Lỗ hổng NemesIIS: Ransomware siêu tốc",
+        "narration": {
+          "text": "NemesIIS bị hacker lợi dụng để triển khai ransomware trong vòng một phút sau khi xâm nhập.",
+          "cited_article_ids": [
+            "688d050c9b7d7e9c"
+          ]
+        },
+        "duration_sec": 10.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Trend Micro bị tấn công qua NemesIIS",
+        "narration": {
+          "text": "Trend Micro vừa bị hack máy chủ IIS qua NemesIIS, làm lộ thông tin tài khoản cổng đối tác.",
+          "cited_article_ids": [
+            "521b4c6954212375"
+          ]
+        },
+        "duration_sec": 10.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "CẬP NHẬT BẢN VÁ NGAY TẮP LỰ!",
+        "narration": {
+          "text": "Hãy kiểm tra và cập nhật bản vá cho hệ thống của bạn ngay hôm nay!",
+          "cited_article_ids": [
+            "18a8f2f67d7b8ddc",
+            "9899deee36c60c27",
+            "ba1d61743c32803a",
+            "688d050c9b7d7e9c",
+            "521b4c6954212375"
+          ]
+        },
+        "duration_sec": 8.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "🔴 CẬP NHẬT AN NINH MẠNG: HÀNG LOẠT LỖ HỔNG NGUY HIỂM ĐANG BỊ KHAI THÁC THỰC TẾ\n\n- Cisco cảnh báo lỗ hổng CVE-2026-131524 (CVSS 10.0) trên ASA và FTD VPN cho phép thực thi mã từ xa với quyền root [A1].\n- Lỗ hổng 'Dirty Wrap' (CVE-2026-145930) trong kTLS của Linux giúp tài khoản thường chiếm quyền root và thoát khỏi Docker container [A2].\n- Lỗ hổng SAP NetWeaver SAML (CVE-2026-120017) bị lợi dụng để chiếm tài khoản super user SAP* và DDIC [A3].\n- Lỗ hổng NemesIIS bị các nhóm ransomware khai thác cực nhanh [A4] và khiến Trend Micro bị rò rỉ dữ liệu cổng đối tác [A5].",
+      "hashtags": [
+        "#AnNinhMang",
+        "#Cisco",
+        "#Linux",
+        "#SAP",
+        "#Ransomware"
+      ],
+      "cited_article_ids": [
+        "18a8f2f67d7b8ddc",
+        "9899deee36c60c27",
+        "ba1d61743c32803a",
+        "688d050c9b7d7e9c",
+        "521b4c6954212375"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Điểm tin an ninh mạng mới nhất về các lỗ hổng đang bị khai thác thực tế:\n\n1. Cisco ASA & FTD: Lỗ hổng CVSS 10.0 (CVE-2026-131524) trong máy chủ web VPN cho phép tấn công RCE chiếm quyền root [A1].\n2. Linux Dirty Wrap: CVE-2026-145930 trong kTLS giúp nâng quyền local root và thoát container Docker [A2].\n3. SAP NetWeaver: Lỗ hổng qua mặt xác thực SAML (CVE-2026-120017) cho phép lấy quyền super user SAP* và DDIC [A3].\n4. Lỗ hổng NemesIIS: Nhóm ransomware khai thác triển khai mã độc chỉ trong 1 phút [A4], Trend Micro bị ảnh hưởng làm rò rỉ thông tin đăng nhập cổng đối tác [A5].",
+      "hashtags": [
+        "#CyberSecurity",
+        "#Cisco",
+        "#LinuxDirtyWrap",
+        "#SAP",
+        "#NemesIIS"
+      ],
+      "cited_article_ids": [
+        "18a8f2f67d7b8ddc",
+        "9899deee36c60c27",
+        "ba1d61743c32803a",
+        "688d050c9b7d7e9c",
+        "521b4c6954212375"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cảnh báo an ninh mạng: Lỗ hổng Cisco CVSS 10.0 [A1], Dirty Wrap trên Linux [A2], SAP SAML bị chiếm super user [A3] và NemesIIS bị ransomware khai thác chỉ trong 1 phút [A4], ảnh hưởng cả Trend Micro [A5]!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#ThongTinCongNghe",
+        "#CyberSecurity"
+      ],
+      "cited_article_ids": [
+        "18a8f2f67d7b8ddc",
+        "9899deee36c60c27",
+        "ba1d61743c32803a",
+        "688d050c9b7d7e9c",
+        "521b4c6954212375"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "run_id": "run-20261217T003943Z-54b9c4b7",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "18a8f2f67d7b8ddc",
+        "source_name": "The Hacker News",
+        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "published_at": "2026-12-16T18:49:03Z",
+        "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+        "fetched_at": "2026-12-17T00:39:39.925069Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Cisco cảnh báo lỗ hổng RCE điểm 10.0 tối đa trên lỗ hổng VPN của phần mềm ASA và FTD đang bị khai thác thực tế trong các cuộc tấn công."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "9899deee36c60c27",
+        "source_name": "The Hacker News",
+        "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+        "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+        "published_at": "2026-12-16T19:26:51Z",
+        "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+        "fetched_at": "2026-12-17T00:39:39.925069Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng mới 'Dirty Wrap' trong nhân Linux cho phép người dùng không có quyền leo thang chiếm quyền root và thoát khỏi container Docker trên các hệ điều hành phổ biến."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "ba1d61743c32803a",
+        "source_name": "Help Net Security",
+        "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+        "url": "https://helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability",
+        "published_at": "2026-12-16T15:05:35Z",
+        "summary": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super user, and DDIC, the ABAP Dictionary and software logistics super user, according to Onapsis. … More → The post Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-17T00:39:40.959339Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng tối đa trong SAP NetWeaver AS ABAP đang bị khai thác giúp kẻ tấn công chiếm quyền siêu người dùng mà không cần xác thực."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "688d050c9b7d7e9c",
+        "source_name": "The Record",
+        "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+        "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+        "published_at": "2026-12-16T20:52:00Z",
+        "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+        "fetched_at": "2026-12-17T00:39:40.175130Z",
+        "topics_matched": [
+          "cybersecurity",
+          "ransomware"
+        ]
+      },
+      "relevance_reason": "CISA và các nhà nghiên cứu cảnh báo các băng nhóm mã độc tống tiền đang khai thác lỗ hổng NemesIIS để xâm nhập và triển khai ransomware chỉ trong vài phút."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "521b4c6954212375",
+        "source_name": "SecurityWeek",
+        "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+        "url": "https://securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability",
+        "published_at": "2026-12-16T12:30:20Z",
+        "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-17T00:39:40.469310Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Hãng bảo mật Trend Micro bị tấn công khai thác lỗ hổng NemesIIS trên máy chủ IIS, khiến dữ liệu thông tin đối tác bị rò rỉ."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}
