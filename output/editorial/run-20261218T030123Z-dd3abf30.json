@@ -1,0 +1,318 @@
+{
+  "run_id": "run-20261218T030123Z-dd3abf30",
+  "language": "vi",
+  "digest": {
+    "title": "Bản tin An toàn thông tin: Các lỗ hổng RCE nghiêm trọng và sự cố bảo mật mới nhất",
+    "intro": "Điểm tin an toàn thông tin tuần này cập nhật các lỗ hổng thực thi mã từ xa (RCE - Remote Code Execution) nghiêm trọng đang bị khai thác thực tế trên hạ tầng Cisco, Node.js, PHP và Microsoft. Ngoài ra, sự cố lộ dữ liệu liên quan đến hệ thống phát triển của Redis cũng đưa ra cảnh báo quan trọng cho các nhà phát triển.",
+    "sections": [
+      {
+        "heading": "Lỗ hổng RCE nghiêm trọng trên thiết bị tường lửa Cisco bị khai thác thực tế",
+        "body": {
+          "text": "Cisco đã đưa ra cảnh báo về lỗ hổng thực thi mã từ xa (RCE - Remote Code Execution) mang mã hiệu CVE-2026-131524 nằm trong máy chủ web VPN của phần mềm Cisco Secure Firewall Adaptive Security Appliance (ASA) và Secure Firewall Threat Defense (FTD). Lỗ hổng này xuất phát từ việc xử lý bộ đệm nội bộ không đúng cách. Kẻ tấn công có thể khai thác bằng cách gửi các yêu cầu HTTP được tạo sẵn đến thiết bị bị ảnh hưởng để gây ra sự cố hoặc từ chối dịch vụ.",
+          "cited_article_ids": [
+            "e116b4e5b3a01766"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng JSON.parse trong Node.js 26 cho phép thực thi mã từ xa không cần xác thực",
+        "body": {
+          "text": "Một lỗ hổng nghiêm trọng trong hàm JSON.parse() tích hợp sẵn của Node.js 26 cho phép kẻ tấn công từ xa gửi dữ liệu JSON để làm sập ứng dụng mà không cần đăng nhập. Đội ngũ an ninh của dự án Node.js đã xác nhận một phương thức khai thác có thể chạy mã trực tiếp trên máy chủ. Người dùng dòng phiên bản 26 được khuyến cáo cập nhật ngay lên phiên bản 26.15.1 và khởi động lại dịch vụ.",
+          "cited_article_ids": [
+            "af1fcb95c075e132"
+          ]
+        }
+      },
+      {
+        "heading": "PHP vá 5 lỗ hổng nghiêm trọng, bao gồm các lỗi tồn tại hàng thập kỷ",
+        "body": {
+          "text": "Đội ngũ phát triển PHP đã khắc phục 15 lỗ hổng bảo mật trên tất cả các phiên bản được hỗ trợ, trong đó có 5 lỗi ở mức nghiêm trọng. Đáng chú ý, 2 trong số 5 lỗ hổng nghiêm trọng này đã tồn tại trong module Apache của PHP từ năm 2003 và 2005. Nếu cấu hình máy chủ cho phép, kẻ tấn công không có tài khoản có thể làm sập tiến trình làm việc hoặc thực thi lệnh.",
+          "cited_article_ids": [
+            "c833047ec9875b47"
+          ]
+        }
+      },
+      {
+        "heading": "Microsoft cảnh báo lỗ hổng IIS2Bleed bị khai thác trong thực tế",
+        "body": {
+          "text": "Microsoft vừa cảnh báo về việc lỗ hổng IIS2Bleed (mã hiệu CVE-2026-145705) đang bị khai thác trong thực tế. Lỗ hổng nằm trong trình điều khiển HTTP.sys này cho phép kẻ tấn công từ xa, không cần xác thực, có thể xem dữ liệu bộ nhớ từ một tiến trình có quyền hạn cao.",
+          "cited_article_ids": [
+            "5f931dd537c84c5d"
+          ]
+        }
+      },
+      {
+        "heading": "Hệ thống phát triển của Redis bị xâm nhập, dữ liệu khách hàng bị rò rỉ",
+        "body": {
+          "text": "Một tác nhân đe dọa đã chiếm đoạt thông tin đăng nhập của Redis và sử dụng chúng để đẩy các quy trình công việc (workflows) độc hại vào các kho lưu trữ nội bộ cũng như công khai. Sự cố này đã làm rò rỉ dữ liệu của khách hàng.",
+          "cited_article_ids": [
+            "b33562049d55113b"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm tin An ninh mạng: Những lỗ hổng nghiêm trọng và sự cố bảo mật mới nhất",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin An ninh mạng hôm nay! Tôi là Minh, và đi cùng tôi hôm nay là Lan. Chúng ta sẽ cùng điểm qua các lỗ hổng bảo mật nghiêm trọng đang bị khai thác và sự cố an ninh vừa xảy ra.",
+          "cited_article_ids": [
+            "e116b4e5b3a01766",
+            "af1fcb95c075e132",
+            "c833047ec9875b47",
+            "5f931dd537c84c5d",
+            "b33562049d55113b"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào anh Minh và chào tất cả mọi người. Đầu tiên, chúng ta không thể bỏ qua cảnh báo mới từ Cisco về lỗ hổng CVE-2026-131524 đạt mức độ nghiêm trọng tối đa trên các dòng tường lửa của họ.",
+          "cited_article_ids": [
+            "e116b4e5b3a01766"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy Lan. Lỗ hổng này nằm trong máy chủ web VPN của phần mềm Cisco Secure Firewall Adaptive Security Appliance, tức ASA, và Secure Firewall Threat Defense, tức FTD. Nguyên nhân là do xử lý bộ đệm nội bộ không đúng cách.",
+          "cited_article_ids": [
+            "e116b4e5b3a01766"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Và điều nguy hiểm là kẻ tấn công có thể gửi các yêu cầu HTTP được chế tạo đặc biệt để gây ra sự cố từ chối dịch vụ hoặc thực thi mã từ xa RCE. Hiện lỗ hổng này đang bị khai thác thực tế.",
+          "cited_article_ids": [
+            "e116b4e5b3a01766"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Tiếp theo là tin tức dành cho các lập trình viên Node.js. Một lỗ hổng cực kỳ nghiêm trọng trong hàm JSON.parse tích hợp của Node.js 26 vừa được công bố.",
+          "cited_article_ids": [
+            "af1fcb95c075e132"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Lỗ hổng này cho phép kẻ tấn công từ xa gửi dữ liệu JSON để làm sập ứng dụng mà không cần xác thực. Đội ngũ an ninh của Node.js đã tái hiện khai thác và xác nhận kẻ tấn công còn có thể thực thi mã trên máy chủ. Người dùng được khuyến cáo nâng cấp ngay lên phiên bản 26.15.1.",
+          "cited_article_ids": [
+            "af1fcb95c075e132"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Không chỉ Node.js, PHP cũng vừa phát hành bản vá cho 15 lỗ hổng bảo mật, trong đó có 5 lỗ hổng ở mức nghiêm trọng. Đáng chú ý là có hai lỗ hổng đã tồn tại từ năm 2003 và 2005 trong module Apache của PHP.",
+          "cited_article_ids": [
+            "c833047ec9875b47"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Những lỗ hổng thập kỷ này cho phép kẻ tấn công không có tài khoản làm sập tiến trình worker hoặc thực thi lệnh trên hệ thống tùy thuộc vào cấu hình máy chủ. Việc nâng cấp PHP ngay lúc này là cực kỳ quan trọng.",
+          "cited_article_ids": [
+            "c833047ec9875b47"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chuyển sang phía Microsoft, họ đã phát cảnh báo về việc lỗ hổng IIS2Bleed, mã CVE-2026-145705, đang bị khai thác trong thực tế. Lỗ hổng nằm ở trình đệm HTTP.sys.",
+          "cited_article_ids": [
+            "5f931dd537c84c5d"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Nó cho phép kẻ tấn công từ xa, không cần xác thực, có thể xem dữ liệu bộ nhớ từ một tiến trình có quyền hạn cao. Đây là rủi ro rất lớn đối với các máy chủ web IIS.",
+          "cited_article_ids": [
+            "5f931dd537c84c5d"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Cuối cùng là thông tin về Redis. Hệ thống phát triển của Redis đã bị xâm nhập sau khi kẻ tấn công đánh cắp được thông tin đăng nhập và đẩy các workflow độc hại vào kho chứa nội bộ cũng như công khai.",
+          "cited_article_ids": [
+            "b33562049d55113b"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Sự cố này cũng đã làm rò rỉ dữ liệu khách hàng. Đây là bài học đắt giá về việc quản lý thông tin đăng nhập và bảo vệ quy trình CI/CD. Cảm ơn các bạn đã lắng nghe, hãy luôn cập nhật bản vá kịp thời!",
+          "cited_article_ids": [
+            "b33562049d55113b"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Tóm Tắt 5 Sự Cố Báo Động An Ninh Mạng Mới Nhất",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO: BÃO LỖ HỔNG BẢO MẬT MỚI!",
+        "narration": {
+          "text": "Điểm qua 5 sự cố an ninh mạng nóng nhất mà bạn cần cập nhật ngay!",
+          "cited_article_ids": [
+            "e116b4e5b3a01766",
+            "af1fcb95c075e132",
+            "c833047ec9875b47",
+            "5f931dd537c84c5d",
+            "b33562049d55113b"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Cisco RCE CVE-2026-131524 Đang Bị Tấn Công",
+        "narration": {
+          "text": "Tường lửa Cisco ASA và FTD bị khai thác lỗ hổng RCE nghiêm trọng qua HTTP request.",
+          "cited_article_ids": [
+            "e116b4e5b3a01766"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Node.js 26: Lỗ Hổng JSON.parse Nâng Cấp Ngay",
+        "narration": {
+          "text": "Hàm JSON.parse của Node.js 26 có lỗ hổng cho phép thực thi mã từ xa, hãy nâng lên phiên bản 26.15.1.",
+          "cited_article_ids": [
+            "af1fcb95c075e132"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "PHP Vá 5 Lỗi Nghiêm Trọng Thập Kỷ Qua",
+        "narration": {
+          "text": "PHP vá lỗi nghiêm trọng tồn tại từ năm 2003 trong module Apache cho phép thực thi lệnh.",
+          "cited_article_ids": [
+            "c833047ec9875b47"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "IIS2Bleed CVE-2026-145705 Bị Khai Thác",
+        "narration": {
+          "text": "Microsoft cảnh báo lỗ hổng HTTP.sys IIS2Bleed đang bị khai thác để đọc bộ nhớ privileged.",
+          "cited_article_ids": [
+            "5f931dd537c84c5d"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Redis Bị Xâm Nhập Hệ Thống Phát Triển",
+        "narration": {
+          "text": "Redis bị lộ dữ liệu khách hàng sau khi lộ credential và bị chèn workflow độc hại.",
+          "cited_article_ids": [
+            "b33562049d55113b"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "CẬP NHẬT BẢN VÁ NGAY HÔM NAY!",
+        "narration": {
+          "text": "Hãy kiểm tra và nâng cấp hệ thống của bạn ngay lập tức để giữ an toàn!",
+          "cited_article_ids": [
+            "e116b4e5b3a01766",
+            "af1fcb95c075e132",
+            "c833047ec9875b47",
+            "5f931dd537c84c5d",
+            "b33562049d55113b"
+          ]
+        },
+        "duration_sec": 10.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "🚨 CẬP NHẬT BẢO MẬT: Hàng loạt lỗ hổng RCE nghiêm trọng xuất hiện trên Cisco, Node.js 26, PHP và Microsoft IIS2Bleed!\n\nTuần này ghi nhận nhiều lỗ hổng nguy hiểm đang bị khai thác trong thực tế, cho phép kẻ tấn công thực thi mã từ xa mà không cần xác thực. Đáng chú ý, Redis cũng vừa xác nhận hệ thống phát triển bị xâm nhập dẫn đến lộ dữ liệu khách hàng. Chi tiết bản tin cập nhật ngay bên dưới!",
+      "hashtags": [
+        "#CyberSecurity",
+        "#RCE",
+        "#Cisco",
+        "#NodeJS",
+        "#PHP",
+        "#Redis"
+      ],
+      "cited_article_ids": [
+        "e116b4e5b3a01766",
+        "af1fcb95c075e132",
+        "c833047ec9875b47",
+        "5f931dd537c84c5d",
+        "b33562049d55113b"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Tổng hợp tin tức An toàn thông tin mới nhất:\n- Cisco cảnh báo lỗ hổng RCE CVE-2026-131524 trên ASA và FTD đang bị tấn công.\n- Node.js 26 gặp lỗi nghiêm trọng ở hàm JSON.parse(), yêu cầu nâng cấp lên 26.15.1.\n- PHP phát hành bản vá cho 5 lỗ hổng nghiêm trọng, bao gồm lỗi tồn tại từ năm 2003 trong module Apache.\n- Microsoft ghi nhận lỗ hổng IIS2Bleed (CVE-2026-145705) bị khai thác trong thực tế.\n- Redis bị tấn công vào hệ thống phát triển, lộ dữ liệu khách hàng.",
+      "hashtags": [
+        "#CyberSecurityNews",
+        "#Vulnerability",
+        "#Cisco",
+        "#NodeJS",
+        "#PHP"
+      ],
+      "cited_article_ids": [
+        "e116b4e5b3a01766",
+        "af1fcb95c075e132",
+        "c833047ec9875b47",
+        "5f931dd537c84c5d",
+        "b33562049d55113b"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "⚠️ Cảnh báo an ninh mạng: Lỗ hổng nghiêm trọng trên Cisco, Node.js 26, PHP và Microsoft đang bị khai thác! Redis cũng vừa bị thâm nhập hệ thống phát triển làm lộ dữ liệu. Cập nhật bản vá ngay!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#BaoMat",
+        "#HackerNews",
+        "#ITNews"
+      ],
+      "cited_article_ids": [
+        "e116b4e5b3a01766",
+        "af1fcb95c075e132",
+        "c833047ec9875b47",
+        "5f931dd537c84c5d",
+        "b33562049d55113b"
+      ]
+    }
+  ]
+}

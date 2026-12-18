@@ -1,0 +1,163 @@
+1
+00:00:00,000 --> 00:00:03,627
+[Minh] Chào mừng các bạn đến với bản tin An ninh mạng hôm nay!
+
+2
+00:00:03,627 --> 00:00:06,462
+Tôi là Minh, và đi cùng tôi hôm nay là Lan.
+
+3
+00:00:06,462 --> 00:00:11,869
+Chúng ta sẽ cùng điểm qua các lỗ hổng bảo mật nghiêm trọng đang bị khai thác và sự
+
+4
+00:00:11,869 --> 00:00:13,320
+cố an ninh vừa xảy ra.
+
+5
+00:00:13,670 --> 00:00:17,217
+[Lan] Chào anh Minh và chào tất cả mọi người. Đầu tiên,
+
+6
+00:00:17,217 --> 00:00:23,153
+chúng ta không thể bỏ qua cảnh báo mới từ Cisco về lỗ hổng CVE-2026-131524 đạt mức
+
+7
+00:00:23,153 --> 00:00:27,062
+độ nghiêm trọng tối đa trên các dòng tường lửa của họ.
+
+8
+00:00:27,412 --> 00:00:28,386
+[Minh] Đúng vậy Lan.
+
+9
+00:00:28,386 --> 00:00:34,457
+Lỗ hổng này nằm trong máy chủ web VPN của phần mềm Cisco Secure Firewall Adaptive
+
+10
+00:00:34,457 --> 00:00:39,853
+Security Appliance, tức ASA, và Secure Firewall Threat Defense, tức FTD.
+
+11
+00:00:39,853 --> 00:00:43,900
+Nguyên nhân là do xử lý bộ đệm nội bộ không đúng cách.
+
+12
+00:00:44,250 --> 00:00:49,908
+[Lan] Và điều nguy hiểm là kẻ tấn công có thể gửi các yêu cầu HTTP được chế tạo đặc biệt
+
+13
+00:00:49,908 --> 00:00:53,979
+để gây ra sự cố từ chối dịch vụ hoặc thực thi mã từ xa RCE.
+
+14
+00:00:53,979 --> 00:00:56,946
+Hiện lỗ hổng này đang bị khai thác thực tế.
+
+15
+00:00:57,296 --> 00:01:02,020
+[Minh] Tiếp theo là tin tức dành cho các lập trình viên Node.js.
+
+16
+00:01:02,020 --> 00:01:08,650
+Một lỗ hổng cực kỳ nghiêm trọng trong hàm JSON.parse tích hợp của Node.js 26 vừa
+
+17
+00:01:08,650 --> 00:01:09,728
+được công bố.
+
+18
+00:01:10,078 --> 00:01:15,796
+[Lan] Lỗ hổng này cho phép kẻ tấn công từ xa gửi dữ liệu JSON để làm sập ứng dụng mà không
+
+19
+00:01:15,796 --> 00:01:16,681
+cần xác thực.
+
+20
+00:01:16,681 --> 00:01:22,399
+Đội ngũ an ninh của Node.js đã tái hiện khai thác và xác nhận kẻ tấn công còn có thể
+
+21
+00:01:22,399 --> 00:01:24,101
+thực thi mã trên máy chủ.
+
+22
+00:01:24,101 --> 00:01:28,390
+Người dùng được khuyến cáo nâng cấp ngay lên phiên bản 26.15.1.
+
+23
+00:01:28,740 --> 00:01:34,615
+[Minh] Không chỉ Node.js, PHP cũng vừa phát hành bản vá cho 15 lỗ hổng bảo mật,
+
+24
+00:01:34,615 --> 00:01:37,961
+trong đó có 5 lỗ hổng ở mức nghiêm trọng.
+
+25
+00:01:37,961 --> 00:01:44,734
+Đáng chú ý là có hai lỗ hổng đã tồn tại từ năm 2003 và 2005 trong module Apache của
+
+26
+00:01:44,734 --> 00:01:45,060
+PHP.
+
+27
+00:01:45,410 --> 00:01:50,250
+[Lan] Những lỗ hổng thập kỷ này cho phép kẻ tấn công không có tài khoản làm sập tiến trình
+
+28
+00:01:50,250 --> 00:01:54,341
+worker hoặc thực thi lệnh trên hệ thống tùy thuộc vào cấu hình máy chủ.
+
+29
+00:01:54,341 --> 00:01:57,338
+Việc nâng cấp PHP ngay lúc này là cực kỳ quan trọng.
+
+30
+00:01:57,688 --> 00:02:04,479
+[Minh] Chuyển sang phía Microsoft, họ đã phát cảnh báo về việc lỗ hổng IIS2Bleed,
+
+31
+00:02:04,479 --> 00:02:09,251
+mã CVE-2026-145705, đang bị khai thác trong thực tế.
+
+32
+00:02:09,251 --> 00:02:12,280
+Lỗ hổng nằm ở trình đệm HTTP.sys.
+
+33
+00:02:12,630 --> 00:02:16,163
+[Lan] Nó cho phép kẻ tấn công từ xa, không cần xác thực,
+
+34
+00:02:16,163 --> 00:02:20,473
+có thể xem dữ liệu bộ nhớ từ một tiến trình có quyền hạn cao.
+
+35
+00:02:20,473 --> 00:02:24,006
+Đây là rủi ro rất lớn đối với các máy chủ web IIS.
+
+36
+00:02:24,356 --> 00:02:26,118
+[Minh] Cuối cùng là thông tin về Redis.
+
+37
+00:02:26,118 --> 00:02:30,744
+Hệ thống phát triển của Redis đã bị xâm nhập sau khi kẻ tấn công đánh cắp được thông
+
+38
+00:02:30,744 --> 00:02:35,204
+tin đăng nhập và đẩy các workflow độc hại vào kho chứa nội bộ cũng như công khai.
+
+39
+00:02:35,554 --> 00:02:38,909
+[Lan] Sự cố này cũng đã làm rò rỉ dữ liệu khách hàng.
+
+40
+00:02:38,909 --> 00:02:44,477
+Đây là bài học đắt giá về việc quản lý thông tin đăng nhập và bảo vệ quy trình
+
+41
+00:02:44,477 --> 00:02:49,474
+CI/CD. Cảm ơn các bạn đã lắng nghe, hãy luôn cập nhật bản vá kịp thời!

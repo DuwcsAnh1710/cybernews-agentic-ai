@@ -1,0 +1,82 @@
+{
+  "run_id": "run-20261218T030123Z-dd3abf30",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "e116b4e5b3a01766",
+        "source_name": "Help Net Security",
+        "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+        "url": "https://helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos",
+        "published_at": "2026-12-17T12:30:04Z",
+        "summary": "Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. “This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of … More → The post Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-18T02:42:55.164506Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng thực thi mã từ xa mức độ nghiêm trọng tối đa trên tường lửa Cisco ASA và FTD đang bị khai thác tích cực trong thực tế."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "af1fcb95c075e132",
+        "source_name": "The Hacker News",
+        "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+        "published_at": "2026-12-17T19:48:21Z",
+        "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+        "fetched_at": "2026-12-18T02:42:54.202463Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng trong hàm JSON.parse() của Node.js 26 cho phép kẻ tấn công thực thi mã từ xa mà không cần xác thực."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "c833047ec9875b47",
+        "source_name": "The Hacker News",
+        "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+        "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+        "published_at": "2026-12-17T14:55:00Z",
+        "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+        "fetched_at": "2026-12-18T02:42:54.202463Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Đội ngũ phát triển PHP vừa phát hành bản vá cho 15 lỗ hổng bảo mật, bao gồm 5 lỗ hổng nghiêm trọng có thể dẫn đến thực thi lệnh từ xa."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "5f931dd537c84c5d",
+        "source_name": "SecurityWeek",
+        "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+        "url": "https://securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability",
+        "published_at": "2026-12-17T11:53:15Z",
+        "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-18T02:42:54.736751Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Microsoft cảnh báo lỗ hổng IIS2Bleed trong trình điều khiển HTTP.sys đang bị khai thác trong thực tế cho phép kẻ tấn công đọc bộ nhớ của tiến trình có quyền cao."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "b33562049d55113b",
+        "source_name": "SecurityWeek",
+        "title": "Redis Development Systems Hacked, Customer Data Exposed",
+        "url": "https://securityweek.com/redis-development-systems-hacked-customer-data-exposed",
+        "published_at": "2026-12-17T14:41:17Z",
+        "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-18T02:42:54.736751Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Hệ thống phát triển của Redis bị tấn công qua thông tin đăng nhập bị lộ, dẫn đến dữ liệu sao lưu của khách hàng bị lộ ra ngoài."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=2; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}
