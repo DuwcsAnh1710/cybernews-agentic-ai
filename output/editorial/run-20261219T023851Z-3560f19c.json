@@ -1,0 +1,293 @@
+{
+  "run_id": "run-20261219T023851Z-3560f19c",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: Hàng loạt lỗ hổng nghiêm trọng bị khai thác thực tế",
+    "intro": "Bản tin an toàn thông tin cập nhật các lỗ hổng bảo mật nghiêm trọng đang bị kẻ tấn công khai thác trong thực tế. Các lỗ hổng này ảnh hưởng đến nhiều sản phẩm và nền tảng như Cisco, Barracuda, Ping Identity, Drupal và Mitel. Quản trị viên hệ thống cần nhanh chóng kiểm tra và áp dụng biện pháp khắc phục.",
+    "sections": [
+      {
+        "heading": "Cisco cảnh báo lỗ hổng mức độ nghiêm trọng tối đa đang bị khai thác",
+        "body": {
+          "text": "Một lỗi bảo mật có mức độ nghiêm trọng tối đa (maximum-severity bug) trong các sản phẩm của Cisco đã bị kẻ tấn công khai thác chủ động trong nhiều ngày trước khi bản vá chính thức được phát hành. Người dùng và quản trị viên hệ thống được khuyến cáo kiểm tra thiết bị và cập nhật ngay lập tức.",
+          "cited_article_ids": [
+            "3d9183f58b7d8219"
+          ]
+        }
+      },
+      {
+        "heading": "Khai thác lỗ hổng Barracuda ESG để chiếm quyền root và xóa nhật ký",
+        "body": {
+          "text": "Barracuda xác nhận lỗ hổng CVE-2026-151754 với điểm CVSS 9.2 trên thiết bị Barracuda Email Security Gateway (ESG) đang bị khai thác trong thực tế. Lỗi này cho phép kẻ tấn công chưa xác thực thực thi lệnh (command execution) thông qua nhật ký thiết bị, chiếm quyền truy cập gốc (root access) và xóa dữ liệu nhật ký. Bản vá đã được phát hành.",
+          "cited_article_ids": [
+            "83392e9a7afa0ebb"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng nghiêm trọng trên Ping Identity bị tấn công",
+        "body": {
+          "text": "Lỗ hổng xác minh không chính xác (improper validation) trong các bản cài đặt tự quản lý (self-hosted) mặc định của PingAM có thể cho phép kẻ tấn công nâng cao quyền truy cập (elevated access). Lỗ hổng này hiện đang bị khai thác trong các đợt tấn công thực tế.",
+          "cited_article_ids": [
+            "9fd806ca1085d15c"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng Drupal do Anthropic phát hiện đang bị khai thác",
+        "body": {
+          "text": "Lỗ hổng CVE-2026-154269 trong module JSON:API của Drupal cho phép kẻ tấn công chưa xác thực đọc dữ liệu bị hạn chế. Đây là lỗ hổng thứ hai do Anthropic tìm ra hiện đang bị khai thác thực tế.",
+          "cited_article_ids": [
+            "a31d22ef75cd20c1"
+          ]
+        }
+      },
+      {
+        "heading": "Khai thác 8 lỗ hổng trong Mitel MiCollab và MiVoice",
+        "body": {
+          "text": "Mitel xác nhận kẻ tấn công đang khai thác 8 lỗ hổng trong MiCollab và MiVoice Business Solution Virtual Instance (MiVB SVI), bao gồm các lỗi thực thi mã từ xa (RCE) nghiêm trọng như CVE-2026-146888 với điểm CVSS 9.0 liên quan đến tiêm lệnh (command injection). Kịch bản củng cố bảo mật đã được phát hành để hỗ trợ giảm thiểu rủi ro.",
+          "cited_article_ids": [
+            "6842dc17ec396b10"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Hàng Loạt Lỗ Hổng Nghiêm Trọng Bị Khai Thác Thực Tế",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng hôm nay. Tôi là Minh, và hôm nay chúng ta sẽ cùng cô bạn đồng hành Lan điểm qua những thông tin nóng hổi nhất về các lỗ hổng bảo mật đang bị kẻ tấn công khai thác trong thực tế.",
+          "cited_article_ids": [
+            "3d9183f58b7d8219",
+            "83392e9a7afa0ebb",
+            "9fd806ca1085d15c",
+            "a31d22ef75cd20c1",
+            "6842dc17ec396b10"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào các độc giả! Đúng vậy, tin tức đầu tiên liên quan đến sản phẩm của Cisco. Một lỗ hổng đạt mức độ nghiêm trọng tối đa trên các sản phẩm Cisco đã bị khai thác trong nhiều ngày trước khi bản vá được phát hành.",
+          "cited_article_ids": [
+            "3d9183f58b7d8219"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Điều này thật nguy hiểm cho các hệ thống chưa kịp cập nhật. Tiếp theo là thông tin về Barracuda ESG. Kẻ tấn công đã khai thác lỗ hổng CVE-2026-151754 với điểm CVSS 9.2 để chiếm quyền truy cập root và xóa các nhật ký ghi chép.",
+          "cited_article_ids": [
+            "83392e9a7afa0ebb"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Lỗ hổng Barracuda ESG này cho phép kẻ tấn công chưa xác thực thực thi lệnh thông qua chính các tệp nhật ký của thiết bị. Barracuda xác nhận bản vá đã ra mắt vào thứ Tư vừa qua và ảnh hưởng đến một số lượng hạn chế thiết bị ESG.",
+          "cited_article_ids": [
+            "83392e9a7afa0ebb"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Không chỉ vậy, Ping Identity cũng ghi nhận lỗ hổng nghiêm trọng bị tấn công. Lỗi kiểm tra xác thực không đầy đủ (improper validation) trong các bản cài đặt tự quản lý PingAM mặc định chưa được gia cố có thể cho phép kẻ tấn công chiếm quyền truy cập cao hơn.",
+          "cited_article_ids": [
+            "9fd806ca1085d15c"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chuyển sang mảng CMS, lỗ hổng thứ hai do Anthropic phát hiện trên Drupal cũng đang bị tấn công. Mã hiệu CVE-2026-154269 cho phép kẻ tấn công chưa xác thực đọc dữ liệu bị hạn chế thông qua module JSON:API của Drupal.",
+          "cited_article_ids": [
+            "a31d22ef75cd20c1"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Cuối cùng, Mitel xác nhận kẻ tấn công đang khai thác tới 8 lỗ hổng trong MiCollab và MiVoice Business Solution Virtual Instance. Trong đó có các lỗi RCE nghiêm trọng như CVE-2026-146888 với điểm CVSS 9.0 liên quan đến tiêm lệnh trong Audio, Web.",
+          "cited_article_ids": [
+            "6842dc17ec396b10"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Vụ việc của Mitel xảy ra chỉ vài ngày sau khi họ phát hành kịch bản gia cố cập nhật để giúp khách hàng giảm thiểu rủi ro. Các quản trị viên hệ thống cần kiểm tra và cập nhật bản vá ngay lập tức.",
+          "cited_article_ids": [
+            "6842dc17ec396b10"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Cảm ơn Lan. Tình hình an ninh mạng đang diễn biến rất phức tạp, hãy luôn chủ động vá lỗi để bảo vệ hệ thống của mình. Cảm ơn các bạn đã lắng nghe!",
+          "cited_article_ids": [
+            "3d9183f58b7d8219",
+            "83392e9a7afa0ebb",
+            "9fd806ca1085d15c",
+            "a31d22ef75cd20c1",
+            "6842dc17ec396b10"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo: 5 Lỗ Hổng Bảo Mật Đang Bị Khai Thác Thực Tế",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO AN NINH MẠNG NÓNG!",
+        "narration": {
+          "text": "Cảnh báo hàng loạt lỗ hổng bảo mật nghiêm trọng đang bị kẻ tấn công khai thác trên toàn cầu!",
+          "cited_article_ids": [
+            "3d9183f58b7d8219",
+            "83392e9a7afa0ebb",
+            "9fd806ca1085d15c",
+            "a31d22ef75cd20c1",
+            "6842dc17ec396b10"
+          ]
+        },
+        "duration_sec": 10.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Cisco: Lỗ hổng nghiêm trọng tối đa",
+        "narration": {
+          "text": "Cisco ghi nhận lỗ hổng mức độ nghiêm trọng tối đa bị khai thác nhiều ngày trước khi có bản vá.",
+          "cited_article_ids": [
+            "3d9183f58b7d8219"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Barracuda ESG (CVE-2026-151754): Root Access",
+        "narration": {
+          "text": "Lỗ hổng CVE-2026-151754 trên Barracuda ESG cho phép thực thi lệnh qua tệp log và chiếm quyền root.",
+          "cited_article_ids": [
+            "83392e9a7afa0ebb"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Ping Identity: PingAM bị khai thác",
+        "narration": {
+          "text": "Ping Identity cảnh báo lỗi xác thực trên các bản cài đặt PingAM mặc định giúp kẻ tấn công nâng quyền.",
+          "cited_article_ids": [
+            "9fd806ca1085d15c"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Drupal (CVE-2026-154269): Rò rỉ dữ liệu",
+        "narration": {
+          "text": "Drupal dính lỗi CVE-2026-154269 ở module JSON:API khiến dữ liệu bị hạn chế bị kẻ tấn công đọc trái phép.",
+          "cited_article_ids": [
+            "a31d22ef75cd20c1"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Mitel: 8 lỗ hổng bị tấn công",
+        "narration": {
+          "text": "Mitel xác nhận 8 lỗ hổng trên MiCollab và MiVoice đang bị khai thác, gồm lỗi RCE CVE-2026-146888.",
+          "cited_article_ids": [
+            "6842dc17ec396b10"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "CẬP NHẬT BẢN VÁ NGAY TẮC THỜI!",
+        "narration": {
+          "text": "Hãy kiểm tra thiết bị và cập nhật các bản vá an ninh ngay hôm nay để bảo vệ hệ thống!",
+          "cited_article_ids": [
+            "3d9183f58b7d8219",
+            "83392e9a7afa0ebb",
+            "9fd806ca1085d15c",
+            "a31d22ef75cd20c1",
+            "6842dc17ec396b10"
+          ]
+        },
+        "duration_sec": 10.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "CẬP NHẬT AN NINH MẠNG: Hàng loạt lỗ hổng Zero-day và lỗ hổng nghiêm trọng trên Cisco, Barracuda, PingAM, Drupal và Mitel đang bị khai thác thực tế!\n\nKẻ tấn công đang tích cực lợi dụng các sơ hở bảo mật để thực thi lệnh từ xa (RCE), chiếm quyền truy cập gốc và đánh cắp dữ liệu. Các tổ chức cần khẩn trương kiểm tra và cập nhật các bản vá lỗi mới nhất.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#BaoMat",
+        "#CyberSecurity",
+        "#Cisco",
+        "#Vulnerability"
+      ],
+      "cited_article_ids": [
+        "3d9183f58b7d8219",
+        "83392e9a7afa0ebb",
+        "9fd806ca1085d15c",
+        "a31d22ef75cd20c1",
+        "6842dc17ec396b10"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Tổng hợp tin tức an toàn thông tin mới nhất:\n\n1. Cisco ghi nhận lỗ hổng mức độ nghiêm trọng tối đa bị khai thác trước khi có bản vá.\n2. Lỗ hổng CVE-2026-151754 trên Barracuda ESG cho phép kẻ tấn công chiếm quyền root và xóa log.\n3. Ping Identity cảnh báo lỗ hổng xác minh trên PingAM bị khai thác.\n4. Drupal bị tấn công qua lỗ hổng CVE-2026-154269 trong module JSON:API.\n5. Mitel xác nhận 8 lỗ hổng trên MiCollab và MiVoice (bao gồm CVE-2026-146888) đang bị khai thác.",
+      "hashtags": [
+        "#TinTucBaoMat",
+        "#CyberSecurity",
+        "#CVE2026151754",
+        "#Drupal",
+        "#Mitel"
+      ],
+      "cited_article_ids": [
+        "3d9183f58b7d8219",
+        "83392e9a7afa0ebb",
+        "9fd806ca1085d15c",
+        "a31d22ef75cd20c1",
+        "6842dc17ec396b10"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cảnh báo an ninh mạng: Hàng loạt lỗ hổng nghiêm trọng trên Cisco, Barracuda, PingAM, Drupal và Mitel đang bị tấn công thực tế! Hãy cập nhật ngay bản vá.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#BaoMatThongTin",
+        "#TechNews"
+      ],
+      "cited_article_ids": [
+        "3d9183f58b7d8219",
+        "83392e9a7afa0ebb",
+        "9fd806ca1085d15c",
+        "a31d22ef75cd20c1",
+        "6842dc17ec396b10"
+      ]
+    }
+  ]
+}

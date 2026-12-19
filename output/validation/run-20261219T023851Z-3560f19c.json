@@ -1,0 +1,63 @@
+{
+  "run_id": "run-20261219T023851Z-3560f19c",
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "W_PODCAST_LENGTH",
+      "severity": "warning",
+      "path": "podcast.segments",
+      "message": "Total podcast words (418) outside target range [480, 720] (target 600 ± 20%)",
+      "evidence": "418 words (expected 480-720)"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[2].body.text",
+      "message": "Section body word count (51) outside allowed range [60, 120]",
+      "evidence": "51 words"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[3].body.text",
+      "message": "Section body word count (39) outside allowed range [60, 120]",
+      "evidence": "39 words"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "podcast.segments[5].line.text",
+      "message": "Term 'CMS' not found in cited source text and not allowlisted",
+      "evidence": "CMS"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "captions[0].text",
+      "message": "Term 'NINH' not found in cited source text and not allowlisted",
+      "evidence": "NINH"
+    },
+    {
+      "code": "W_CLAIM_NOT_IN_SOURCE",
+      "severity": "warning",
+      "path": "video.title",
+      "message": "Claim review (not_in_source): Nguồn tin không nói tổng cộng là 5 lỗ hổng (riêng Mitel đã có 8 lỗ hổng bị khai thác).",
+      "evidence": "5 Lỗ Hổng Bảo Mật"
+    },
+    {
+      "code": "W_CLAIM_NOT_IN_SOURCE",
+      "severity": "warning",
+      "path": "captions[0].text",
+      "message": "Claim review (not_in_source): Các nguồn tin không đề cập hay gắn nhãn các lỗ hổng này là 'Zero-day'.",
+      "evidence": "Hàng loạt lỗ hổng Zero-day"
+    }
+  ],
+  "checks_run": [
+    "layer1_structural",
+    "layer2_source_consistency",
+    "layer3_llm_claim_review (findings=2, dropped=0)"
+  ],
+  "llm_review": "done",
+  "scope_note": "Structural and source-consistency checks against RSS title/summary only. Facts are NOT independently verified."
+}

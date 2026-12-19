@@ -1,0 +1,84 @@
+{
+  "run_id": "run-20261219T023851Z-3560f19c",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "3d9183f58b7d8219",
+        "source_name": "Infosecurity Magazine",
+        "title": "Critical Cisco Vulnerability Under Active Exploitation",
+        "url": "https://infosecurity-magazine.com/news/critical-cisco-vulnerability",
+        "published_at": "2026-12-18T13:15:00Z",
+        "summary": "A maximum-severity bug in Cisco products has been exploited for days before patches were made available",
+        "fetched_at": "2026-12-19T02:38:48.714017Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng mức tối đa trên các sản phẩm Cisco đang bị khai thác thực tế trước khi bản vá kịp thời được phát hành."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "83392e9a7afa0ebb",
+        "source_name": "Help Net Security",
+        "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+        "url": "https://helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754",
+        "published_at": "2026-12-18T13:02:58Z",
+        "summary": "A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices’ own log files has been exploited in the wild, Barracuda confirmed in a security advisory. The fix for the flaw, which has a CVSS score of 9.2, arrived on Wednesday. The company has “identified exploitation activity affecting a limited number of ESG appliances,” but did not say how many customers were compromised or who might be … More → The post Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-19T02:38:48.866511Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng trên thiết bị Barracuda ESG đang bị kẻ tấn công khai thác để chiếm quyền root và xóa log hệ thống."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "9fd806ca1085d15c",
+        "source_name": "SecurityWeek",
+        "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+        "url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks",
+        "published_at": "2026-12-18T11:41:57Z",
+        "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-19T02:38:48.483763Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng xác thực nghiêm trọng trong các bản cài đặt self-hosted của Ping Identity đang bị khai thác để leo thang quyền truy cập."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "a31d22ef75cd20c1",
+        "source_name": "SecurityWeek",
+        "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+        "url": "https://securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack",
+        "published_at": "2026-12-18T11:04:15Z",
+        "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-19T02:38:48.483763Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng bảo mật thứ hai trên Drupal do Anthropic phát hiện đang bị kẻ tấn công khai thác để đọc dữ liệu bị hạn chế."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "6842dc17ec396b10",
+        "source_name": "The Hacker News",
+        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "published_at": "2026-12-18T17:44:35Z",
+        "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+        "fetched_at": "2026-12-19T02:38:48.211874Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Tổ chức Mitel xác nhận kẻ tấn công đang khai thác 8 lỗ hổng trong MiCollab và MiVoice, bao gồm cả các lỗi thực thi mã từ xa nguy hiểm."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}
