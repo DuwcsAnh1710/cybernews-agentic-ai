@@ -1,0 +1,84 @@
+{
+  "run_id": "run-20261220T022044Z-021697bf",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "3d9183f58b7d8219",
+        "source_name": "Infosecurity Magazine",
+        "title": "Critical Cisco Vulnerability Under Active Exploitation",
+        "url": "https://infosecurity-magazine.com/news/critical-cisco-vulnerability",
+        "published_at": "2026-12-18T13:15:00Z",
+        "summary": "A maximum-severity bug in Cisco products has been exploited for days before patches were made available",
+        "fetched_at": "2026-12-20T02:20:42.992865Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Một lỗ hổng bảo mật ở mức độ nghiêm trọng tối đa trong các sản phẩm của Cisco đã bị khai thác thực tế nhiều ngày trước khi bản vá được phát hành."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "237f9ceaedca1265",
+        "source_name": "The Hacker News",
+        "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "published_at": "2026-12-19T07:23:54Z",
+        "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+        "fetched_at": "2026-12-20T02:20:42.484254Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Các nhà nghiên cứu thuộc Google Project Zero phát hiện phương thức mới kích hoạt lỗ hổng nghiêm trọng trong nhân Linux qua kết nối TCP thông thường mà không cần Multipath TCP."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "83392e9a7afa0ebb",
+        "source_name": "Help Net Security",
+        "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+        "url": "https://helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754",
+        "published_at": "2026-12-18T13:02:58Z",
+        "summary": "A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices’ own log files has been exploited in the wild, Barracuda confirmed in a security advisory. The fix for the flaw, which has a CVSS score of 9.2, arrived on Wednesday. The company has “identified exploitation activity affecting a limited number of ESG appliances,” but did not say how many customers were compromised or who might be … More → The post Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754) appeared first on Help Net Security .",
+        "fetched_at": "2026-12-20T02:20:43.167959Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng CVE-2026-151754 trên thiết bị Barracuda Email Security Gateway đang bị khai thác thực tế, cho phép kẻ tấn công thực thi lệnh với quyền root."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "9fd806ca1085d15c",
+        "source_name": "SecurityWeek",
+        "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+        "url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks",
+        "published_at": "2026-12-18T11:41:57Z",
+        "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-20T02:20:42.830643Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng xác thực nghiêm trọng trong giải pháp PingAM tự quản lý của Ping Identity đang bị kẻ tấn công khai thác để chiếm quyền truy cập cao hơn."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "712f9ddd456c9f3f",
+        "source_name": "The Hacker News",
+        "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "published_at": "2026-12-19T06:49:06Z",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+        "fetched_at": "2026-12-20T02:20:42.484254Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "CISA bổ sung hai lỗ hổng trong plugin Acronis Backup cho cPanel/WHM vào danh sách KEV do đang bị tấn công thực tế trên các máy chủ hosting Linux."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=4; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=0"
+}

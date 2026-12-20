@@ -41,6 +41,14 @@
       "text": "Đáng lo ngại hơn, Anthropic cho biết vào ngày 27 tháng 10 rằng mô hình AI của họ đã tự viết một khai thác lợi dụng lỗ hổng này.",
       "text_hash": "2447cbfaf6f6",
       "provider": "pollinations"
+    },
+    "seg05_b2": {
+      "file": "seg05_b2.jpg",
+      "prompt": "a cutaway drawing of a computer as a layered building, the deepest foundation floor highlighted in vermilion; in the background, a typewriter connected by thread to a small mechanical brass robot, papers with redacted lines. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a cutaway drawing of a computer as a layered building, the deepest foundation floor highlighted in vermilion; in the background, a typewriter connected by thread to a small mechanical brass robot, papers with redacted lines",
+      "text": "Nó cho phép kẻ tấn công từ xa không cần xác thực có thể chạy lệnh với quyền root trên máy chủ Linux.",
+      "text_hash": "6b9ec5afd09a",
+      "provider": "pollinations"
     }
   }
 }
