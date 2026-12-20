@@ -1,0 +1,111 @@
+1
+00:00:00,310 --> 00:00:01,659
+Minh: Chào mừng các bạn đến với bản
+
+2
+00:00:01,659 --> 00:00:02,820
+tin an ninh mạng tuần này.
+
+3
+00:00:03,890 --> 00:00:04,360
+Tôi là Minh,
+
+4
+00:00:04,690 --> 00:00:06,075
+và hôm nay chúng ta sẽ cùng
+
+5
+00:00:06,075 --> 00:00:07,492
+cô bạn đồng hành Lan điểm qua
+
+6
+00:00:07,492 --> 00:00:08,925
+những lỗ hổng bảo mật đáng chú
+
+7
+00:00:08,925 --> 00:00:10,310
+ý đang bị khai thác thực tế.
+
+8
+00:00:11,580 --> 00:00:13,229
+Lan: Chào Minh và chào tất cả mọi
+
+9
+00:00:13,229 --> 00:00:15,793
+người. Đầu tiên phải kể đến thông
+
+10
+00:00:15,793 --> 00:00:17,505
+tin từ Infosecurity Magazine về một lỗ
+
+11
+00:00:17,505 --> 00:00:19,092
+hổng mức độ nghiêm trọng tối đa
+
+12
+00:00:19,092 --> 00:00:20,480
+trong các sản phẩm của Cisco,
+
+13
+00:00:20,600 --> 00:00:22,109
+đã bị kẻ tấn công khai thác
+
+14
+00:00:22,109 --> 00:00:23,635
+vài ngày trước khi có bản vá
+
+15
+00:00:23,635 --> 00:00:24,120
+chính thức.
+
+16
+00:00:25,434 --> 00:00:27,166
+Lan: Kết quả này cho thấy máy chủ
+
+17
+00:00:27,166 --> 00:00:28,899
+vẫn bị ảnh hưởng ngay cả khi
+
+18
+00:00:28,899 --> 00:00:29,754
+tắt Multipath TCP.
+
+19
+00:00:30,704 --> 00:00:32,368
+Rất may là bản vá Kernel đã
+
+20
+00:00:32,368 --> 00:00:33,814
+có sẵn từ tháng Mười rồi.
+
+21
+00:00:35,102 --> 00:00:37,097
+Lan: Barracuda đã xác nhận có hoạt động
+
+22
+00:00:37,097 --> 00:00:39,027
+khai thác thực tế ảnh hưởng một
+
+23
+00:00:39,027 --> 00:00:40,826
+số ít thiết bị và đã phát
+
+24
+00:00:40,826 --> 00:00:42,712
+hành bản khắc phục vào thứ Tư.
+
+25
+00:00:43,122 --> 00:00:45,246
+Ngoài ra, CISA cũng vừa đưa hai
+
+26
+00:00:45,246 --> 00:00:47,454
+lỗ hổng nghiêm trọng trong plugin Acronis
+
+27
+00:00:47,454 --> 00:00:49,527
+Backup cho cPanel và WHM trên Linux
+
+28
+00:00:49,527 --> 00:00:50,632
+vào danh mục KEV.

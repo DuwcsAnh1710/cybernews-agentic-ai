@@ -1,0 +1,286 @@
+{
+  "run_id": "run-20261220T050459Z-59a3a7f4",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: Hàng loạt lỗ hổng nghiêm trọng bị khai thác thực tế",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật các cảnh báo quan trọng về các lỗ hổng nghiêm trọng đang bị kẻ tấn công khai thác trong thực tế. Các hệ thống bị ảnh hưởng bao gồm Cisco, Linux Kernel, Barracuda ESG, Acronis Backup plugin và Ping Identity.",
+    "sections": [
+      {
+        "heading": "Lỗ hổng mức độ cực kỳ nghiêm trọng trong sản phẩm Cisco bị khai thác",
+        "body": {
+          "text": "Một lỗi nghiêm trọng mức tối đa trong các sản phẩm của Cisco đã bị kẻ tấn công khai thác thực tế trong nhiều ngày trước khi các bản vá lỗi được phát hành chính thức.",
+          "cited_article_ids": [
+            "3d9183f58b7d8219"
+          ]
+        }
+      },
+      {
+        "heading": "Phát hiện phương thức mới kích hoạt lỗ hổng Linux Kernel qua kết nối TCP đơn",
+        "body": {
+          "text": "Nghiên cứu từ Jann Horn thuộc Google Project Zero cho thấy lỗ hổng nghiêm trọng trong mã TCP của Linux kernel (nhân hệ điều hành Linux) có thể bị kích hoạt qua một kết nối TCP thông thường mà không cần Multipath TCP. Điều này chứng minh máy chủ vẫn có nguy cơ bị ảnh hưởng dù đã tắt Multipath TCP. Bản vá cho kernel đã có sẵn từ tháng Mười.",
+          "cited_article_ids": [
+            "237f9ceaedca1265"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng CVE-2026-151754 trên Barracuda ESG bị khai thác để chiếm quyền root",
+        "body": {
+          "text": "Lỗ hổng CVE-2026-151754 với điểm CVSS 9.2 cho phép kẻ tấn công chưa xác thực thực thi lệnh và xóa tệp nhật ký trên thiết bị Barracuda Email Security Gateway (ESG) thông qua tệp nhật ký. Barracuda xác nhận lỗ hổng đã bị khai thác thực tế trên một số lượng thiết bị hạn chế và bản vá đã được phát hành vào thứ Tư.",
+          "cited_article_ids": [
+            "83392e9a7afa0ebb"
+          ]
+        }
+      },
+      {
+        "heading": "CISA cảnh báo hai lỗ hổng trong plugin Acronis Backup cho cPanel/WHM",
+        "body": {
+          "text": "Cơ quan An ninh mạng và Hạ tầng Mỹ (CISA) vào thứ Sáu đã thêm hai lỗ hổng nghiêm trọng ảnh hưởng đến plugin Acronis Backup dành cho cPanel và WHM trên Linux vào danh mục KEV (danh mục lỗ hổng bị khai thác thực tế). Các lỗ hổng này đe dọa trực tiếp đến các máy chủ hosting Linux.",
+          "cited_article_ids": [
+            "712f9ddd456c9f3f"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng xác thực nghiêm trọng trong Ping Identity bị tấn công",
+        "body": {
+          "text": "Lỗ hổng kiểm tra đầu vào không hợp lệ (improper validation) trên các bản cài đặt tự quản lý (self-hosted) mặc định, chưa gia cố của PingAM thuộc Ping Identity cho phép kẻ tấn công nâng cao quyền truy cập vào hệ thống.",
+          "cited_article_ids": [
+            "9fd806ca1085d15c"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Hàng Loạt Lỗ Hổng Nghiêm Trọng Đang Bị Khai Thác",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng tuần này. Tôi là Minh, và hôm nay chúng ta sẽ cùng cô bạn đồng hành Lan điểm qua những lỗ hổng bảo mật đáng chú ý đang bị khai thác thực tế.",
+          "cited_article_ids": [
+            "3d9183f58b7d8219",
+            "237f9ceaedca1265",
+            "83392e9a7afa0ebb",
+            "712f9ddd456c9f3f",
+            "9fd806ca1085d15c"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào tất cả mọi người. Đầu tiên phải kể đến thông tin từ Infosecurity Magazine về một lỗ hổng mức độ nghiêm trọng tối đa trong các sản phẩm của Cisco, đã bị kẻ tấn công khai thác vài ngày trước khi có bản vá chính thức.",
+          "cited_article_ids": [
+            "3d9183f58b7d8219"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy Lan. Tiếp theo là thông tin liên quan đến Linux Kernel. Nhà nghiên cứu Jann Horn từ Google Project Zero đã tìm ra cách kích hoạt lỗ hổng nghiêm trọng trong mã TCP của Linux Kernel chỉ qua một kết nối TCP thông thường.",
+          "cited_article_ids": [
+            "237f9ceaedca1265"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Kết quả này cho thấy máy chủ vẫn bị ảnh hưởng ngay cả khi tắt Multipath TCP. Rất may là bản vá Kernel đã có sẵn từ tháng Mười rồi.",
+          "cited_article_ids": [
+            "237f9ceaedca1265"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Một tin tức đáng lo ngại khác là lỗ hổng CVE-2026-151754 trên các thiết bị Barracuda Email Security Gateway với điểm CVSS 9.2. Kẻ tấn công chưa xác thực có thể chạy lệnh qua tệp nhật ký để chiếm quyền root và xóa nhật ký.",
+          "cited_article_ids": [
+            "83392e9a7afa0ebb"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Barracuda đã xác nhận có hoạt động khai thác thực tế ảnh hưởng một số ít thiết bị và đã phát hành bản khắc phục vào thứ Tư. Ngoài ra, CISA cũng vừa đưa hai lỗ hổng nghiêm trọng trong plugin Acronis Backup cho cPanel và WHM trên Linux vào danh mục KEV.",
+          "cited_article_ids": [
+            "83392e9a7afa0ebb",
+            "712f9ddd456c9f3f"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng thế, bộ đôi lỗ hổng này đang đe dọa trực tiếp các máy chủ hosting Linux. Và cuối cùng là lỗ hổng kiểm tra xác thực không đúng trong các bản cài đặt tự quản lý PingAM mặc định chưa được gia cố, cho phép kẻ tấn công nâng cao quyền truy cập.",
+          "cited_article_ids": [
+            "712f9ddd456c9f3f",
+            "9fd806ca1085d15c"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Những sự cố này nhắc nhở các quản trị viên hệ thống cần chủ động cập nhật bản vá sớm nhất có thể. Cảm ơn mọi người đã lắng nghe!",
+          "cited_article_ids": [
+            "3d9183f58b7d8219",
+            "237f9ceaedca1265",
+            "83392e9a7afa0ebb",
+            "712f9ddd456c9f3f",
+            "9fd806ca1085d15c"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo: 5 Lỗ Hổng Bảo Mật Đang Bị Khai Thác Thực Tế",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO AN NINH MẠNG NGUY HIỂM",
+        "narration": {
+          "text": "Cảnh báo khẩn! Nhiều lỗ hổng bảo mật nghiêm trọng đang bị khai thác thực tế!",
+          "cited_article_ids": [
+            "3d9183f58b7d8219",
+            "237f9ceaedca1265",
+            "83392e9a7afa0ebb",
+            "712f9ddd456c9f3f",
+            "9fd806ca1085d15c"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Cisco: Lỗ Hổng Mức Tối Đa Bị Khai Thác",
+        "narration": {
+          "text": "Cisco ghi nhận lỗ hổng nghiêm trọng tối đa bị khai thác nhiều ngày trước khi có bản vá.",
+          "cited_article_ids": [
+            "3d9183f58b7d8219"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Linux Kernel: Nguy Cơ Từ TCP Thông Thường",
+        "narration": {
+          "text": "Google Project Zero phát hiện lỗ hổng Linux Kernel bị kích hoạt chỉ qua kết nối TCP đơn.",
+          "cited_article_ids": [
+            "237f9ceaedca1265"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Barracuda ESG: CVE-2026-151754 (Root Access)",
+        "narration": {
+          "text": "Lỗ hổng CVE-2026-151754 trên Barracuda ESG cho phép hacker chiếm quyền root và xóa log.",
+          "cited_article_ids": [
+            "83392e9a7afa0ebb"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Acronis Backup Plugin: CISA Thêm Vào KEV",
+        "narration": {
+          "text": "CISA đưa 2 lỗ hổng Acronis Backup trên cPanel và WHM cho Linux vào danh mục KEV.",
+          "cited_article_ids": [
+            "712f9ddd456c9f3f"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Ping Identity: Nguy Cơ Chiếm Quyền Truy Cập",
+        "narration": {
+          "text": "PingAM bản mặc định chưa gia cố dính lỗ hổng xác thực cho phép nâng cao quyền.",
+          "cited_article_ids": [
+            "9fd806ca1085d15c"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "CẬP NHẬT BẢN VÁ NGAY HÔM NAY!",
+        "narration": {
+          "text": "Hãy kiểm tra và cập nhật bản vá hệ thống của bạn ngay hôm nay để bảo mật!",
+          "cited_article_ids": [
+            "3d9183f58b7d8219",
+            "237f9ceaedca1265",
+            "83392e9a7afa0ebb",
+            "712f9ddd456c9f3f",
+            "9fd806ca1085d15c"
+          ]
+        },
+        "duration_sec": 10.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "CẢNH BÁO AN NINH MẠNG: Hàng loạt lỗ hổng nghiêm trọng trên Cisco, Linux Kernel, Barracuda ESG, Acronis Backup và Ping Identity đang bị khai thác trong thực tế!\n\nCập nhật tin tức an ninh mạng mới nhất cho các quản trị viên hệ thống và chuyên gia công nghệ.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#BaoMatChiTiet",
+        "#Cisco",
+        "#Linux",
+        "#CyberSecurity"
+      ],
+      "cited_article_ids": [
+        "3d9183f58b7d8219",
+        "237f9ceaedca1265",
+        "83392e9a7afa0ebb",
+        "712f9ddd456c9f3f",
+        "9fd806ca1085d15c"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Cập nhật tin tức an ninh mạng mới nhất:\n- Cisco ghi nhận lỗ hổng mức tối đa bị khai thác trước khi có bản vá.\n- Google phát hiện cách kích hoạt lỗi Linux Kernel qua kết nối TCP thông thường.\n- Lỗ hổng CVE-2026-151754 trên Barracuda ESG cho phép thực thi lệnh root.\n- CISA cảnh báo 2 lỗ hổng trên plugin Acronis Backup cho cPanel/WHM trên Linux.\n- Ping Identity bị tấn công qua lỗi xác thực đầu vào trên PingAM.\n\nHãy đăng ký kênh để cập nhật các thông tin bảo mật mới nhất!",
+      "hashtags": [
+        "#TinAnNinhMang",
+        "#BaoMatKhongGianMang",
+        "#CVE",
+        "#CyberSecurityNews"
+      ],
+      "cited_article_ids": [
+        "3d9183f58b7d8219",
+        "237f9ceaedca1265",
+        "83392e9a7afa0ebb",
+        "712f9ddd456c9f3f",
+        "9fd806ca1085d15c"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cảnh báo an ninh mạng khẩn cấp! Hàng loạt lỗ hổng trên Cisco, Linux Kernel, Barracuda, Acronis và Ping Identity đang bị tấn công thực tế. Cập nhật bản vá ngay!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CongNghe",
+        "#BaoMat",
+        "#CyberSecurity"
+      ],
+      "cited_article_ids": [
+        "3d9183f58b7d8219",
+        "237f9ceaedca1265",
+        "83392e9a7afa0ebb",
+        "712f9ddd456c9f3f",
+        "9fd806ca1085d15c"
+      ]
+    }
+  ]
+}

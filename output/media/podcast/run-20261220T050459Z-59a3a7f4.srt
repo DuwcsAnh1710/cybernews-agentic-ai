@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:04,153
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng tuần này. Tôi là Minh,
+
+2
+00:00:04,153 --> 00:00:09,209
+và hôm nay chúng ta sẽ cùng cô bạn đồng hành Lan điểm qua những lỗ hổng bảo mật đáng
+
+3
+00:00:09,209 --> 00:00:11,136
+chú ý đang bị khai thác thực tế.
+
+4
+00:00:11,486 --> 00:00:13,562
+[Lan] Chào Minh và chào tất cả mọi người.
+
+5
+00:00:13,562 --> 00:00:18,545
+Đầu tiên phải kể đến thông tin từ Infosecurity Magazine về một lỗ hổng mức độ nghiêm
+
+6
+00:00:18,545 --> 00:00:21,036
+trọng tối đa trong các sản phẩm của Cisco,
+
+7
+00:00:21,036 --> 00:00:25,070
+đã bị kẻ tấn công khai thác vài ngày trước khi có bản vá chính thức.
+
+8
+00:00:25,420 --> 00:00:29,685
+[Minh] Đúng vậy Lan. Tiếp theo là thông tin liên quan đến Linux Kernel.
+
+9
+00:00:29,685 --> 00:00:35,016
+Nhà nghiên cứu Jann Horn từ Google Project Zero đã tìm ra cách kích hoạt lỗ hổng
+
+10
+00:00:35,016 --> 00:00:40,348
+nghiêm trọng trong mã TCP của Linux Kernel chỉ qua một kết nối TCP thông thường.
+
+11
+00:00:40,698 --> 00:00:46,241
+[Lan] Kết quả này cho thấy máy chủ vẫn bị ảnh hưởng ngay cả khi tắt Multipath TCP.
+
+12
+00:00:46,241 --> 00:00:50,106
+Rất may là bản vá Kernel đã có sẵn từ tháng Mười rồi.
+
+13
+00:00:50,456 --> 00:00:56,818
+[Minh] Một tin tức đáng lo ngại khác là lỗ hổng CVE-2026-151754 trên các thiết bị Barracuda
+
+14
+00:00:56,818 --> 00:00:59,923
+Email Security Gateway với điểm CVSS 9.2.
+
+15
+00:00:59,923 --> 00:01:06,058
+Kẻ tấn công chưa xác thực có thể chạy lệnh qua tệp nhật ký để chiếm quyền root và
+
+16
+00:01:06,058 --> 00:01:06,968
+xóa nhật ký.
+
+17
+00:01:07,318 --> 00:01:12,919
+[Lan] Barracuda đã xác nhận có hoạt động khai thác thực tế ảnh hưởng một số ít thiết bị và
+
+18
+00:01:12,919 --> 00:01:16,120
+đã phát hành bản khắc phục vào thứ Tư. Ngoài ra,
+
+19
+00:01:16,120 --> 00:01:21,721
+CISA cũng vừa đưa hai lỗ hổng nghiêm trọng trong plugin Acronis Backup cho cPanel và
+
+20
+00:01:21,721 --> 00:01:23,854
+WHM trên Linux vào danh mục KEV.
+
+21
+00:01:24,204 --> 00:01:28,713
+[Minh] Đúng thế, bộ đôi lỗ hổng này đang đe dọa trực tiếp các máy chủ hosting Linux.
+
+22
+00:01:28,713 --> 00:01:33,515
+Và cuối cùng là lỗ hổng kiểm tra xác thực không đúng trong các bản cài đặt tự quản
+
+23
+00:01:33,515 --> 00:01:38,316
+lý PingAM mặc định chưa được gia cố, cho phép kẻ tấn công nâng cao quyền truy cập.
+
+24
+00:01:38,666 --> 00:01:44,333
+[Lan] Những sự cố này nhắc nhở các quản trị viên hệ thống cần chủ động cập nhật bản vá sớm
+
+25
+00:01:44,333 --> 00:01:47,234
+nhất có thể. Cảm ơn mọi người đã lắng nghe!
