@@ -1,0 +1,275 @@
+{
+  "run_id": "run-20261221T013414Z-9e2d99c9",
+  "language": "vi",
+  "digest": {
+    "title": "Bản tin An ninh mạng: Phát hiện mới về lỗ hổng Linux Kernel, CISA cảnh báo nhiều lỗ hổng bị khai thác",
+    "intro": "Tổng hợp tin tức an ninh mạng nổi bật với các phát hiện mới về lỗi nghiêm trọng trong Linux kernel và các cảnh báo khẩn từ CISA liên quan đến lỗ hổng Mitel và Acronis. Bên cạnh đó là các nghiên cứu mới về danh tính số EU và ngôn ngữ lập trình Rattle do Anthropic phát triển.",
+    "sections": [
+      {
+        "heading": "Phát hiện cách kích hoạt lỗ hổng Linux Kernel qua kết nối TCP thông thường",
+        "body": {
+          "text": "Nghiên cứu sinh Jann Horn thuộc Google Project Zero đã kích hoạt thành công một lỗ hổng nghiêm trọng trong mã nguồn TCP của Linux kernel (nhân hệ điều hành Linux) thông qua một kết nối TCP thông thường trong phòng thí nghiệm. Thử nghiệm này chỉ ra rằng máy chủ vẫn có rủi ro ngay cả khi đã tắt tính năng Multipath TCP. Bản vá cho kernel đã có sẵn từ tháng trước.",
+          "cited_article_ids": [
+            "237f9ceaedca1265"
+          ]
+        }
+      },
+      {
+        "heading": "CISA cảnh báo về 8 lỗ hổng MiCollab đang bị khai thác",
+        "body": {
+          "text": "Cơ quan An ninh mạng và Hạ tầng Mỹ (CISA) đã bổ sung 8 lỗi bảo mật liên quan đến Mitel MiCollab vào danh mục Lỗ hổng bị khai thác phổ biến (KEV). CISA yêu cầu các cơ quan dân sự liên bang phải tiến hành vá các lỗ hổng này trong vòng ba ngày.",
+          "cited_article_ids": [
+            "699c2f8656b24d8c"
+          ]
+        }
+      },
+      {
+        "heading": "Hacker khai thác 2 lỗ hổng trên plugin Acronis Backup cho cPanel và WHM",
+        "body": {
+          "text": "CISA đã thêm hai lỗ hổng mức độ nghiêm trọng cao ảnh hưởng đến plugin Acronis Backup trên cPanel và WebHost Manager (WHM) dành cho Linux vào danh mục KEV sau khi ghi nhận các cuộc tấn công thực tế. Điều này gây đe dọa trực tiếp tới các máy chủ hosting chạy hệ điều hành Linux.",
+          "cited_article_ids": [
+            "712f9ddd456c9f3f"
+          ]
+        }
+      },
+      {
+        "heading": "Nghiên cứu về hối lộ tự động qua ví danh tính số EU và tin tức rò rỉ dữ liệu",
+        "body": {
+          "text": "Các nhà nghiên cứu đã chứng minh khả năng thực hiện hối lộ tự động (automated bribes) sử dụng chứng thư ký số từ Ví danh tính số EU (EU Digital Identity Wallet) kết hợp với hợp đồng thông minh hoặc phần cứng niêm phong. Điểm tin tuần cũng ghi nhận sự cố rò rỉ dữ liệu nhân viên Deloitte và các cuộc tấn công NemesIIS leo thang thành mã độc tống tiền.",
+          "cited_article_ids": [
+            "ca8b27696ab70bdc"
+          ]
+        }
+      },
+      {
+        "heading": "Anthropic giới thiệu ngôn ngữ lập trình Rattle tương tự Rust",
+        "body": {
+          "text": "Anthropic đã phát hành bản xem trước nghiên cứu của Rattle trên GitHub. Đây là một ngôn ngữ lập trình giống Rust, được thiết kế để chứng minh tính đúng đắn của chương trình tới mức từng byte mã thực thi x86. Anthropic đưa ra cảnh báo không nên dùng Rattle để triển khai hoặc xác minh mã không tin cậy hoặc mã độc.",
+          "cited_article_ids": [
+            "88299fd709598f05"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm tin An toàn thông tin: Lỗ hổng Linux Kernel, Mitel và Ngôn ngữ lập trình Rattle",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin An toàn thông tin tuần này! Tôi là Minh, đồng hành cùng tôi hôm nay là Lan. Chúng ta sẽ cùng điểm qua các thông tin an ninh mạng nổi bật vừa qua.",
+          "cited_article_ids": [
+            "237f9ceaedca1265",
+            "699c2f8656b24d8c",
+            "712f9ddd456c9f3f",
+            "ca8b27696ab70bdc",
+            "88299fd709598f05"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào quý độc giả. Đầu tiên là một phát hiện quan trọng từ Google Project Zero liên quan đến kernel Linux. Nhà nghiên cứu Jann Horn đã kích hoạt thành công một lỗ hổng nghiêm trọng trong mã TCP của nhân Linux chỉ với một kết nối TCP thông thường.",
+          "cited_article_ids": [
+            "237f9ceaedca1265"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Điều này có nghĩa là ngay cả khi máy chủ đã tắt Multipath TCP, nó vẫn có nguy cơ bị ảnh hưởng. Rất may là bản vá kernel đã có từ tháng mười. Tiếp theo, CISA đã thêm 8 lỗ hổng đang bị khai thác trong sản phẩm Mitel MiCollab vào danh mục KEV và yêu cầu các cơ quan dân sự liên bang Mỹ cập nhật vá lỗi trong vòng 3 ngày.",
+          "cited_article_ids": [
+            "237f9ceaedca1265",
+            "699c2f8656b24d8c"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Không chỉ Mitel, CISA cũng đưa 2 lỗ hổng nghiêm trọng của plugin Acronis Backup dành cho cPanel và WebHost Manager trên Linux vào danh mục KEV sau khi nhận được báo cáo về các đợt khai thác thực tế.",
+          "cited_article_ids": [
+            "712f9ddd456c9f3f"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chuyển sang tin tức bảo mật khác, một tuần qua ghi nhận sự cố lộ dữ liệu nhân viên tại Deloitte và cuộc tấn công NemesIIS leo thang thành mã độc mã hóa dữ liệu ransomware. Bên cạnh đó, các nhà nghiên cứu cho thấy thông tin định danh từ Ví định danh số EU có thể bị dùng để hối lộ tự động thông qua hợp đồng thông minh.",
+          "cited_article_ids": [
+            "ca8b27696ab70bdc"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cuối cùng, Anthropic vừa phát hành Rattle, một ngôn ngữ lập trình giống Rust được thiết kế để chứng minh tính đúng đắn của chương trình xuống tận mức byte của tệp thi hành x86. Tuy nhiên, Anthropic cảnh báo Rattle hiện chỉ là bản xem trước nghiên cứu và không nên dùng để triển khai hay xác minh mã không tin cậy.",
+          "cited_article_ids": [
+            "88299fd709598f05"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đó là những tin tức bảo mật đáng chú ý nhất tuần này. Cảm ơn Lan và hẹn gặp lại các bạn trong tập podcast tiếp theo!",
+          "cited_article_ids": [
+            "237f9ceaedca1265",
+            "699c2f8656b24d8c",
+            "712f9ddd456c9f3f",
+            "ca8b27696ab70bdc",
+            "88299fd709598f05"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Điểm tin Bảo mật Nhanh: Lỗ hổng Linux và Rattle từ Anthropic",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "Cập nhật Bảo mật Hot nhất tuần này!",
+        "narration": {
+          "text": "Điểm qua những thông tin an toàn thông tin quan trọng nhất trong tuần!",
+          "cited_article_ids": [
+            "237f9ceaedca1265",
+            "699c2f8656b24d8c",
+            "712f9ddd456c9f3f",
+            "ca8b27696ab70bdc",
+            "88299fd709598f05"
+          ]
+        },
+        "duration_sec": 10.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Lỗ hổng Linux Kernel mới",
+        "narration": {
+          "text": "Google Project Zero phát hiện cách kích hoạt lỗ hổng nghiêm trọng trong TCP Linux kernel qua kết nối TCP thông thường.",
+          "cited_article_ids": [
+            "237f9ceaedca1265"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "CISA cảnh báo 8 lỗ hổng Mitel",
+        "narration": {
+          "text": "CISA thêm 8 lỗ hổng MiCollab của Mitel bị khai thác vào KEV, yêu cầu vá gấp trong 3 ngày.",
+          "cited_article_ids": [
+            "699c2f8656b24d8c"
+          ]
+        },
+        "duration_sec": 13.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Cảnh báo Plugin Acronis Backup",
+        "narration": {
+          "text": "Hai lỗ hổng của plugin Acronis Backup cho cPanel và WHM trên Linux bị khai thác thực tế.",
+          "cited_article_ids": [
+            "712f9ddd456c9f3f"
+          ]
+        },
+        "duration_sec": 13.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Lộ dữ liệu Deloitte & Rủi ro Ví EU",
+        "narration": {
+          "text": "Deloitte bị rò rỉ dữ liệu nhân viên, cùng nghiên cứu cảnh báo rủi ro hối lộ tự động với Ví định danh số EU.",
+          "cited_article_ids": [
+            "ca8b27696ab70bdc"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Anthropic ra mắt Rattle",
+        "narration": {
+          "text": "Anthropic phát hành ngôn ngữ Rattle giống Rust, hỗ trợ chứng minh tính đúng đắn mã nguồn x86.",
+          "cited_article_ids": [
+            "88299fd709598f05"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "Nhấn theo dõi để cập nhật tin bảo mật!",
+        "narration": {
+          "text": "Đừng quên nhấn theo dõi để cập nhật kiến thức bảo mật công nghệ mới nhất!",
+          "cited_article_ids": [
+            "237f9ceaedca1265",
+            "699c2f8656b24d8c",
+            "712f9ddd456c9f3f",
+            "ca8b27696ab70bdc",
+            "88299fd709598f05"
+          ]
+        },
+        "duration_sec": 12.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Điểm tin an ninh mạng mới nhất: Google Project Zero chứng minh lỗ hổng Linux Kernel có thể bị kích hoạt qua kết nối TCP thông thường kể cả khi tắt MPTCP. CISA liên tục đưa các lỗ hổng trên Mitel MiCollab và Acronis Backup vào danh mục KEV do đang bị khai thác tích cực. Trong khi đó, Anthropic ra mắt ngôn ngữ Rattle nhằm chứng minh tính đúng đắn của mã nguồn x86.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#Linux",
+        "#CISA",
+        "#Anthropic"
+      ],
+      "cited_article_ids": [
+        "237f9ceaedca1265",
+        "699c2f8656b24d8c",
+        "712f9ddd456c9f3f",
+        "88299fd709598f05"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Bản tin An ninh mạng cập nhật các sự kiện quan trọng:\n- Lỗ hổng Linux Kernel: Thử nghiệm của Google Project Zero cho thấy lỗ hổng TCP nghiêm trọng có thể bị kích hoạt qua kết nối đơn thông thường.\n- CISA phát cảnh báo: Bổ sung 8 lỗ hổng Mitel MiCollab và 2 lỗ hổng trên plugin Acronis Backup vào danh mục bị khai thác thực tế (KEV).\n- Rủi ro Ví danh tính số EU: Nghiên cứu cho thấy nguy cơ hối lộ tự động qua chứng thư ký số.\n- Anthropic giới thiệu Rattle: Ngôn ngữ mới giống Rust giúp xác minh tính đúng đắn của mã x86.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#LinuxKernel",
+        "#CISA",
+        "#Mitel",
+        "#AnthropicRattle"
+      ],
+      "cited_article_ids": [
+        "237f9ceaedca1265",
+        "699c2f8656b24d8c",
+        "712f9ddd456c9f3f",
+        "ca8b27696ab70bdc",
+        "88299fd709598f05"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Tin an ninh mạng: Lỗ hổng Linux Kernel nghiêm trọng kích hoạt qua TCP thường. CISA đưa 8 lỗi Mitel MiCollab và 2 lỗi Acronis Backup vào danh sách ứng cứu khẩn. Anthropic ra mắt ngôn ngữ Rattle cho AI.",
+      "hashtags": [
+        "#TikTokCongNghe",
+        "#AnNinhMang",
+        "#BaoMat",
+        "#TinTuc"
+      ],
+      "cited_article_ids": [
+        "237f9ceaedca1265",
+        "699c2f8656b24d8c",
+        "712f9ddd456c9f3f",
+        "88299fd709598f05"
+      ]
+    }
+  ]
+}

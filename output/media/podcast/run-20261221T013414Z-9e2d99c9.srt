@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:04,061
+[Minh] Chào mừng các bạn đến với bản tin An toàn thông tin tuần này!
+
+2
+00:00:04,061 --> 00:00:07,190
+Tôi là Minh, đồng hành cùng tôi hôm nay là Lan.
+
+3
+00:00:07,190 --> 00:00:11,784
+Chúng ta sẽ cùng điểm qua các thông tin an ninh mạng nổi bật vừa qua.
+
+4
+00:00:12,134 --> 00:00:14,045
+[Lan] Chào Minh và chào quý độc giả.
+
+5
+00:00:14,045 --> 00:00:19,140
+Đầu tiên là một phát hiện quan trọng từ Google Project Zero liên quan đến kernel
+
+6
+00:00:19,140 --> 00:00:19,522
+Linux.
+
+7
+00:00:19,522 --> 00:00:24,744
+Nhà nghiên cứu Jann Horn đã kích hoạt thành công một lỗ hổng nghiêm trọng trong mã
+
+8
+00:00:24,744 --> 00:00:28,310
+TCP của nhân Linux chỉ với một kết nối TCP thông thường.
+
+9
+00:00:28,660 --> 00:00:32,801
+[Minh] Điều này có nghĩa là ngay cả khi máy chủ đã tắt Multipath TCP,
+
+10
+00:00:32,801 --> 00:00:37,944
+nó vẫn có nguy cơ bị ảnh hưởng. Rất may là bản vá kernel đã có từ tháng mười.
+
+11
+00:00:37,944 --> 00:00:38,612
+Tiếp theo,
+
+12
+00:00:38,612 --> 00:00:44,155
+CISA đã thêm 8 lỗ hổng đang bị khai thác trong sản phẩm Mitel MiCollab vào danh mục
+
+13
+00:00:44,155 --> 00:00:49,564
+KEV và yêu cầu các cơ quan dân sự liên bang Mỹ cập nhật vá lỗi trong vòng 3 ngày.
+
+14
+00:00:49,914 --> 00:00:50,910
+[Lan] Không chỉ Mitel,
+
+15
+00:00:50,910 --> 00:00:55,954
+CISA cũng đưa 2 lỗ hổng nghiêm trọng của plugin Acronis Backup dành cho cPanel và
+
+16
+00:00:55,954 --> 00:01:00,936
+WebHost Manager trên Linux vào danh mục KEV sau khi nhận được báo cáo về các đợt
+
+17
+00:01:00,936 --> 00:01:02,058
+khai thác thực tế.
+
+18
+00:01:02,408 --> 00:01:04,234
+[Minh] Chuyển sang tin tức bảo mật khác,
+
+19
+00:01:04,234 --> 00:01:08,550
+một tuần qua ghi nhận sự cố lộ dữ liệu nhân viên tại Deloitte và cuộc tấn công
+
+20
+00:01:08,550 --> 00:01:12,479
+NemesIIS leo thang thành mã độc mã hóa dữ liệu ransomware. Bên cạnh đó,
+
+21
+00:01:12,479 --> 00:01:17,127
+các nhà nghiên cứu cho thấy thông tin định danh từ Ví định danh số EU có thể bị dùng
+
+22
+00:01:17,127 --> 00:01:19,784
+để hối lộ tự động thông qua hợp đồng thông minh.
+
+23
+00:01:20,134 --> 00:01:22,496
+[Lan] Cuối cùng, Anthropic vừa phát hành Rattle,
+
+24
+00:01:22,496 --> 00:01:26,938
+một ngôn ngữ lập trình giống Rust được thiết kế để chứng minh tính đúng đắn của
+
+25
+00:01:26,938 --> 00:01:30,537
+chương trình xuống tận mức byte của tệp thi hành x86. Tuy nhiên,
+
+26
+00:01:30,537 --> 00:01:35,204
+Anthropic cảnh báo Rattle hiện chỉ là bản xem trước nghiên cứu và không nên dùng để
+
+27
+00:01:35,204 --> 00:01:37,510
+triển khai hay xác minh mã không tin cậy.
+
+28
+00:01:37,860 --> 00:01:41,388
+[Minh] Đó là những tin tức bảo mật đáng chú ý nhất tuần này.
+
+29
+00:01:41,388 --> 00:01:45,516
+Cảm ơn Lan và hẹn gặp lại các bạn trong tập podcast tiếp theo!

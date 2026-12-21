@@ -1,0 +1,764 @@
+{
+  "run_id": "run-20261221T013414Z-9e2d99c9",
+  "video_title": "Điểm tin Bảo mật Nhanh: Lỗ hổng Linux và Rattle từ Anthropic",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "width": 1080,
+  "height": 1920,
+  "voice": "vi-VN-NamMinhNeural",
+  "audio_source": "podcast-sliced",
+  "aesthetic": "hallmark-editorial-v2",
+  "under_one_minute": true,
+  "total_duration_sec": 40.608,
+  "scene_count": 3,
+  "preview_only": false,
+  "scenes": [
+    {
+      "scene_no": 1,
+      "speaker": "Minh",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Phát hiện cách kích hoạt lỗ hổng Linux Kernel qua kết nối TCP thông thường",
+      "narration": "[Minh] Chào mừng các bạn đến với bản tin An toàn thông tin tuần này! Tôi là Minh, đồng hành cùng tôi hôm nay là Lan. Chúng ta sẽ cùng điểm qua các thông tin an ninh mạng nổi bật vừa qua.",
+      "duration_sec": 11.808,
+      "start_sec": 0.0,
+      "end_sec": 11.808,
+      "slide_image": "run-20261221T013414Z-9e2d99c9_scenes/scene_01.png",
+      "words": [
+        {
+          "w": "Chào",
+          "s": 0.3,
+          "e": 0.508
+        },
+        {
+          "w": "mừng",
+          "s": 0.508,
+          "e": 0.716
+        },
+        {
+          "w": "các",
+          "s": 0.716,
+          "e": 0.908
+        },
+        {
+          "w": "bạn",
+          "s": 0.908,
+          "e": 1.101
+        },
+        {
+          "w": "đến",
+          "s": 1.101,
+          "e": 1.293
+        },
+        {
+          "w": "với",
+          "s": 1.293,
+          "e": 1.485
+        },
+        {
+          "w": "bản",
+          "s": 1.485,
+          "e": 1.677
+        },
+        {
+          "w": "tin",
+          "s": 1.677,
+          "e": 1.869
+        },
+        {
+          "w": "An",
+          "s": 1.869,
+          "e": 2.046
+        },
+        {
+          "w": "toàn",
+          "s": 2.046,
+          "e": 2.254
+        },
+        {
+          "w": "thông",
+          "s": 2.254,
+          "e": 2.478
+        },
+        {
+          "w": "tin",
+          "s": 2.478,
+          "e": 2.67
+        },
+        {
+          "w": "tuần",
+          "s": 2.67,
+          "e": 2.878
+        },
+        {
+          "w": "này!",
+          "s": 2.878,
+          "e": 3.07
+        },
+        {
+          "w": "Tôi",
+          "s": 4.13,
+          "e": 4.293
+        },
+        {
+          "w": "là",
+          "s": 4.293,
+          "e": 4.443
+        },
+        {
+          "w": "Minh,",
+          "s": 4.443,
+          "e": 4.62
+        },
+        {
+          "w": "đồng",
+          "s": 4.95,
+          "e": 5.177
+        },
+        {
+          "w": "hành",
+          "s": 5.177,
+          "e": 5.403
+        },
+        {
+          "w": "cùng",
+          "s": 5.403,
+          "e": 5.63
+        },
+        {
+          "w": "tôi",
+          "s": 5.63,
+          "e": 5.84
+        },
+        {
+          "w": "hôm",
+          "s": 5.84,
+          "e": 6.049
+        },
+        {
+          "w": "nay",
+          "s": 6.049,
+          "e": 6.258
+        },
+        {
+          "w": "là",
+          "s": 6.258,
+          "e": 6.451
+        },
+        {
+          "w": "Lan.",
+          "s": 6.451,
+          "e": 6.66
+        },
+        {
+          "w": "Chúng",
+          "s": 7.69,
+          "e": 7.919
+        },
+        {
+          "w": "ta",
+          "s": 7.919,
+          "e": 8.1
+        },
+        {
+          "w": "sẽ",
+          "s": 8.1,
+          "e": 8.28
+        },
+        {
+          "w": "cùng",
+          "s": 8.28,
+          "e": 8.493
+        },
+        {
+          "w": "điểm",
+          "s": 8.493,
+          "e": 8.706
+        },
+        {
+          "w": "qua",
+          "s": 8.706,
+          "e": 8.903
+        },
+        {
+          "w": "các",
+          "s": 8.903,
+          "e": 9.1
+        },
+        {
+          "w": "thông",
+          "s": 9.1,
+          "e": 9.329
+        },
+        {
+          "w": "tin",
+          "s": 9.329,
+          "e": 9.526
+        },
+        {
+          "w": "an",
+          "s": 9.526,
+          "e": 9.707
+        },
+        {
+          "w": "ninh",
+          "s": 9.707,
+          "e": 9.92
+        },
+        {
+          "w": "mạng",
+          "s": 9.92,
+          "e": 10.133
+        },
+        {
+          "w": "nổi",
+          "s": 10.133,
+          "e": 10.33
+        },
+        {
+          "w": "bật",
+          "s": 10.33,
+          "e": 10.526
+        },
+        {
+          "w": "vừa",
+          "s": 10.526,
+          "e": 10.723
+        },
+        {
+          "w": "qua.",
+          "s": 10.723,
+          "e": 10.92
+        }
+      ],
+      "illustrations": [
+        {
+          "file": "seg00_b1.jpg",
+          "start_sec": 0.0,
+          "end_sec": 11.808,
+          "caption": "Minh họa AI theo lời thoại, tạo bằng Pollinations Flux"
+        }
+      ]
+    },
+    {
+      "scene_no": 2,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Phát hiện cách kích hoạt lỗ hổng Linux Kernel qua kết nối TCP thông thường",
+      "narration": "[Lan] Chào Minh và chào quý độc giả. Đầu tiên là một phát hiện quan trọng từ Google Project Zero liên quan đến kernel Linux. Nhà nghiên cứu Jann Horn đã kích hoạt thành công một lỗ hổng nghiêm trọng trong mã TCP của nhân Linux chỉ với một kết nối TCP thông thường.",
+      "duration_sec": 16.176,
+      "start_sec": 12.048,
+      "end_sec": 28.224,
+      "slide_image": "run-20261221T013414Z-9e2d99c9_scenes/scene_02.png",
+      "words": [
+        {
+          "w": "Chào",
+          "s": 0.18,
+          "e": 0.437
+        },
+        {
+          "w": "Minh",
+          "s": 0.437,
+          "e": 0.694
+        },
+        {
+          "w": "và",
+          "s": 0.694,
+          "e": 0.911
+        },
+        {
+          "w": "chào",
+          "s": 0.911,
+          "e": 1.168
+        },
+        {
+          "w": "quý",
+          "s": 1.168,
+          "e": 1.405
+        },
+        {
+          "w": "độc",
+          "s": 1.405,
+          "e": 1.643
+        },
+        {
+          "w": "giả.",
+          "s": 1.643,
+          "e": 1.88
+        },
+        {
+          "w": "Đầu",
+          "s": 2.84,
+          "e": 3.094
+        },
+        {
+          "w": "tiên",
+          "s": 3.094,
+          "e": 3.368
+        },
+        {
+          "w": "là",
+          "s": 3.368,
+          "e": 3.601
+        },
+        {
+          "w": "một",
+          "s": 3.601,
+          "e": 3.854
+        },
+        {
+          "w": "phát",
+          "s": 3.854,
+          "e": 4.129
+        },
+        {
+          "w": "hiện",
+          "s": 4.129,
+          "e": 4.404
+        },
+        {
+          "w": "quan",
+          "s": 4.404,
+          "e": 4.678
+        },
+        {
+          "w": "trọng",
+          "s": 4.678,
+          "e": 4.974
+        },
+        {
+          "w": "từ",
+          "s": 4.974,
+          "e": 5.206
+        },
+        {
+          "w": "Google",
+          "s": 5.206,
+          "e": 5.523
+        },
+        {
+          "w": "Project",
+          "s": 5.523,
+          "e": 5.861
+        },
+        {
+          "w": "Zero",
+          "s": 5.861,
+          "e": 6.135
+        },
+        {
+          "w": "liên",
+          "s": 6.135,
+          "e": 6.41
+        },
+        {
+          "w": "quan",
+          "s": 6.41,
+          "e": 6.684
+        },
+        {
+          "w": "đến",
+          "s": 6.684,
+          "e": 6.938
+        },
+        {
+          "w": "kernel",
+          "s": 6.938,
+          "e": 7.254
+        },
+        {
+          "w": "Linux.",
+          "s": 7.254,
+          "e": 7.55
+        },
+        {
+          "w": "Nhà",
+          "s": 8.52,
+          "e": 8.741
+        },
+        {
+          "w": "nghiên",
+          "s": 8.741,
+          "e": 9.017
+        },
+        {
+          "w": "cứu",
+          "s": 9.017,
+          "e": 9.238
+        },
+        {
+          "w": "Jann",
+          "s": 9.238,
+          "e": 9.477
+        },
+        {
+          "w": "Horn",
+          "s": 9.477,
+          "e": 9.716
+        },
+        {
+          "w": "đã",
+          "s": 9.716,
+          "e": 9.919
+        },
+        {
+          "w": "kích",
+          "s": 9.919,
+          "e": 10.159
+        },
+        {
+          "w": "hoạt",
+          "s": 10.159,
+          "e": 10.398
+        },
+        {
+          "w": "thành",
+          "s": 10.398,
+          "e": 10.655
+        },
+        {
+          "w": "công",
+          "s": 10.655,
+          "e": 10.895
+        },
+        {
+          "w": "một",
+          "s": 10.895,
+          "e": 11.116
+        },
+        {
+          "w": "lỗ",
+          "s": 11.116,
+          "e": 11.318
+        },
+        {
+          "w": "hổng",
+          "s": 11.318,
+          "e": 11.558
+        },
+        {
+          "w": "nghiêm",
+          "s": 11.558,
+          "e": 11.834
+        },
+        {
+          "w": "trọng",
+          "s": 11.834,
+          "e": 12.091
+        },
+        {
+          "w": "trong",
+          "s": 12.091,
+          "e": 12.349
+        },
+        {
+          "w": "mã",
+          "s": 12.349,
+          "e": 12.552
+        },
+        {
+          "w": "TCP",
+          "s": 12.552,
+          "e": 12.773
+        },
+        {
+          "w": "của",
+          "s": 12.773,
+          "e": 12.994
+        },
+        {
+          "w": "nhân",
+          "s": 12.994,
+          "e": 13.233
+        },
+        {
+          "w": "Linux",
+          "s": 13.233,
+          "e": 13.49
+        },
+        {
+          "w": "chỉ",
+          "s": 13.49,
+          "e": 13.711
+        },
+        {
+          "w": "với",
+          "s": 13.711,
+          "e": 13.932
+        },
+        {
+          "w": "một",
+          "s": 13.932,
+          "e": 14.154
+        },
+        {
+          "w": "kết",
+          "s": 14.154,
+          "e": 14.375
+        },
+        {
+          "w": "nối",
+          "s": 14.375,
+          "e": 14.596
+        },
+        {
+          "w": "TCP",
+          "s": 14.596,
+          "e": 14.817
+        },
+        {
+          "w": "thông",
+          "s": 14.817,
+          "e": 15.074
+        },
+        {
+          "w": "thường.",
+          "s": 15.074,
+          "e": 15.35
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 8.17,
+          "caption": "Ảnh minh họa biên tập"
+        },
+        {
+          "file": null,
+          "start_sec": 8.17,
+          "end_sec": 16.176,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 3,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Hacker khai thác 2 lỗ hổng trên plugin Acronis Backup cho cPanel và WHM",
+      "narration": "[Lan] Không chỉ Mitel, CISA cũng đưa 2 lỗ hổng nghiêm trọng của plugin Acronis Backup dành cho cPanel và WebHost Manager trên Linux vào danh mục KEV sau khi nhận được báo cáo về các đợt khai thác thực tế.",
+      "duration_sec": 12.144,
+      "start_sec": 28.464,
+      "end_sec": 40.608,
+      "slide_image": "run-20261221T013414Z-9e2d99c9_scenes/scene_03.png",
+      "words": [
+        {
+          "w": "Không",
+          "s": 0.2,
+          "e": 0.504
+        },
+        {
+          "w": "chỉ",
+          "s": 0.504,
+          "e": 0.766
+        },
+        {
+          "w": "Mitel,",
+          "s": 0.766,
+          "e": 1.07
+        },
+        {
+          "w": "CISA",
+          "s": 1.49,
+          "e": 1.756
+        },
+        {
+          "w": "cũng",
+          "s": 1.756,
+          "e": 2.021
+        },
+        {
+          "w": "đưa",
+          "s": 2.021,
+          "e": 2.267
+        },
+        {
+          "w": "2",
+          "s": 2.267,
+          "e": 2.564
+        },
+        {
+          "w": "lỗ",
+          "s": 2.564,
+          "e": 2.789
+        },
+        {
+          "w": "hổng",
+          "s": 2.789,
+          "e": 3.054
+        },
+        {
+          "w": "nghiêm",
+          "s": 3.054,
+          "e": 3.361
+        },
+        {
+          "w": "trọng",
+          "s": 3.361,
+          "e": 3.647
+        },
+        {
+          "w": "của",
+          "s": 3.647,
+          "e": 3.892
+        },
+        {
+          "w": "plugin",
+          "s": 3.892,
+          "e": 4.198
+        },
+        {
+          "w": "Acronis",
+          "s": 4.198,
+          "e": 4.525
+        },
+        {
+          "w": "Backup",
+          "s": 4.525,
+          "e": 4.831
+        },
+        {
+          "w": "dành",
+          "s": 4.831,
+          "e": 5.097
+        },
+        {
+          "w": "cho",
+          "s": 5.097,
+          "e": 5.342
+        },
+        {
+          "w": "cPanel",
+          "s": 5.342,
+          "e": 5.648
+        },
+        {
+          "w": "và",
+          "s": 5.648,
+          "e": 5.873
+        },
+        {
+          "w": "WebHost",
+          "s": 5.873,
+          "e": 6.2
+        },
+        {
+          "w": "Manager",
+          "s": 6.2,
+          "e": 6.526
+        },
+        {
+          "w": "trên",
+          "s": 6.526,
+          "e": 6.792
+        },
+        {
+          "w": "Linux",
+          "s": 6.792,
+          "e": 7.078
+        },
+        {
+          "w": "vào",
+          "s": 7.078,
+          "e": 7.323
+        },
+        {
+          "w": "danh",
+          "s": 7.323,
+          "e": 7.589
+        },
+        {
+          "w": "mục",
+          "s": 7.589,
+          "e": 7.834
+        },
+        {
+          "w": "KEV",
+          "s": 7.834,
+          "e": 8.08
+        },
+        {
+          "w": "sau",
+          "s": 8.08,
+          "e": 8.325
+        },
+        {
+          "w": "khi",
+          "s": 8.325,
+          "e": 8.57
+        },
+        {
+          "w": "nhận",
+          "s": 8.57,
+          "e": 8.836
+        },
+        {
+          "w": "được",
+          "s": 8.836,
+          "e": 9.102
+        },
+        {
+          "w": "báo",
+          "s": 9.102,
+          "e": 9.347
+        },
+        {
+          "w": "cáo",
+          "s": 9.347,
+          "e": 9.592
+        },
+        {
+          "w": "về",
+          "s": 9.592,
+          "e": 9.817
+        },
+        {
+          "w": "các",
+          "s": 9.817,
+          "e": 10.063
+        },
+        {
+          "w": "đợt",
+          "s": 10.063,
+          "e": 10.308
+        },
+        {
+          "w": "khai",
+          "s": 10.308,
+          "e": 10.574
+        },
+        {
+          "w": "thác",
+          "s": 10.574,
+          "e": 10.839
+        },
+        {
+          "w": "thực",
+          "s": 10.839,
+          "e": 11.105
+        },
+        {
+          "w": "tế.",
+          "s": 11.105,
+          "e": 11.33
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 12.144,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    }
+  ],
+  "files": {
+    "video": "run-20261221T013414Z-9e2d99c9.mp4",
+    "subtitles": "run-20261221T013414Z-9e2d99c9.srt",
+    "metadata": "run-20261221T013414Z-9e2d99c9.json",
+    "cover": "run-20261221T013414Z-9e2d99c9_cover.png",
+    "hyperframes": "run-20261221T013414Z-9e2d99c9_hyperframes"
+  },
+  "created_at": "2026-12-21T01:43:48.822416+00:00"
+}

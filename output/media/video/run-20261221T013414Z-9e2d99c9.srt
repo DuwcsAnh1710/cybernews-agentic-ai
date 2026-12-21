@@ -1,0 +1,91 @@
+1
+00:00:00,300 --> 00:00:01,677
+Minh: Chào mừng các bạn đến với bản
+
+2
+00:00:01,677 --> 00:00:03,070
+tin An toàn thông tin tuần này!
+
+3
+00:00:04,130 --> 00:00:04,620
+Tôi là Minh,
+
+4
+00:00:04,950 --> 00:00:06,451
+đồng hành cùng tôi hôm nay là
+
+5
+00:00:06,451 --> 00:00:08,903
+Lan. Chúng ta sẽ cùng điểm qua
+
+6
+00:00:08,903 --> 00:00:10,330
+các thông tin an ninh mạng nổi
+
+7
+00:00:10,330 --> 00:00:10,920
+bật vừa qua.
+
+8
+00:00:12,228 --> 00:00:13,928
+Lan: Chào Minh và chào quý độc giả.
+
+9
+00:00:14,888 --> 00:00:16,726
+Đầu tiên là một phát hiện quan
+
+10
+00:00:16,726 --> 00:00:18,732
+trọng từ Google Project Zero liên quan
+
+11
+00:00:18,732 --> 00:00:19,598
+đến kernel Linux.
+
+12
+00:00:20,568 --> 00:00:22,207
+Nhà nghiên cứu Jann Horn đã kích
+
+13
+00:00:22,207 --> 00:00:23,882
+hoạt thành công một lỗ hổng nghiêm
+
+14
+00:00:23,882 --> 00:00:25,538
+trọng trong mã TCP của nhân Linux
+
+15
+00:00:25,538 --> 00:00:27,122
+chỉ với một kết nối TCP thông
+
+16
+00:00:27,122 --> 00:00:27,398
+thường.
+
+17
+00:00:28,664 --> 00:00:29,534
+Lan: Không chỉ Mitel,
+
+18
+00:00:29,954 --> 00:00:31,825
+CISA cũng đưa 2 lỗ hổng nghiêm
+
+19
+00:00:31,825 --> 00:00:33,806
+trọng của plugin Acronis Backup dành cho
+
+20
+00:00:33,806 --> 00:00:35,787
+cPanel và WebHost Manager trên Linux vào
+
+21
+00:00:35,787 --> 00:00:37,566
+danh mục KEV sau khi nhận được
+
+22
+00:00:37,566 --> 00:00:39,303
+báo cáo về các đợt khai thác
+
+23
+00:00:39,303 --> 00:00:39,794
+thực tế.

@@ -1,0 +1,63 @@
+{
+  "run_id": "run-20261221T013414Z-9e2d99c9",
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "W_PODCAST_LENGTH",
+      "severity": "warning",
+      "path": "podcast.segments",
+      "message": "Total podcast words (367) outside target range [480, 720] (target 600 ± 20%)",
+      "evidence": "367 words (expected 480-720)"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[1].body.text",
+      "message": "Section body word count (55) outside allowed range [60, 120]",
+      "evidence": "55 words"
+    },
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[2].body.text",
+      "message": "Section body word count (57) outside allowed range [60, 120]",
+      "evidence": "57 words"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "podcast.segments[3].line.text",
+      "message": "Term 'Mitel' not found in cited source text and not allowlisted",
+      "evidence": "Mitel"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "captions[0].text",
+      "message": "Term 'MPTCP' not found in cited source text and not allowlisted",
+      "evidence": "MPTCP"
+    },
+    {
+      "code": "W_CLAIM_NOT_IN_SOURCE",
+      "severity": "warning",
+      "path": "digest.sections[0].body.text",
+      "message": "Claim review (not_in_source): Nguồn A1 chỉ mô tả Jann Horn là \"Google Project Zero researcher\" (nhà nghiên cứu), không đề cập tới việc là \"nghiên cứu sinh\".",
+      "evidence": "Nghiên cứu sinh Jann Horn"
+    },
+    {
+      "code": "W_CLAIM_NOT_IN_SOURCE",
+      "severity": "warning",
+      "path": "digest.sections[0].body.text",
+      "message": "Claim review (not_in_source): Nguồn A1 chỉ ghi bản vá kernel đã có sẵn từ tháng 10 (\"since October\"), không xác định là \"tháng trước\".",
+      "evidence": "tháng trước"
+    }
+  ],
+  "checks_run": [
+    "layer1_structural",
+    "layer2_source_consistency",
+    "layer3_llm_claim_review (findings=2, dropped=0)"
+  ],
+  "llm_review": "done",
+  "scope_note": "Structural and source-consistency checks against RSS title/summary only. Facts are NOT independently verified."
+}

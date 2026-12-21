@@ -1,0 +1,82 @@
+{
+  "run_id": "run-20261221T013414Z-9e2d99c9",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "237f9ceaedca1265",
+        "source_name": "The Hacker News",
+        "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "published_at": "2026-12-19T07:23:54Z",
+        "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+        "fetched_at": "2026-12-21T01:34:11.524274Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Google vừa phát hiện cách kích hoạt lỗ hổng nghiêm trọng trong nhân Linux thông qua kết nối TCP thông thường mà không cần Multipath TCP."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "699c2f8656b24d8c",
+        "source_name": "SecurityWeek",
+        "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+        "url": "https://securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm",
+        "published_at": "2026-12-20T11:00:00Z",
+        "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-21T01:34:11.943784Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "CISA đã cảnh báo khẩn cấp và đưa 8 lỗ hổng đang bị khai thác thực tế trên Mitel MiCollab vào danh sách KEV."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "712f9ddd456c9f3f",
+        "source_name": "The Hacker News",
+        "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "published_at": "2026-12-19T06:49:06Z",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+        "fetched_at": "2026-12-21T01:34:11.524274Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "Hai lỗ hổng nghiêm trọng trên plugin Acronis Backup cho cPanel/WHM đang bị khai thác thực tế đe dọa trực tiếp các máy chủ lưu trữ Linux."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "ca8b27696ab70bdc",
+        "source_name": "Help Net Security",
+        "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+        "url": "https://helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware",
+        "published_at": "2026-12-20T09:00:32Z",
+        "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the … More → The post Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware appeared first on Help Net Security .",
+        "fetched_at": "2026-12-21T01:34:12.382300Z",
+        "topics_matched": [
+          "ransomware"
+        ]
+      },
+      "relevance_reason": "Tổng hợp tin tức an ninh mạng tuần qua nổi bật với sự cố rò rỉ dữ liệu nhân viên Deloitte và các cuộc tấn công leo thang của NemesIIS."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "88299fd709598f05",
+        "source_name": "Help Net Security",
+        "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+        "url": "https://helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available",
+        "published_at": "2026-12-20T23:12:25Z",
+        "summary": "Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns that Rattle “should not be used for deployment or verification of untrusted or malicious code.” That warning points at the limits of the … More → The post Anthropic releases Rattle, a Rust-like language, for when AI writes most code appeared first on Help Net Security .",
+        "fetched_at": "2026-12-21T01:34:12.382300Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Anthropic phát hành Rattle, một ngôn ngữ lập trình giống Rust giúp chứng minh độ chính xác của mã nguồn do AI tạo ra."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=3; candidates_available=10; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=1"
+}
