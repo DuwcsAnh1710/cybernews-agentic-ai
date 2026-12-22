@@ -1,0 +1,81 @@
+{
+  "run_id": "run-20261222T001258Z-9b1c24ac",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "ff19f4154fff0bdb",
+        "source_name": "The Hacker News",
+        "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+        "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+        "published_at": "2026-12-21T18:09:44Z",
+        "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
+        "fetched_at": "2026-12-22T00:12:56.897995Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Nghiên cứu mới công bố lỗ hổng cho phép thực thi mã từ xa không cần tương tác (Zero-Click) trong ứng dụng Google Messages trên các thiết bị Android thông qua tin nhắn RCS."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "7bc89b3673151243",
+        "source_name": "The Hacker News",
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "published_at": "2026-12-21T18:53:31Z",
+        "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+        "fetched_at": "2026-12-22T00:12:56.897995Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Ivanti phải tạm dừng dịch vụ ITSM trên đám mây sau khi tin tặc đánh cắp cơ sở dữ liệu thông tin xác thực của khách hàng và lợi dụng để truy cập Microsoft 365."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "82e156a2567092a5",
+        "source_name": "Help Net Security",
+        "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+        "url": "https://helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks",
+        "published_at": "2026-12-21T14:34:12Z",
+        "summary": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November, CrowdStrike had confirmed post-exploitation activity at nine organizations. Its latest update doesn’t say … More → The post China-linked attackers used AI agents to target nearly 300 organizations appeared first on Help Net Security .",
+        "fetched_at": "2026-12-22T00:12:57.341287Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Nhóm tin tặc liên quan đến Trung Quốc đã sử dụng khung tác vụ AI (ARTEX) để tấn công gần 300 tổ chức tại khoảng 60 quốc gia và vùng lãnh thổ."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "81ab7ca67190febe",
+        "source_name": "SecurityWeek",
+        "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+        "url": "https://securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server",
+        "published_at": "2026-12-21T13:10:55Z",
+        "summary": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-22T00:12:57.126282Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Apache Traffic Server phát hành bản cập nhật vá 39 lỗ hổng bảo mật, trong đó có lỗ hổng nghiêm trọng tối đa có thể ảnh hưởng đến hạ tầng máy chủ web."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "bcc819a12bb3d5bf",
+        "source_name": "SecurityWeek",
+        "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+        "url": "https://securityweek.com/british-tax-agency-data-breach-impacts-8-5-million",
+        "published_at": "2026-12-21T10:40:10Z",
+        "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-22T00:12:57.126282Z",
+        "topics_matched": [
+          "data breach",
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Cơ quan Thuế Vương quốc Anh chịu sự cố rò rỉ dữ liệu ảnh hưởng đến 8,5 triệu người do chưa vá lỗ hổng Oracle WebLogic đã được cảnh báo trước đó."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=2"
+}

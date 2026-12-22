@@ -1,0 +1,325 @@
+{
+  "run_id": "run-20261222T001258Z-9b1c24ac",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin An ninh mạng: Lỗ hổng zero-click trên Google Messages, sự cố Ivanti và các mối đe dọa từ AI",
+    "intro": "Bản tin an ninh mạng cập nhật các sự cố và lỗ hổng bảo mật đáng chú ý gần đây. Các nội dung chính bao gồm lỗ hổng thực thi mã từ xa trên Android, tấn công mạng nhắm vào dịch vụ đám mây, việc ứng dụng AI trong tấn công quy mô lớn và các bản vá lỗi quan trọng.",
+    "sections": [
+      {
+        "heading": "Lỗ hổng zero-click trong ứng dụng Google Messages trên Android",
+        "body": {
+          "text": "Nhà nghiên cứu an ninh mạng Gabriele Digregorio đã phát hiện một lỗ hổng trong ứng dụng Google Messages cho phép kẻ tấn công thực thi mã (code execution - chạy mã độc) bên trong ứng dụng trên điện thoại Android thông qua tin nhắn RCS. Cuộc tấn công dạng zero-click (tấn công không cần tương tác từ người dùng) này bắt đầu từ lỗi xử lý tệp đính kèm đến và chuỗi nhiều điểm yếu khác. Google đã cập nhật các phiên bản mới của Google Messages để ngăn chặn cuộc tấn công này.",
+          "cited_article_ids": [
+            "ff19f4154fff0bdb"
+          ]
+        }
+      },
+      {
+        "heading": "Ivanti tạm ngưng dịch vụ Cloud ITSM sau sự cố lộ thông tin xác thực",
+        "body": {
+          "text": "Ivanti đã tạm dừng dịch vụ IT Service Management (ITSM - Quản lý dịch vụ CNTT) trên đám mây sau khi kẻ tấn công truy cập vào cơ sở dữ liệu chứa thông tin xác thực (credentials) do khách hàng chia sẻ. Công ty an ninh Nomios UK và Ivanti xác nhận các thông tin xác thực thu thập được từ đợt tấn công đã bị sử dụng để truy cập trái phép vào môi trường Microsoft 365 của một số lượng hạn chế khách hàng.",
+          "cited_article_ids": [
+            "7bc89b3673151243"
+          ]
+        }
+      },
+      {
+        "heading": "Nhóm tấn công liên quan tới Trung Quốc sử dụng AI agent nhắm vào gần 300 tổ chức",
+        "body": {
+          "text": "Theo CrowdStrike, một nhóm tấn công có liên quan đến Trung Quốc (được gọi là Vapor Panda) đã sử dụng khung AI agentic (tác nhân trí tuệ nhân tạo tự chủ) có tên ARTEX để nhắm mục tiêu vào khoảng 290 tổ chức tại gần 60 quốc gia và vùng lãnh thổ. Okta cũng ghi nhận các cuộc tấn công hỗ trợ bởi ARTEX nhắm vào các công ty bán dẫn tại Mỹ cũng như các cơ quan truyền thông tại Mỹ và Anh.",
+          "cited_article_ids": [
+            "82e156a2567092a5"
+          ]
+        }
+      },
+      {
+        "heading": "Apache Traffic Server phát hành bản vá cho 39 lỗ hổng bảo mật",
+        "body": {
+          "text": "Cập nhật mới nhất cho Apache Traffic Server (ATS) đã khắc phục tổng cộng 39 lỗ hổng bảo mật. Trong số các lỗi được xử lý, có 5 lỗ hổng ở mức độ quan trọng (important), 33 lỗ hổng ở mức trung bình (moderate) và 1 lỗ hổng ở mức độ thấp (low). Các tổ chức đang sử dụng ATS được khuyến nghị cập nhật ngay bản vá.",
+          "cited_article_ids": [
+            "81ab7ca67190febe"
+          ]
+        }
+      },
+      {
+        "heading": "Rò rỉ dữ liệu tại Cơ quan Thuế Anh ảnh hưởng đến 8,5 triệu người",
+        "body": {
+          "text": "Cơ quan Thuế và Hải quan Anh (HM Revenue and Customs) đã bị xâm nhập dữ liệu từ năm 2023 thông qua một lỗ hổng trong Oracle WebLogic. Mặc dù đã biết về lỗ hổng này từ trước, cơ quan này đã không triển khai bản vá kịp thời, dẫn đến sự cố lộ thông tin ảnh hưởng đến khoảng 8,5 triệu người.",
+          "cited_article_ids": [
+            "bcc819a12bb3d5bf"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Từ Lỗ Hổng Google Messages Đến Sự Cố Rò Rỉ Dữ Liệu Lớn",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng hôm nay. Tôi là Minh, đồng hành cùng cô bạn đồng nghiệp Lan.",
+          "cited_article_ids": [
+            "ff19f4154fff0bdb",
+            "7bc89b3673151243",
+            "82e156a2567092a5",
+            "81ab7ca67190febe",
+            "bcc819a12bb3d5bf"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào khán giả. Hôm nay chúng ta có rất nhiều tin tức an ninh mạng đáng chú ý, mở đầu là lỗ hổng nghiêm trọng trên ứng dụng Google Messages.",
+          "cited_article_ids": [
+            "ff19f4154fff0bdb",
+            "7bc89b3673151243",
+            "82e156a2567092a5",
+            "81ab7ca67190febe",
+            "bcc819a12bb3d5bf"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy Lan. Nhà nghiên cứu an toàn thông tin Gabriele Digregorio vừa phát hiện một lỗ hổng trong Google Messages liên quan đến tin nhắn RCS. Kẻ tấn công có thể thực thi mã từ xa dạng Zero-Click, tức là người dùng không cần bấm hay mở bất kỳ tệp tin nào.",
+          "cited_article_ids": [
+            "ff19f4154fff0bdb"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Thật nguy hiểm! Cuộc tấn công bắt nguồn từ lỗi xử lý việc lưu tệp đính kèm kèm theo chuỗi các điểm yếu khác. Tuy nhiên, Google đã cập nhật các phiên bản mới của Google Messages để khắc phục chuỗi lỗ hổng này.",
+          "cited_article_ids": [
+            "ff19f4154fff0bdb"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chuyển sang tin tiếp theo về Ivanti. Ivanti vừa phải tạm ngừng dịch vụ IT Service Management hay ITSM trên đám mây sau khi kẻ tấn công truy cập vào cơ sở dữ liệu chứa thông tin đăng nhập do khách hàng chia sẻ.",
+          "cited_article_ids": [
+            "7bc89b3673151243"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Công ty đối tác an ninh Nomios UK cho biết những thông tin đăng nhập bị đánh cắp này đã được dùng để truy cập trái phép vào môi trường Microsoft 365 của một số lượng hạn chế khách hàng.",
+          "cited_article_ids": [
+            "7bc89b3673151243"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Tiếp theo là thông tin về trí tuệ nhân tạo bị lạm dụng. CrowdStrike và Okta vừa báo cáo một nhóm tấn công liên quan đến Trung Quốc sử dụng framework AI có tên ARTEX để nhắm vào gần 300 tổ chức tại khoảng 60 quốc gia và vùng lãnh thổ.",
+          "cited_article_ids": [
+            "82e156a2567092a5"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Các đợt tấn công bằng AI agent này nhắm chủ yếu vào các công ty bán dẫn tại Mỹ cùng các cơ quan truyền thông ở Mỹ và Anh. Trước đó, mới chỉ xác nhận được hoạt động sau khai thác tại 9 tổ chức.",
+          "cited_article_ids": [
+            "82e156a2567092a5"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Ở mảng phần mềm nguồn mở, bản cập nhật mới của Apache Traffic Server đã vá tới 39 lỗ hổng an ninh. Trong đó có các lỗi nghiêm trọng tối đa, gồm 5 lỗi mức quan trọng, 33 lỗi mức trung bình và 1 lỗi mức thấp.",
+          "cited_article_ids": [
+            "81ab7ca67190febe"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cuối cùng là tin tức về vụ rò rỉ dữ liệu nghiêm trọng tại Anh. Cơ quan Thuế và Hải quan Vương quốc Anh (HMRC) đã bị xâm nhập từ năm 2023, làm ảnh hưởng đến 8,5 triệu người.",
+          "cited_article_ids": [
+            "bcc819a12bb3d5bf"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đáng chú ý là vụ tấn công này khai thác lỗ hổng trong Oracle WebLogic mà cơ quan này đã biết trước đó nhưng lại không tiến hành vá kịp thời.",
+          "cited_article_ids": [
+            "bcc819a12bb3d5bf"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đó là bài học đắt giá cho việc chậm trễ cập nhật bản vá. Cảm ơn quý vị đã lắng nghe, hẹn gặp lại trong bản tin tiếp theo!",
+          "cited_article_ids": [
+            "ff19f4154fff0bdb",
+            "7bc89b3673151243",
+            "82e156a2567092a5",
+            "81ab7ca67190febe",
+            "bcc819a12bb3d5bf"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Điểm Nóng An Ninh Mạng: Lỗ Hổng Zero-Click Và AI Tấn Công",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO AN NINH MẠNG HOT NHẤT",
+        "narration": {
+          "text": "Điểm nhanh những sự cố an ninh mạng nổi bật nhất vừa diễn ra!",
+          "cited_article_ids": [
+            "ff19f4154fff0bdb",
+            "7bc89b3673151243",
+            "82e156a2567092a5",
+            "81ab7ca67190febe",
+            "bcc819a12bb3d5bf"
+          ]
+        },
+        "duration_sec": 5.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Google Messages: Lỗi Zero-Click RCS",
+        "narration": {
+          "text": "Lỗ hổng xử lý tệp đính kèm RCS trên Google Messages giúp hacker thực thi mã Zero-Click. Google đã phát hành bản vá.",
+          "cited_article_ids": [
+            "ff19f4154fff0bdb"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Ivanti ITSM Tạm Ngừng Dịch Vụ Cloud",
+        "narration": {
+          "text": "Ivanti tắt hệ thống ITSM cloud sau khi lộ cơ sở dữ liệu mật khẩu, dẫn tới vụ tấn công Microsoft 365 của khách hàng.",
+          "cited_article_ids": [
+            "7bc89b3673151243"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "AI Agents Tấn Công 300 Tổ Chức",
+        "narration": {
+          "text": "Hacker lạm dụng framework AI ARTEX tấn công gần 300 tổ chức toàn cầu, tập trung vào ngành bán dẫn và truyền thông.",
+          "cited_article_ids": [
+            "82e156a2567092a5"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Apache Traffic Server Vá 39 Lỗ Hổng",
+        "narration": {
+          "text": "Apache Traffic Server phát hành bản cập nhật mới vá 39 lỗ hổng an ninh, có lỗi đạt mức nghiêm trọng tối đa.",
+          "cited_article_ids": [
+            "81ab7ca67190febe"
+          ]
+        },
+        "duration_sec": 10.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Cơ Quan Thuế Anh Lộ 8.5 Triệu Dữ Liệu",
+        "narration": {
+          "text": "Cơ quan Thuế Anh bị hack lộ dữ liệu 8,5 triệu người vì chậm vá lỗ hổng Oracle WebLogic từ năm 2023.",
+          "cited_article_ids": [
+            "bcc819a12bb3d5bf"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "CẬP NHẬT BẢN VÁ NGAY HÔM NAY!",
+        "narration": {
+          "text": "Hãy luôn cập nhật bản vá an ninh ngay khi có thể để bảo vệ hệ thống của bạn!",
+          "cited_article_ids": [
+            "ff19f4154fff0bdb",
+            "7bc89b3673151243",
+            "82e156a2567092a5",
+            "81ab7ca67190febe",
+            "bcc819a12bb3d5bf"
+          ]
+        },
+        "duration_sec": 7.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "CẬP NHẬT AN NINH MẠNG MỚI NHẤT\n\n- Google vá lỗ hổng zero-click RCS trên Google Messages cho phép thực thi mã từ xa.\n- Ivanti tạm dừng dịch vụ Cloud ITSM sau khi kẻ tấn công đánh cắp thông tin xác thực để truy cập Microsoft 365 của khách hàng.\n- Nhóm hacker dùng AI agent ARTEX nhắm vào gần 300 tổ chức toàn cầu.\n- Apache Traffic Server vá 39 lỗ hổng bảo mật.\n- Sự cố lộ dữ liệu tại Cơ quan Thuế Anh ảnh hưởng 8,5 triệu người do chưa vá lỗi Oracle WebLogic.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#BaoMat",
+        "#CyberSecurity",
+        "#GoogleMessages",
+        "#Ivanti"
+      ],
+      "cited_article_ids": [
+        "ff19f4154fff0bdb",
+        "7bc89b3673151243",
+        "82e156a2567092a5",
+        "81ab7ca67190febe",
+        "bcc819a12bb3d5bf"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "TỔNG HỢP TIN TỨC AN NINH MẠNG\n\nTrong bản tin hôm nay, chúng ta cùng điểm qua các sự kiện bảo mật quan trọng:\n1. Lỗ hổng zero-click trên Google Messages giúp thực thi mã qua tin nhắn RCS (A1).\n2. Ivanti tạm dừng Cloud ITSM vì vụ tấn công làm lộ thông tin xác thực Microsoft 365 (A2).\n3. Tấn công diện rộng bằng AI agent ARTEX nhắm vào gần 300 tổ chức trên thế giới (A3).\n4. Apache Traffic Server phát hành bản vá cho 39 lỗ hổng an ninh (A4).\n5. Rò rỉ dữ liệu 8,5 triệu người tại Cơ quan Thuế Anh do không vá lỗi Oracle WebLogic từ 2023 (A5).",
+      "hashtags": [
+        "#TinTucBaoMat",
+        "#CyberSecurity",
+        "#CongNghe",
+        "#Hacker",
+        "#ZeroClick"
+      ],
+      "cited_article_ids": [
+        "ff19f4154fff0bdb",
+        "7bc89b3673151243",
+        "82e156a2567092a5",
+        "81ab7ca67190febe",
+        "bcc819a12bb3d5bf"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Điểm tin an ninh mạng: Lỗ hổng zero-click trên Google Messages; Ivanti lộ thông tin đăng nhập; Hacker dùng AI ARTEX tấn công 300 tổ chức; Apache vá 39 lỗi; Rò rỉ dữ liệu 8.5M người tại Anh.",
+      "hashtags": [
+        "#BaoMat",
+        "#AnNinhMang",
+        "#TinCongNghe",
+        "#AI"
+      ],
+      "cited_article_ids": [
+        "ff19f4154fff0bdb",
+        "7bc89b3673151243",
+        "82e156a2567092a5",
+        "81ab7ca67190febe",
+        "bcc819a12bb3d5bf"
+      ]
+    }
+  ]
+}

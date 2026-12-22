@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:03,773
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng hôm nay.
+
+2
+00:00:03,773 --> 00:00:07,272
+Tôi là Minh, đồng hành cùng cô bạn đồng nghiệp Lan.
+
+3
+00:00:07,622 --> 00:00:09,341
+[Lan] Chào Minh và chào khán giả.
+
+4
+00:00:09,341 --> 00:00:13,289
+Hôm nay chúng ta có rất nhiều tin tức an ninh mạng đáng chú ý,
+
+5
+00:00:13,289 --> 00:00:17,174
+mở đầu là lỗ hổng nghiêm trọng trên ứng dụng Google Messages.
+
+6
+00:00:17,524 --> 00:00:18,359
+[Minh] Đúng vậy Lan.
+
+7
+00:00:18,359 --> 00:00:23,756
+Nhà nghiên cứu an toàn thông tin Gabriele Digregorio vừa phát hiện một lỗ hổng trong
+
+8
+00:00:23,756 --> 00:00:26,519
+Google Messages liên quan đến tin nhắn RCS.
+
+9
+00:00:26,519 --> 00:00:29,925
+Kẻ tấn công có thể thực thi mã từ xa dạng Zero-Click,
+
+10
+00:00:29,925 --> 00:00:33,652
+tức là người dùng không cần bấm hay mở bất kỳ tệp tin nào.
+
+11
+00:00:34,002 --> 00:00:34,960
+[Lan] Thật nguy hiểm!
+
+12
+00:00:34,960 --> 00:00:40,198
+Cuộc tấn công bắt nguồn từ lỗi xử lý việc lưu tệp đính kèm kèm theo chuỗi các điểm
+
+13
+00:00:40,198 --> 00:00:41,476
+yếu khác. Tuy nhiên,
+
+14
+00:00:41,476 --> 00:00:46,778
+Google đã cập nhật các phiên bản mới của Google Messages để khắc phục chuỗi lỗ hổng
+
+15
+00:00:46,778 --> 00:00:47,034
+này.
+
+16
+00:00:47,384 --> 00:00:49,699
+[Minh] Chuyển sang tin tiếp theo về Ivanti.
+
+17
+00:00:49,699 --> 00:00:54,908
+Ivanti vừa phải tạm ngừng dịch vụ IT Service Management hay ITSM trên đám mây sau
+
+18
+00:00:54,908 --> 00:01:00,117
+khi kẻ tấn công truy cập vào cơ sở dữ liệu chứa thông tin đăng nhập do khách hàng
+
+19
+00:01:00,117 --> 00:01:00,632
+chia sẻ.
+
+20
+00:01:00,982 --> 00:01:05,664
+[Lan] Công ty đối tác an ninh Nomios UK cho biết những thông tin đăng nhập bị đánh cắp này
+
+21
+00:01:05,664 --> 00:01:10,346
+đã được dùng để truy cập trái phép vào môi trường Microsoft 365 của một số lượng hạn
+
+22
+00:01:10,346 --> 00:01:11,182
+chế khách hàng.
+
+23
+00:01:11,532 --> 00:01:15,136
+[Minh] Tiếp theo là thông tin về trí tuệ nhân tạo bị lạm dụng.
+
+24
+00:01:15,136 --> 00:01:20,509
+CrowdStrike và Okta vừa báo cáo một nhóm tấn công liên quan đến Trung Quốc sử dụng
+
+25
+00:01:20,509 --> 00:01:26,014
+framework AI có tên ARTEX để nhắm vào gần 300 tổ chức tại khoảng 60 quốc gia và vùng
+
+26
+00:01:26,014 --> 00:01:26,604
+lãnh thổ.
+
+27
+00:01:26,954 --> 00:01:32,123
+[Lan] Các đợt tấn công bằng AI agent này nhắm chủ yếu vào các công ty bán dẫn tại Mỹ cùng
+
+28
+00:01:32,123 --> 00:01:34,427
+các cơ quan truyền thông ở Mỹ và Anh.
+
+29
+00:01:34,427 --> 00:01:38,786
+Trước đó, mới chỉ xác nhận được hoạt động sau khai thác tại 9 tổ chức.
+
+30
+00:01:39,136 --> 00:01:40,915
+[Minh] Ở mảng phần mềm nguồn mở,
+
+31
+00:01:40,915 --> 00:01:46,039
+bản cập nhật mới của Apache Traffic Server đã vá tới 39 lỗ hổng an ninh.
+
+32
+00:01:46,039 --> 00:01:50,736
+Trong đó có các lỗi nghiêm trọng tối đa, gồm 5 lỗi mức quan trọng,
+
+33
+00:01:50,736 --> 00:01:53,584
+33 lỗi mức trung bình và 1 lỗi mức thấp.
+
+34
+00:01:53,934 --> 00:01:58,801
+[Lan] Cuối cùng là tin tức về vụ rò rỉ dữ liệu nghiêm trọng tại Anh.
+
+35
+00:01:58,801 --> 00:02:04,610
+Cơ quan Thuế và Hải quan Vương quốc Anh (HMRC) đã bị xâm nhập từ năm 2023,
+
+36
+00:02:04,610 --> 00:02:07,278
+làm ảnh hưởng đến 8,5 triệu người.
+
+37
+00:02:07,628 --> 00:02:12,661
+[Minh] Đáng chú ý là vụ tấn công này khai thác lỗ hổng trong Oracle WebLogic mà cơ quan này
+
+38
+00:02:12,661 --> 00:02:15,956
+đã biết trước đó nhưng lại không tiến hành vá kịp thời.
+
+39
+00:02:16,306 --> 00:02:20,293
+[Lan] Đó là bài học đắt giá cho việc chậm trễ cập nhật bản vá.
+
+40
+00:02:20,293 --> 00:02:24,850
+Cảm ơn quý vị đã lắng nghe, hẹn gặp lại trong bản tin tiếp theo!

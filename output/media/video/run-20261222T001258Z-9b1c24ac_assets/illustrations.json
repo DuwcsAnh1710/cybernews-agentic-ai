@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "style": "hallmark-gouache",
+  "beats": {
+    "seg03_b2": {
+      "file": "seg03_b2.jpg",
+      "prompt": "dozens of small household devices linked by red thread to a single puppeteer's hand; in the background, a craftsman carefully stitching a patch onto a worn canvas shaped like a shield. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "dozens of small household devices linked by red thread to a single puppeteer's hand; in the background, a craftsman carefully stitching a patch onto a worn canvas shaped like a shield",
+      "text": "Tuy nhiên, Google đã cập nhật các phiên bản mới của Google Messages để khắc phục chuỗi lỗ hổng này.",
+      "text_hash": "05f0d5d1d991",
+      "provider": "pollinations"
+    }
+  }
+}
