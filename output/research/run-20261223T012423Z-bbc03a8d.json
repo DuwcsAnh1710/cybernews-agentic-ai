@@ -1,0 +1,80 @@
+{
+  "run_id": "run-20261223T012423Z-bbc03a8d",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "103d800d193f97bd",
+        "source_name": "The Hacker News",
+        "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+        "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "published_at": "2026-12-22T17:42:41Z",
+        "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+        "fetched_at": "2026-12-23T01:24:20.713506Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Tổ chức tiêu chuẩn web W3C buộc phải đặt lại tất cả mật khẩu tài khoản sau khi hacker khai thác lỗ hổng nghiêm trọng trên công cụ kiểm tra HTML để xâm nhập hệ thống."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "cff8b466aade372b",
+        "source_name": "The Hacker News",
+        "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+        "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+        "published_at": "2026-12-22T14:53:38Z",
+        "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+        "fetched_at": "2026-12-23T01:24:20.713506Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "Hacker đã can thiệp vào chuỗi cung ứng phần mềm PyMilvus trên PyPI để đánh cắp thông tin xác thực của các nhà phát triển Cloud và AI."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "dc2eedf2c0924a1f",
+        "source_name": "Help Net Security",
+        "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
+        "url": "https://helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft",
+        "published_at": "2026-12-22T09:38:23Z",
+        "summary": "Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. The campaign was spotted in early December and involves two kits, Coruna and DarkSword. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18. If the phone is vulnerable, loading a malicious page is enough to infect it, and the owner doesn’t have … More → The post Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts appeared first on Help Net Security .",
+        "fetched_at": "2026-12-23T01:24:21.434214Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Tội phạm mạng đang sử dụng các bộ khai thác iPhone cấp độ gián điệp để đánh cắp tiền điện tử và chiếm đoạt tài khoản mạng xã hội của người dùng."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "0f33f43a05d68a73",
+        "source_name": "SecurityWeek",
+        "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+        "url": "https://securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack",
+        "published_at": "2026-12-22T09:44:41Z",
+        "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-23T01:24:21.131897Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Ivanti phải tạm dừng dịch vụ ITSM Cloud sau khi bị tấn công mạng có sự hỗ trợ của AI, dẫn đến việc lộ thông tin xác thực của khách hàng."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "f5db969bb0c2abbb",
+        "source_name": "Help Net Security",
+        "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+        "url": "https://helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed",
+        "published_at": "2026-12-22T13:48:11Z",
+        "summary": "Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers’ screens. “On Saturday, December 19, an unauthorized party gained access to Yodeck’s cloud infrastructure. As a result, additional code was sent to Yodeck Players, which is why screens may show a blank display or behave unexpectedly. Content and data inside Yodeck accounts may also have been accessed,” the company wrote on its status … More → The post Attackers breach Yodeck cloud, push malware to devices running customers’ screens appeared first on Help Net Security .",
+        "fetched_at": "2026-12-23T01:24:21.434214Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Kẻ tấn công xâm nhập hạ tầng đám mây của Yodeck và phát tán mã độc đến thiết bị hiển thị màn hình của khách hàng."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=1; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=1"
+}

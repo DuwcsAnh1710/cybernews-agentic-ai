@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:04,612
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng tuần này! Tôi là Minh,
+
+2
+00:00:04,612 --> 00:00:09,624
+và hôm nay chúng ta sẽ cùng điểm qua 5 sự cố bảo mật đáng chú ý vừa xảy ra.
+
+3
+00:00:09,974 --> 00:00:15,656
+[Lan] Chào mọi người, tôi là Lan. Tin tức đầu tiên cực kỳ chấn động liên quan đến W3C -
+
+4
+00:00:15,656 --> 00:00:17,901
+tổ chức tiêu chuẩn web thế giới.
+
+5
+00:00:17,901 --> 00:00:22,670
+Hàng loạt mật khẩu đã phải đặt lại sau một vụ xâm nhập nghiêm trọng.
+
+6
+00:00:23,020 --> 00:00:23,823
+[Minh] Đúng vậy Lan,
+
+7
+00:00:23,823 --> 00:00:28,885
+kẻ tấn công đã lợi dụng lỗ hổng trong công cụ HTML validator công khai để đột nhập
+
+8
+00:00:28,885 --> 00:00:29,626
+mạng nội bộ,
+
+9
+00:00:29,626 --> 00:00:34,564
+di chuyển suốt 32 giờ và sao chép toàn bộ cơ sở dữ liệu hash mật khẩu tài khoản.
+
+10
+00:00:34,914 --> 00:00:38,149
+[Lan] Không chỉ dừng lại ở các dịch vụ web tiêu chuẩn,
+
+11
+00:00:38,149 --> 00:00:42,193
+chuỗi cung ứng phần mềm dành cho AI cũng trở thành mục tiêu.
+
+12
+00:00:42,193 --> 00:00:44,418
+Cụ thể là gói PyMilvus trên PyPI.
+
+13
+00:00:44,768 --> 00:00:47,380
+[Minh] Chính xác. Phiên bản 3.0.6 của PyMilvus -
+
+14
+00:00:47,380 --> 00:00:50,884
+SDK Python chính thức cho cơ sở dữ liệu vector Milvus -
+
+15
+00:00:50,884 --> 00:00:56,108
+đã bị chèn mã độc đánh cắp thông tin xác thực của nhà phát triển Cloud và AI thông
+
+16
+00:00:56,108 --> 00:00:58,592
+qua chính pipeline phát hành của dự án.
+
+17
+00:00:58,942 --> 00:01:01,215
+[Lan] Đối với người dùng thiết bị di động,
+
+18
+00:01:01,215 --> 00:01:06,329
+Kaspersky vừa phát hiện các bộ exploit kit cấp độ tình báo là Coruna và DarkSword
+
+19
+00:01:06,329 --> 00:01:07,654
+đang nhắm vào iPhone.
+
+20
+00:01:08,004 --> 00:01:13,972
+[Minh] Đáng chú ý là bộ Coruna nhắm vào iOS 13 đến 17, còn DarkSword nhắm vào iOS 18.
+
+21
+00:01:13,972 --> 00:01:20,169
+Người dùng chỉ cần tải trang web độc hại là có thể bị chiếm đoạt ví tiền điện tử,
+
+22
+00:01:20,169 --> 00:01:21,852
+Instagram và Telegram.
+
+23
+00:01:22,202 --> 00:01:23,755
+[Lan] Tiếp theo là Ivanti.
+
+24
+00:01:23,755 --> 00:01:30,122
+Họ đã phải tạm dừng dịch vụ ITSM Cloud sau khi hứng chịu một cuộc tấn công mạng có
+
+25
+00:01:30,122 --> 00:01:31,442
+sự hỗ trợ của AI.
+
+26
+00:01:31,792 --> 00:01:36,039
+[Minh] Kẻ tấn công đã sử dụng thông tin xác thực thu thập được để nhắm vào môi trường của
+
+27
+00:01:36,039 --> 00:01:38,992
+khách hàng và đã thành công trong ít nhất một trường hợp.
+
+28
+00:01:39,342 --> 00:01:44,762
+[Lan] Cuối cùng, nhà cung cấp bảng hiệu kỹ thuật số Yodeck đã bị xâm nhập hạ tầng đám mây.
+
+29
+00:01:44,762 --> 00:01:50,118
+Kẻ tấn công đẩy widget chứa mã độc xuống các thiết bị Yodeck Player của khách hàng.
+
+30
+00:01:50,468 --> 00:01:53,917
+[Minh] Sự cố làm màn hình hiển thị trống hoặc hoạt động bất thường,
+
+31
+00:01:53,917 --> 00:01:58,056
+đồng thời dữ liệu trong tài khoản khách hàng cũng có thể đã bị truy cập.
+
+32
+00:01:58,056 --> 00:02:00,356
+Hãy luôn cập nhật hệ thống và cảnh giác!

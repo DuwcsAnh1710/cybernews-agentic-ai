@@ -1,0 +1,311 @@
+{
+  "run_id": "run-20261223T012423Z-bbc03a8d",
+  "language": "vi",
+  "digest": {
+    "title": "Bản tin An ninh mạng: Hàng loạt sự cố chuỗi cung ứng và lỗ hổng đám mây nguy hiểm",
+    "intro": "Tổng hợp các sự kiện an ninh mạng đáng chú ý: W3C bị xâm nhập qua công cụ kiểm tra HTML, tấn công chuỗi cung ứng nhắm vào PyMilvus, bộ công cụ khai thác iPhone chiếm đoạt ví tiền điện tử, cùng các cuộc tấn công đám mây nhắm vào Ivanti và Yodeck.",
+    "sections": [
+      {
+        "heading": "W3C đặt lại mật khẩu tài khoản sau sự cố xâm nhập mạng",
+        "body": {
+          "text": "Tổ chức tiêu chuẩn web W3C (World Wide Web Consortium) đã thực hiện đặt lại mật khẩu cho tất cả tài khoản sau khi kẻ tấn công xâm nhập vào mạng nội bộ thông qua công cụ kiểm tra HTML (HTML validator) công khai. Kẻ tấn công đã di chuyển trong hệ thống nội bộ suốt 32 giờ trước khi bị ngăn chặn, sao chép dữ liệu băm mật khẩu (password hashes) và đọc các thông tin liên quan.",
+          "cited_article_ids": [
+            "103d800d193f97bd"
+          ]
+        }
+      },
+      {
+        "heading": "Tấn công chuỗi cung ứng nhắm vào gói PyMilvus trên PyPI",
+        "body": {
+          "text": "Các nghiên cứu an ninh mạng ghi nhận một cuộc tấn công chuỗi cung ứng (supply chain attack) nhắm vào PyMilvus, SDK Python chính thức của cơ sở dữ liệu Zilliz Milvus. Phiên bản 3.0.6 trên PyPI đã bị chèn mã độc đánh cắp thông tin xác thực (credential stealer) thông qua chính quy trình phát hành (release pipeline) của dự án.",
+          "cited_article_ids": [
+            "cff8b466aade372b"
+          ]
+        }
+      },
+      {
+        "heading": "Bộ công cụ khai thác iPhone tấn công ví tiền điện tử và mạng xã hội",
+        "body": {
+          "text": "Kaspersky phát hiện các chiến dịch tấn công sử dụng hai bộ công cụ khai thác (exploit kits) Coruna và DarkSword để chiếm đoạt ví tiền điện tử và tài khoản Instagram, Telegram trên iPhone. Coruna nhắm vào iOS 13 đến 17, trong đó DarkSword nhắm vào iOS 18. Người dùng chỉ cần truy cập trang web độc hại là có thể bị nhiễm mã độc.",
+          "cited_article_ids": [
+            "dc2eedf2c0924a1f"
+          ]
+        }
+      },
+      {
+        "heading": "Ivanti tạm dừng dịch vụ ITSM Cloud do cuộc tấn công hỗ trợ bởi AI",
+        "body": {
+          "text": "Ivanti đã tạm ngưng dịch vụ ITSM Cloud để ứng phó với cuộc tấn công mạng có sự hỗ trợ của AI (AI-assisted cyberattack). Kẻ tấn công đã sử dụng thông tin xác thực thu thập được trong quá trình xâm nhập để nhắm mục tiêu vào môi trường của khách hàng và đã thành công trong ít nhất một trường hợp.",
+          "cited_article_ids": [
+            "0f33f43a05d68a73"
+          ]
+        }
+      },
+      {
+        "heading": "Yodeck bị xâm nhập hạ tầng đám mây và đẩy mã độc xuống thiết bị",
+        "body": {
+          "text": "Kẻ tấn công đã xâm nhập vào hạ tầng đám mây của nhà cung cấp biển hiệu kỹ thuật số Yodeck và gửi tiện ích độc hại đến các màn hình của khách hàng. Sự cố khiến các thiết bị Yodeck Players bị chèn thêm mã, dẫn đến màn hình hiển thị trống hoặc hoạt động bất thường, đồng thời dữ liệu trong tài khoản khách hàng có thể đã bị truy cập.",
+          "cited_article_ids": [
+            "f5db969bb0c2abbb"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Từ Lỗ Hổng W3C Đến Tấn Công Chuỗi Cung Ứng PyMilvus",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng tuần này! Tôi là Minh, và hôm nay chúng ta sẽ cùng điểm qua 5 sự cố bảo mật đáng chú ý vừa xảy ra.",
+          "cited_article_ids": [
+            "103d800d193f97bd",
+            "cff8b466aade372b",
+            "dc2eedf2c0924a1f",
+            "0f33f43a05d68a73",
+            "f5db969bb0c2abbb"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào mọi người, tôi là Lan. Tin tức đầu tiên cực kỳ chấn động liên quan đến W3C - tổ chức tiêu chuẩn web thế giới. Hàng loạt mật khẩu đã phải đặt lại sau một vụ xâm nhập nghiêm trọng.",
+          "cited_article_ids": [
+            "103d800d193f97bd"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy Lan, kẻ tấn công đã lợi dụng lỗ hổng trong công cụ HTML validator công khai để đột nhập mạng nội bộ, di chuyển suốt 32 giờ và sao chép toàn bộ cơ sở dữ liệu hash mật khẩu tài khoản.",
+          "cited_article_ids": [
+            "103d800d193f97bd"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Không chỉ dừng lại ở các dịch vụ web tiêu chuẩn, chuỗi cung ứng phần mềm dành cho AI cũng trở thành mục tiêu. Cụ thể là gói PyMilvus trên PyPI.",
+          "cited_article_ids": [
+            "cff8b466aade372b"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chính xác. Phiên bản 3.0.6 của PyMilvus - SDK Python chính thức cho cơ sở dữ liệu vector Milvus - đã bị chèn mã độc đánh cắp thông tin xác thực của nhà phát triển Cloud và AI thông qua chính pipeline phát hành của dự án.",
+          "cited_article_ids": [
+            "cff8b466aade372b"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đối với người dùng thiết bị di động, Kaspersky vừa phát hiện các bộ exploit kit cấp độ tình báo là Coruna và DarkSword đang nhắm vào iPhone.",
+          "cited_article_ids": [
+            "dc2eedf2c0924a1f"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đáng chú ý là bộ Coruna nhắm vào iOS 13 đến 17, còn DarkSword nhắm vào iOS 18. Người dùng chỉ cần tải trang web độc hại là có thể bị chiếm đoạt ví tiền điện tử, Instagram và Telegram.",
+          "cited_article_ids": [
+            "dc2eedf2c0924a1f"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Tiếp theo là Ivanti. Họ đã phải tạm dừng dịch vụ ITSM Cloud sau khi hứng chịu một cuộc tấn công mạng có sự hỗ trợ của AI.",
+          "cited_article_ids": [
+            "0f33f43a05d68a73"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Kẻ tấn công đã sử dụng thông tin xác thực thu thập được để nhắm vào môi trường của khách hàng và đã thành công trong ít nhất một trường hợp.",
+          "cited_article_ids": [
+            "0f33f43a05d68a73"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cuối cùng, nhà cung cấp bảng hiệu kỹ thuật số Yodeck đã bị xâm nhập hạ tầng đám mây. Kẻ tấn công đẩy widget chứa mã độc xuống các thiết bị Yodeck Player của khách hàng.",
+          "cited_article_ids": [
+            "f5db969bb0c2abbb"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Sự cố làm màn hình hiển thị trống hoặc hoạt động bất thường, đồng thời dữ liệu trong tài khoản khách hàng cũng có thể đã bị truy cập. Hãy luôn cập nhật hệ thống và cảnh giác!",
+          "cited_article_ids": [
+            "103d800d193f97bd",
+            "cff8b466aade372b",
+            "dc2eedf2c0924a1f",
+            "0f33f43a05d68a73",
+            "f5db969bb0c2abbb"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo Bảo Mật: 5 Vụ Tấn Công Mạng Cực Kỳ Trầm Trọng",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO AN NINH MẠNG TUẦN NÀY",
+        "narration": {
+          "text": "Điểm qua 5 sự cố an ninh mạng nghiêm trọng vừa xảy ra trên thế giới!",
+          "cited_article_ids": [
+            "103d800d193f97bd",
+            "cff8b466aade372b",
+            "dc2eedf2c0924a1f",
+            "0f33f43a05d68a73",
+            "f5db969bb0c2abbb"
+          ]
+        },
+        "duration_sec": 10.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "W3C BỊ TẤN CÔNG QUA HTML VALIDATOR",
+        "narration": {
+          "text": "W3C phải reset toàn bộ mật khẩu sau khi hacker xâm nhập qua HTML validator và lộ dữ liệu hash mật khẩu.",
+          "cited_article_ids": [
+            "103d800d193f97bd"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "MÃ ĐỘC TRONG GÓI PyMilvus 3.0.6",
+        "narration": {
+          "text": "Gói PyMilvus 3.0.6 trên PyPI bị chèn mã độc đánh cắp tài khoản Lập trình viên Cloud và AI.",
+          "cited_article_ids": [
+            "cff8b466aade372b"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "EXPLOIT KIT ĐÁNH CẮP IPHONE",
+        "narration": {
+          "text": "Exploit kit Coruna và DarkSword tấn công iOS 13 đến 18 để chiếm ví tiền điện tử và mạng xã hội.",
+          "cited_article_ids": [
+            "dc2eedf2c0924a1f"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "IVANTI TẠM DỪNG ITSM CLOUD VÌ AI",
+        "narration": {
+          "text": "Ivanti tạm ngưng ITSM Cloud do đợt tấn công hỗ trợ bởi AI nhằm chiếm đoạt tài khoản khách hàng.",
+          "cited_article_ids": [
+            "0f33f43a05d68a73"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "YODECK CLOUD BỊ XÂM NHẬP MÃ ĐỘC",
+        "narration": {
+          "text": "Hạ tầng Yodeck Cloud bị tấn công, đẩy widget độc hại làm nhiễu loạn màn hình Player của khách hàng.",
+          "cited_article_ids": [
+            "f5db969bb0c2abbb"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "TĂNG CƯỜNG BẢO MẬT NGAY HÔM NAY!",
+        "narration": {
+          "text": "Hãy kiểm tra lại hệ thống và cập nhật các bản vá an toàn ngay lập tức!",
+          "cited_article_ids": [
+            "103d800d193f97bd",
+            "cff8b466aade372b",
+            "dc2eedf2c0924a1f",
+            "0f33f43a05d68a73",
+            "f5db969bb0c2abbb"
+          ]
+        },
+        "duration_sec": 10.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Điểm tin an ninh mạng nổi bật:\n- W3C bị xâm nhập qua công cụ HTML validator, buộc phải reset toàn bộ mật khẩu.\n- Mã độc đánh cắp thông tin xuất hiện trong phiên bản 3.0.6 của PyMilvus.\n- Bộ công cụ khai thác Coruna và DarkSword nhắm vào iPhone để chiếm đoạt ví tiền điện tử.\n- Ivanti tạm dừng ITSM Cloud sau cuộc tấn công hỗ trợ bởi AI.\n- Yodeck bị tấn công hạ tầng đám mây khiến màn hình thiết bị hiển thị bất thường.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#W3C",
+        "#PyMilvus",
+        "#Ivanti",
+        "#Yodeck"
+      ],
+      "cited_article_ids": [
+        "103d800d193f97bd",
+        "cff8b466aade372b",
+        "dc2eedf2c0924a1f",
+        "0f33f43a05d68a73",
+        "f5db969bb0c2abbb"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Bản tin An ninh mạng hôm nay cập nhật những sự cố bảo mật mới nhất:\n1. W3C phát hiện xâm nhập qua HTML validator công khai, đặt lại toàn bộ mật khẩu tài khoản.\n2. Tấn công chuỗi cung ứng nhắm vào gói PyMilvus 3.0.6 trên PyPI nhằm lấy trộm credential của lập trình viên.\n3. Các bộ công cụ khai thác Coruna và DarkSword tấn công iOS 13-18 để đánh cắp ví tiền điện tử và mạng xã hội.\n4. Ivanti tạm ngưng ITSM Cloud do bị tấn công mạng có hỗ trợ bởi AI.\n5. Hạ tầng đám mây của Yodeck bị can thiệp, đẩy mã độc xuống màn hình của khách hàng.",
+      "hashtags": [
+        "#TinTucAnNinhMang",
+        "#BaoMat",
+        "#Malware",
+        "#CloudSecurity"
+      ],
+      "cited_article_ids": [
+        "103d800d193f97bd",
+        "cff8b466aade372b",
+        "dc2eedf2c0924a1f",
+        "0f33f43a05d68a73",
+        "f5db969bb0c2abbb"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cập nhật an ninh mạng: W3C bị lộ password hash; PyMilvus v3.0.6 dính mã độc; iPhone bị khai thác qua Coruna & DarkSword; Ivanti tạm dừng ITSM Cloud; Yodeck bị can thiệp hạ tầng đám mây.",
+      "hashtags": [
+        "#TinAnNinhMang",
+        "#BaoMatThongTin",
+        "#Hackers"
+      ],
+      "cited_article_ids": [
+        "103d800d193f97bd",
+        "cff8b466aade372b",
+        "dc2eedf2c0924a1f",
+        "0f33f43a05d68a73",
+        "f5db969bb0c2abbb"
+      ]
+    }
+  ]
+}
