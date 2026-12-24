@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:03,705
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng hôm nay.
+
+2
+00:00:03,705 --> 00:00:07,073
+Tôi là Minh, và cùng đồng hành với tôi là chị Lan.
+
+3
+00:00:07,073 --> 00:00:11,520
+Chúng ta sẽ điểm qua những thông tin bảo mật nổi bật nhất vừa qua.
+
+4
+00:00:11,870 --> 00:00:16,296
+[Lan] Xin chào Minh và chào tất cả mọi người. Tin đầu tiên rất đáng chú ý:
+
+5
+00:00:16,296 --> 00:00:20,982
+CISA vừa phát lệnh yêu cầu vá khẩn cấp lỗ hổng zero-day trên ServiceNow.
+
+6
+00:00:20,982 --> 00:00:23,585
+Lỗ hổng này cho phép thoát khỏi sandbox,
+
+7
+00:00:23,585 --> 00:00:28,726
+giúp kẻ tấn công từ xa không cần xác thực vẫn có thể thực thi mã tùy ý trên các
+
+8
+00:00:28,726 --> 00:00:30,158
+instance bị ảnh hưởng.
+
+9
+00:00:30,508 --> 00:00:33,467
+[Minh] Rất nguy hiểm đúng không? Bên cạnh đó,
+
+10
+00:00:33,467 --> 00:00:38,295
+dự án Linux kernel cũng vừa công bố một kỷ lục đáng kinh ngạc:
+
+11
+00:00:38,295 --> 00:00:41,021
+548 lỗ hổng CVE chỉ trong một ngày.
+
+12
+00:00:41,021 --> 00:00:45,460
+Con số này cao hơn 71% so với hai tuần trước đó cộng lại.
+
+13
+00:00:45,810 --> 00:00:46,740
+[Lan] Đúng vậy Minh.
+
+14
+00:00:46,740 --> 00:00:51,922
+Đáng chú ý trong số đó là một lỗ hổng đã tồn tại 14 năm trong driver mạng TUN.
+
+15
+00:00:51,922 --> 00:00:57,436
+Nó cho phép người dùng nội bộ không có quyền quản trị có thể đọc bộ nhớ kernel trên
+
+16
+00:00:57,436 --> 00:01:01,156
+các hệ thống cho phép tạo namespace và thiết bị mạng ảo.
+
+17
+00:01:01,156 --> 00:01:05,274
+Tuy nhiên, bản vá đã có mặt trên các phiên bản kernel ổn định.
+
+18
+00:01:05,624 --> 00:01:07,792
+[Minh] Tiếp theo là thông tin về Ivanti.
+
+19
+00:01:07,792 --> 00:01:13,244
+Họ đã phải đóng cửa toàn bộ môi trường đám mây thương mại của nền tảng quản lý dịch
+
+20
+00:01:13,244 --> 00:01:16,463
+vụ IT (ITSM) sau một cuộc tấn công do AI dẫn dắt.
+
+21
+00:01:16,463 --> 00:01:21,784
+Kẻ tấn công đã truy cập được vào cơ sở dữ liệu chứa thông tin đăng nhập của khách
+
+22
+00:01:21,784 --> 00:01:22,112
+hàng.
+
+23
+00:01:22,462 --> 00:01:27,186
+[Lan] Vì nền tảng này kết nối với email, hệ thống đăng nhập và ứng dụng doanh nghiệp,
+
+24
+00:01:27,186 --> 00:01:31,970
+việc lộ cơ sở dữ liệu đã khiến hàng trăm khách hàng báo cáo về các cuộc tấn công
+
+25
+00:01:31,970 --> 00:01:36,934
+khai thác. Sự cố này cho thấy nguy cơ rất lớn từ các cuộc tấn công mạng sử dụng AI.
+
+26
+00:01:37,284 --> 00:01:39,241
+[Minh] Chuyển sang khu vực Đông Nam Á,
+
+27
+00:01:39,241 --> 00:01:44,355
+các nghiên cứu vừa phát hiện mã độc WA Sync đang nhắm vào các doanh nghiệp nhỏ và
+
+28
+00:01:44,355 --> 00:01:47,701
+vừa. Mã độc này đánh cắp phiên làm việc WhatsApp Web,
+
+29
+00:01:47,701 --> 00:01:50,100
+cookie trình duyệt và mật khẩu đã lưu.
+
+30
+00:01:50,450 --> 00:01:51,843
+[Lan] Chỉ từ một máy bị nhiễm,
+
+31
+00:01:51,843 --> 00:01:55,442
+kẻ tấn công có thể chiếm đoạt tài khoản WhatsApp doanh nghiệp,
+
+32
+00:01:55,442 --> 00:01:59,622
+gửi hóa đơn giả cho khách hàng, đồng thời đánh cắp thêm tài khoản email,
+
+33
+00:01:59,622 --> 00:02:00,842
+đám mây và ngân hàng.
+
+34
+00:02:01,192 --> 00:02:04,653
+[Minh] Cuối cùng là tin tức về vụ rò rỉ dữ liệu bên thứ ba.
+
+35
+00:02:04,653 --> 00:02:09,978
+Nhà cung cấp dịch vụ bên thứ ba Scala Communications đã bị tấn công vào hệ thống
+
+36
+00:02:09,978 --> 00:02:15,304
+khảo sát khách hàng i-entry, đe dọa làm rò rỉ tới 27,57 triệu bản ghi của Sompo.
+
+37
+00:02:15,654 --> 00:02:18,696
+[Lan] Đó là những thông tin bảo mật quan trọng hôm nay.
+
+38
+00:02:18,696 --> 00:02:23,786
+Đừng quên cập nhật bản vá và nâng cao cảnh giác với các rủi ro từ nhà cung cấp bên
+
+39
+00:02:23,786 --> 00:02:25,710
+thứ ba cũng như các mã độc mới.

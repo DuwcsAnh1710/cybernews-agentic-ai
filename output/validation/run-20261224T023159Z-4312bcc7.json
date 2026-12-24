@@ -1,0 +1,91 @@
+{
+  "run_id": "run-20261224T023159Z-4312bcc7",
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "W_SECTION_LENGTH",
+      "severity": "warning",
+      "path": "digest.sections[4].body.text",
+      "message": "Section body word count (57) outside allowed range [60, 120]",
+      "evidence": "57 words"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "digest.intro",
+      "message": "Term 'CVE' not found in cited source text and not allowlisted",
+      "evidence": "CVE"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "digest.sections[1].body.text",
+      "message": "Term 'CVE' not found in cited source text and not allowlisted",
+      "evidence": "CVE"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "podcast.title",
+      "message": "Term 'CVE' not found in cited source text and not allowlisted",
+      "evidence": "CVE"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "podcast.segments[2].line.text",
+      "message": "Term 'CVE' not found in cited source text and not allowlisted",
+      "evidence": "CVE"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "video.scenes[2].on_screen_text",
+      "message": "Term 'CVE' not found in cited source text and not allowlisted",
+      "evidence": "CVE"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "video.scenes[2].narration.text",
+      "message": "Term 'CVE' not found in cited source text and not allowlisted",
+      "evidence": "CVE"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "captions[0].text",
+      "message": "Term 'NINH' not found in cited source text and not allowlisted",
+      "evidence": "NINH"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "captions[0].text",
+      "message": "Term 'CVE' not found in cited source text and not allowlisted",
+      "evidence": "CVE"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "captions[1].text",
+      "message": "Term 'CVE' not found in cited source text and not allowlisted",
+      "evidence": "CVE"
+    },
+    {
+      "code": "W_TERM_UNSUPPORTED",
+      "severity": "warning",
+      "path": "captions[2].text",
+      "message": "Term 'CVE' not found in cited source text and not allowlisted",
+      "evidence": "CVE"
+    }
+  ],
+  "checks_run": [
+    "layer1_structural",
+    "layer2_source_consistency",
+    "layer3_llm_claim_review (findings=0, dropped=0)"
+  ],
+  "llm_review": "done",
+  "scope_note": "Structural and source-consistency checks against RSS title/summary only. Facts are NOT independently verified."
+}

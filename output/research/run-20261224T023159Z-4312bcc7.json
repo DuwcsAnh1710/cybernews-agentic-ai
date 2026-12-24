@@ -1,0 +1,82 @@
+{
+  "run_id": "run-20261224T023159Z-4312bcc7",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "29b38f3dcc7b2af5",
+        "source_name": "SecurityWeek",
+        "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+        "url": "https://securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day",
+        "published_at": "2026-12-23T09:22:29Z",
+        "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-24T02:23:09.256533Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "CISA yêu cầu khẩn cấp vá lỗ hổng zero-day trong ServiceNow do nguy cơ cho phép kẻ tấn công từ xa thực thi mã tùy ý mà không cần xác thực."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "48b1fa654dd59d51",
+        "source_name": "The Hacker News",
+        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "published_at": "2026-12-23T12:16:48Z",
+        "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+        "fetched_at": "2026-12-24T02:23:08.785801Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Dự án nhân Linux vừa công bố đồng loạt 548 mã CVE chỉ trong một ngày, bao gồm lỗ hổng đọc bộ nhớ nhân tồn tại 14 năm qua."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "97ca7ee540531a00",
+        "source_name": "Help Net Security",
+        "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+        "url": "https://helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
+        "published_at": "2026-12-23T09:18:19Z",
+        "summary": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and business applications. The database stored credentials for those connections. Hundreds of customers have reported attempts to exploit them, Ivanti said in its security advisory. “This … More → The post AI-driven attack forces Ivanti to shut down its cloud ITSM platform appeared first on Help Net Security .",
+        "fetched_at": "2026-12-24T02:23:09.581974Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Ivanti buộc phải ngừng hoạt động dịch vụ ITSM trên nền tảng đám mây sau khi bị tấn công hỗ trợ bởi AI làm rò rỉ cơ sở dữ liệu thông tin đăng nhập của khách hàng."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "b3c8df720cee7c15",
+        "source_name": "The Hacker News",
+        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+        "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+        "published_at": "2026-12-23T16:50:51Z",
+        "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+        "fetched_at": "2026-12-24T02:23:08.785801Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "Phần mềm độc hại WA Sync mới đang nhắm mục tiêu vào các doanh nghiệp nhỏ và vừa tại Đông Nam Á để đánh cắp phiên làm việc WhatsApp Web và mật khẩu trình duyệt."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "62f2cc70324c0ab4",
+        "source_name": "SecurityWeek",
+        "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+        "url": "https://securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk",
+        "published_at": "2026-12-23T11:49:58Z",
+        "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-24T02:23:09.256533Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Sự cố rò rỉ dữ liệu từ bên thứ ba của Sompo ảnh hưởng và đe dọa làm lộ tới 27,57 triệu bản ghi dữ liệu khách hàng."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=4; candidates_available=30; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=5"
+}

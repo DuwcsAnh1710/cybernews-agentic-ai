@@ -1,0 +1,304 @@
+{
+  "run_id": "run-20261224T023159Z-4312bcc7",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin An ninh mạng: Lỗ hổng ServiceNow, Linux Kernel và các sự cố bảo mật mới",
+    "intro": "Bản tin an ninh mạng cập nhật các sự cố và lỗ hổng bảo mật nghiêm trọng vừa được công bố. Nội dung bao gồm yêu cầu vá khẩn cấp lỗ hổng ServiceNow, hàng loạt CVE mới của Linux Kernel cùng các đợt tấn công nhắm vào Ivanti, WhatsApp Web và nhà cung cấp Scala Communications.",
+    "sections": [
+      {
+        "heading": "CISA yêu cầu vá khẩn cấp lỗ hổng Zero-Day trên ServiceNow",
+        "body": {
+          "text": "Cơ quan CISA vừa đưa ra cảnh báo yêu cầu cập nhật bản vá khẩn cấp cho lỗ hổng trên nền tảng ServiceNow đang bị khai thác dưới dạng Zero-Day (lỗ hổng chưa có bản vá trước đó). Lỗi thoát khỏi môi trường cô lập (sandbox escape) này có thể cho phép kẻ tấn công từ xa, không cần xác thực thực thi mã tùy ý (execute arbitrary code) trên các thể hiện (instances) bị ảnh hưởng.",
+          "cited_article_ids": [
+            "29b38f3dcc7b2af5"
+          ]
+        }
+      },
+      {
+        "heading": "Linux Kernel công bố 548 lỗ hổng CVE chỉ trong một ngày",
+        "body": {
+          "text": "Dự án Linux Kernel đã công bố đồng loạt 548 mã CVE chỉ trong một ngày. Đáng chú ý trong đó là lỗ hổng tồn tại 14 năm trong trình điều khiển mạng TUN, cho phép người dùng cục bộ không có quyền quản trị thực hiện đọc bộ nhớ kernel (kernel memory read) trên các hệ thống cho phép tạo không gian tên và thiết bị mạng ảo. Bản vá hiện đã có sẵn trên các bản phát hành kernel ổn định.",
+          "cited_article_ids": [
+            "48b1fa654dd59d51"
+          ]
+        }
+      },
+      {
+        "heading": "Ivanti buộc phải tạm ngưng nền tảng Cloud ITSM do tấn công AI",
+        "body": {
+          "text": "Ivanti đã phải đóng toàn bộ môi trường đám mây thương mại của nền tảng quản lý dịch vụ CNTT (ITSM) sau một cuộc tấn công do AI điều khiển. Kẻ xâm nhập đã truy cập được vào cơ sở dữ liệu chứa thông tin xác thực (credentials) kết nối hệ thống hỗ trợ của khách hàng với email, hệ thống đăng nhập và ứng dụng doanh nghiệp. Hàng trăm khách hàng đã báo cáo các nỗ lực bị khai thác dựa trên sự cố này.",
+          "cited_article_ids": [
+            "97ca7ee540531a00"
+          ]
+        }
+      },
+      {
+        "heading": "Mã độc WA Sync đánh cắp phiên làm việc WhatsApp Web và dữ liệu trình duyệt",
+        "body": {
+          "text": "Các nghiên cứu an ninh mạng vừa phát hiện chiến dịch chiếm đoạt tài khoản WhatsApp quy mô lớn nhắm vào các doanh nghiệp vừa và nhỏ ở khu vực Đông Nam Á và Châu Á - Thái Bình Dương. Mã độc WA Sync thực hiện đánh cắp phiên làm việc (session) WhatsApp Web, cookie trình duyệt và mật khẩu đã lưu, từ đó gửi hóa đơn giả cho khách hàng và tiếp tục chiếm đoạt tài khoản ngân hàng, email, đám mây.",
+          "cited_article_ids": [
+            "b3c8df720cee7c15"
+          ]
+        }
+      },
+      {
+        "heading": "Rò rỉ dữ liệu từ bên thứ ba ảnh hưởng tới 27.57 triệu bản ghi của Sompo",
+        "body": {
+          "text": "Hệ thống khảo sát khách hàng i-entry do nhà cung cấp dịch vụ bên thứ ba Scala Communications vận hành đã bị kẻ tấn công xâm nhập. Sự cố bảo mật của nhà cung cấp này làm đe dọa an toàn thông tin của tối đa 27.57 triệu bản ghi dữ liệu thuộc về công ty Sompo.",
+          "cited_article_ids": [
+            "62f2cc70324c0ab4"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Lỗ Hổng ServiceNow, Kỷ Lục CVE Linux Và Cuộc Tấn Công AI Vào Ivanti",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng hôm nay. Tôi là Minh, và cùng đồng hành với tôi là chị Lan. Chúng ta sẽ điểm qua những thông tin bảo mật nổi bật nhất vừa qua.",
+          "cited_article_ids": [
+            "29b38f3dcc7b2af5",
+            "48b1fa654dd59d51",
+            "97ca7ee540531a00",
+            "b3c8df720cee7c15",
+            "62f2cc70324c0ab4"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Xin chào Minh và chào tất cả mọi người. Tin đầu tiên rất đáng chú ý: CISA vừa phát lệnh yêu cầu vá khẩn cấp lỗ hổng zero-day trên ServiceNow. Lỗ hổng này cho phép thoát khỏi sandbox, giúp kẻ tấn công từ xa không cần xác thực vẫn có thể thực thi mã tùy ý trên các instance bị ảnh hưởng.",
+          "cited_article_ids": [
+            "29b38f3dcc7b2af5"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Rất nguy hiểm đúng không? Bên cạnh đó, dự án Linux kernel cũng vừa công bố một kỷ lục đáng kinh ngạc: 548 lỗ hổng CVE chỉ trong một ngày. Con số này cao hơn 71% so với hai tuần trước đó cộng lại.",
+          "cited_article_ids": [
+            "48b1fa654dd59d51"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đúng vậy Minh. Đáng chú ý trong số đó là một lỗ hổng đã tồn tại 14 năm trong driver mạng TUN. Nó cho phép người dùng nội bộ không có quyền quản trị có thể đọc bộ nhớ kernel trên các hệ thống cho phép tạo namespace và thiết bị mạng ảo. Tuy nhiên, bản vá đã có mặt trên các phiên bản kernel ổn định.",
+          "cited_article_ids": [
+            "48b1fa654dd59d51"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Tiếp theo là thông tin về Ivanti. Họ đã phải đóng cửa toàn bộ môi trường đám mây thương mại của nền tảng quản lý dịch vụ IT (ITSM) sau một cuộc tấn công do AI dẫn dắt. Kẻ tấn công đã truy cập được vào cơ sở dữ liệu chứa thông tin đăng nhập của khách hàng.",
+          "cited_article_ids": [
+            "97ca7ee540531a00"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Vì nền tảng này kết nối với email, hệ thống đăng nhập và ứng dụng doanh nghiệp, việc lộ cơ sở dữ liệu đã khiến hàng trăm khách hàng báo cáo về các cuộc tấn công khai thác. Sự cố này cho thấy nguy cơ rất lớn từ các cuộc tấn công mạng sử dụng AI.",
+          "cited_article_ids": [
+            "97ca7ee540531a00"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chuyển sang khu vực Đông Nam Á, các nghiên cứu vừa phát hiện mã độc WA Sync đang nhắm vào các doanh nghiệp nhỏ và vừa. Mã độc này đánh cắp phiên làm việc WhatsApp Web, cookie trình duyệt và mật khẩu đã lưu.",
+          "cited_article_ids": [
+            "b3c8df720cee7c15"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chỉ từ một máy bị nhiễm, kẻ tấn công có thể chiếm đoạt tài khoản WhatsApp doanh nghiệp, gửi hóa đơn giả cho khách hàng, đồng thời đánh cắp thêm tài khoản email, đám mây và ngân hàng.",
+          "cited_article_ids": [
+            "b3c8df720cee7c15"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Cuối cùng là tin tức về vụ rò rỉ dữ liệu bên thứ ba. Nhà cung cấp dịch vụ bên thứ ba Scala Communications đã bị tấn công vào hệ thống khảo sát khách hàng i-entry, đe dọa làm rò rỉ tới 27,57 triệu bản ghi của Sompo.",
+          "cited_article_ids": [
+            "62f2cc70324c0ab4"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đó là những thông tin bảo mật quan trọng hôm nay. Đừng quên cập nhật bản vá và nâng cao cảnh giác với các rủi ro từ nhà cung cấp bên thứ ba cũng như các mã độc mới.",
+          "cited_article_ids": [
+            "29b38f3dcc7b2af5",
+            "48b1fa654dd59d51",
+            "97ca7ee540531a00",
+            "b3c8df720cee7c15",
+            "62f2cc70324c0ab4"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo Nóng Bảo Mật: Lỗ Hổng Zero-Day Và Tấn Công AI",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO NÓNG AN NINH MẠNG!",
+        "narration": {
+          "text": "Cập nhật nhanh 5 sự cố an ninh mạng quan trọng nhất bạn cần biết!",
+          "cited_article_ids": [
+            "29b38f3dcc7b2af5",
+            "48b1fa654dd59d51",
+            "97ca7ee540531a00",
+            "b3c8df720cee7c15",
+            "62f2cc70324c0ab4"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "CISA: Vá khẩn lỗ hổng ServiceNow",
+        "narration": {
+          "text": "CISA yêu cầu vá gấp zero-day trên ServiceNow giúp hacker thực thi mã từ xa.",
+          "cited_article_ids": [
+            "29b38f3dcc7b2af5"
+          ]
+        },
+        "duration_sec": 12.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Kỷ lục: 548 CVE Linux trong 1 ngày",
+        "narration": {
+          "text": "Linux phát hiện 548 CVE một ngày, gồm lỗi 14 năm cho phép đọc bộ nhớ kernel.",
+          "cited_article_ids": [
+            "48b1fa654dd59d51"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "AI tấn công Ivanti ITSM",
+        "narration": {
+          "text": "Ivanti phải sập cloud do bị AI tấn công lộ cơ sở dữ liệu mật khẩu khách hàng.",
+          "cited_article_ids": [
+            "97ca7ee540531a00"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Mã độc WA Sync chiếm WhatsApp",
+        "narration": {
+          "text": "Mã độc WA Sync đánh cắp WhatsApp Web và mật khẩu của các doanh nghiệp Đông Nam Á.",
+          "cited_article_ids": [
+            "b3c8df720cee7c15"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Rò rỉ 27.57M bản ghi Sompo",
+        "narration": {
+          "text": "Nhà cung cấp i-entry bị hack làm nguy cơ rò rỉ 27,57 triệu bản ghi Sompo.",
+          "cited_article_ids": [
+            "62f2cc70324c0ab4"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 7,
+        "on_screen_text": "Cập nhật bản vá ngay hôm nay!",
+        "narration": {
+          "text": "Hãy kiểm tra hệ thống và vá các lỗ hổng ngay để bảo vệ dữ liệu!",
+          "cited_article_ids": [
+            "29b38f3dcc7b2af5",
+            "48b1fa654dd59d51",
+            "97ca7ee540531a00",
+            "b3c8df720cee7c15",
+            "62f2cc70324c0ab4"
+          ]
+        },
+        "duration_sec": 10.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "🔴 CẬP NHẬT AN NINH MẠNG\n\n- CISA cảnh báo lỗ hổng Zero-Day trên ServiceNow cho phép thực thi mã từ xa.\n- Linux Kernel công bố kỷ lục 548 CVE trong ngày, bao gồm lỗ hổng đọc bộ nhớ kernel kéo dài 14 năm.\n- Ivanti đóng cửa hệ thống Cloud ITSM sau cuộc tấn công bằng AI làm lộ thông tin xác thực.\n- Mã độc WA Sync tấn công các doanh nghiệp Đông Nam Á để đánh cắp phiên WhatsApp Web và mật khẩu.\n- Vi phạm nhà cung cấp bên thứ ba Scala Communications làm nguy cơ rò rỉ 27.57 triệu bản ghi của Sompo.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#BaoMat",
+        "#CyberSecurity",
+        "#CVE",
+        "#Linux",
+        "#ServiceNow"
+      ],
+      "cited_article_ids": [
+        "29b38f3dcc7b2af5",
+        "48b1fa654dd59d51",
+        "97ca7ee540531a00",
+        "b3c8df720cee7c15",
+        "62f2cc70324c0ab4"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Điểm tin An toàn thông tin hôm nay mang đến những tin tức quan trọng:\n- CISA hối thúc vá lỗ hổng Zero-Day nghiêm trọng trên ServiceNow.\n- 548 CVE mới xuất hiện trên Linux Kernel, có lỗi tồn tại từ 14 năm trước trong TUN network driver.\n- Sự cố AI tấn công khiến Ivanti phải tắt toàn bộ môi trường đám mây thương mại của ITSM.\n- Chiến dịch mã độc WA Sync nhắm vào doanh nghiệp Đông Nam Á để chiếm đoạt tài khoản WhatsApp và mật khẩu.\n- Rò rỉ dữ liệu bên thứ ba Scala Communications làm ảnh hưởng tới 27.57 triệu bản ghi Sompo.",
+      "hashtags": [
+        "#TinTucBaoMat",
+        "#CISA",
+        "#Ivanti",
+        "#WASync",
+        "#LinuxKernel"
+      ],
+      "cited_article_ids": [
+        "29b38f3dcc7b2af5",
+        "48b1fa654dd59d51",
+        "97ca7ee540531a00",
+        "b3c8df720cee7c15",
+        "62f2cc70324c0ab4"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cập nhật an ninh mạng: CISA cảnh báo khẩn lỗ hổng ServiceNow; Linux có 548 CVE mới; Ivanti bị tấn công AI gây lộ credentials; mã độc WA Sync cướp WhatsApp Web tại ĐNA; Sompo rò rỉ 27.57 triệu bản ghi.",
+      "hashtags": [
+        "#BaoMat",
+        "#CyberSecurity",
+        "#TinCongNghe",
+        "#Hacker"
+      ],
+      "cited_article_ids": [
+        "29b38f3dcc7b2af5",
+        "48b1fa654dd59d51",
+        "97ca7ee540531a00",
+        "b3c8df720cee7c15",
+        "62f2cc70324c0ab4"
+      ]
+    }
+  ]
+}
