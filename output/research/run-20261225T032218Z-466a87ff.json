@@ -1,0 +1,52 @@
+{
+  "run_id": "run-20261225T032218Z-466a87ff",
+  "status": "insufficient",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "1d81e82624abee63",
+        "source_name": "The Hacker News",
+        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+        "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "published_at": "2026-12-24T06:32:03Z",
+        "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+        "fetched_at": "2026-12-25T03:22:10.385523Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Microsoft đưa ra cảnh báo về lỗ hổng chưa có bản vá trong SMB signing trên Windows 11 và Windows Server, cho phép kẻ tấn công can thiệp và sửa đổi lưu lượng truy cập."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "d99f24c7d7d13030",
+        "source_name": "The Hacker News",
+        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "published_at": "2026-12-24T16:02:30Z",
+        "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+        "fetched_at": "2026-12-25T03:22:10.385523Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "PaperCut cảnh báo các lỗ hổng zero-day trong phần mềm quản lý in NG/MF kết nối Internet đang bị tấn công khai thác chủ động bằng AI."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "287c03578d6af17d",
+        "source_name": "SecurityWeek",
+        "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+        "url": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+        "published_at": "2026-12-24T12:19:04Z",
+        "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-25T03:22:10.995049Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "ScyllaDB Cloud bị xâm nhập dữ liệu khách hàng và mã nguồn sau khi kẻ tấn công khai thác một lỗ hổng zero-day."
+    }
+  ],
+  "notes": "insufficient items: requested 5, kept 3; candidates_available=30; hallucinated=0; duplicates=0; source_cap_dropped=7; model=gemini-3.6-flash; attempts=1"
+}

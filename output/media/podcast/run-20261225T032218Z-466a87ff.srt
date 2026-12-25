@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:03,746
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng hôm nay.
+
+2
+00:00:03,746 --> 00:00:06,675
+Tôi là Minh, đồng hành cùng tôi là chị Lan.
+
+3
+00:00:06,675 --> 00:00:12,260
+Hôm nay chúng ta sẽ thảo luận về ba sự cố bảo mật mới nhất liên quan đến Microsoft
+
+4
+00:00:12,260 --> 00:00:14,304
+Windows, PaperCut và ScyllaDB.
+
+5
+00:00:14,654 --> 00:00:20,745
+[Lan] Chào Minh và chào các bạn khán giả. Tin tức đáng chú ý đầu tiên đến từ Microsoft.
+
+6
+00:00:20,745 --> 00:00:26,610
+Họ vừa cảnh báo về một lỗ hổng chưa có bản vá trong tính năng SMB signing trên
+
+7
+00:00:26,610 --> 00:00:28,790
+Windows 11 và Windows Server.
+
+8
+00:00:29,140 --> 00:00:34,513
+[Minh] Được biết SMB signing là cơ chế giúp ngăn chặn việc can thiệp vào lưu lượng chia sẻ
+
+9
+00:00:34,513 --> 00:00:39,628
+file trên đường truyền. Vậy kẻ tấn công có thể làm gì với lỗ hổng này thưa chị?
+
+10
+00:00:39,978 --> 00:00:44,381
+[Lan] Nếu kẻ tấn công đánh chặn được phiên kết nối sử dụng thuật toán AES-GMAC,
+
+11
+00:00:44,381 --> 00:00:48,422
+họ có thể giả mạo lưu lượng phiên làm việc. Từ đó, họ có quyền đọc,
+
+12
+00:00:48,422 --> 00:00:52,945
+sửa đổi hoặc xóa bất kỳ file nào mà người dùng đăng nhập có quyền truy cập,
+
+13
+00:00:52,945 --> 00:00:56,322
+ngay cả khi kẻ tấn công không có tài khoản trên máy chủ.
+
+14
+00:00:56,672 --> 00:01:00,737
+[Minh] Thật sự rất nguy hiểm. Tiếp theo là thông tin từ PaperCut.
+
+15
+00:01:00,737 --> 00:01:06,203
+Họ cũng vừa đưa ra cảnh báo về các đợt khai thác chủ động nhằm vào các lỗ hổng
+
+16
+00:01:06,203 --> 00:01:10,688
+zero-day chưa có bản vá trên các máy chủ NG/MF kết nối Internet.
+
+17
+00:01:11,038 --> 00:01:11,665
+[Lan] Chính xác,
+
+18
+00:01:11,665 --> 00:01:16,870
+PaperCut cho biết các vụ tấn công này được mô tả là các đòn tấn công đa bước do trí
+
+19
+00:01:16,870 --> 00:01:18,312
+tuệ nhân tạo AI tạo ra.
+
+20
+00:01:18,312 --> 00:01:23,203
+Công ty đã nhận được thông tin bảo mật từ các nhóm nghiên cứu và phòng lab của
+
+21
+00:01:23,203 --> 00:01:23,830
+Anthropic.
+
+22
+00:01:24,180 --> 00:01:29,074
+[Minh] Sự kết hợp giữa AI và tấn công đa bước cho thấy nguy cơ ngày càng phức tạp.
+
+23
+00:01:29,074 --> 00:01:34,164
+Cuối cùng, chúng ta có tin tức về vụ xâm nhập vào hệ thống của ScyllaDB Cloud.
+
+24
+00:01:34,514 --> 00:01:35,104
+[Lan] Đúng vậy,
+
+25
+00:01:35,104 --> 00:01:40,279
+kẻ tấn công đã lợi dụng một lỗ hổng zero-day để truy cập thành công vào các môi
+
+26
+00:01:40,279 --> 00:01:44,275
+trường phát triển, CI/CD và môi trường sản xuất của ScyllaDB.
+
+27
+00:01:44,275 --> 00:01:48,074
+Sự cố này đã làm lộ dữ liệu khách hàng và mã nguồn của họ.
+
+28
+00:01:48,424 --> 00:01:53,753
+[Minh] Các lỗ hổng chưa có bản vá và zero-day đang tạo ra thách thức rất lớn cho quản trị
+
+29
+00:01:53,753 --> 00:01:57,067
+viên hệ thống. Cảm ơn chị Lan đã chia sẻ thông tin.
+
+30
+00:01:57,067 --> 00:02:01,096
+Cảm ơn các bạn đã lắng nghe và hẹn gặp lại trong số tiếp theo.
