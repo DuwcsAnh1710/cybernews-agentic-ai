@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:04,179
+[Minh] Chào mừng các bạn quay trở lại với bản tin an ninh mạng! Tôi là Minh,
+
+2
+00:00:04,179 --> 00:00:09,266
+và hôm nay chúng ta sẽ cùng chuyên gia Lan thảo luận về những sự cố bảo mật mới nhất
+
+3
+00:00:09,266 --> 00:00:10,416
+vừa được phát hiện.
+
+4
+00:00:10,766 --> 00:00:12,475
+[Lan] Chào Minh và chào khán giả.
+
+5
+00:00:12,475 --> 00:00:17,476
+Hôm nay chúng ta có những tin tức rất đáng chú ý liên quan đến các gói phần mềm
+
+6
+00:00:17,476 --> 00:00:22,478
+Linux, hệ thống quản lý in ấn PaperCut và sự cố lộ dữ liệu trên ScyllaDB Cloud.
+
+7
+00:00:22,828 --> 00:00:23,372
+[Minh] Đầu tiên,
+
+8
+00:00:23,372 --> 00:00:28,204
+tin tức từ Google vừa công bố một cửa sau cực kỳ nguy hiểm ẩn trong gói phần mềm
+
+9
+00:00:28,204 --> 00:00:31,948
+Anacron trên các hệ điều hành Ubuntu và Debian đúng không Lan?
+
+10
+00:00:32,298 --> 00:00:33,087
+[Lan] Chính xác.
+
+11
+00:00:33,087 --> 00:00:39,163
+Nhà nghiên cứu bảo mật Charlie Schaezlein từ Google đã báo cáo trên danh sách
+
+12
+00:00:39,163 --> 00:00:45,554
+oss-security về một backdoor được chèn vào gói anacron của Debian từ tháng 12 năm
+
+13
+00:00:45,554 --> 00:00:50,130
+2025. Nó ảnh hưởng đến các phiên bản từ 2.3-46 đến 2.3-53.
+
+14
+00:00:50,480 --> 00:00:54,381
+[Minh] Anacron là công cụ lập lịch theo thời gian trên Linux.
+
+15
+00:00:54,381 --> 00:00:57,848
+Cửa sau này cho phép kẻ tấn công làm gì vậy Lan?
+
+16
+00:00:58,198 --> 00:01:03,226
+[Lan] Đoạn mã chỉnh sửa này có khả năng chạy một lượng payload nhỏ đã chọn trước với quyền
+
+17
+00:01:03,226 --> 00:01:03,944
+root đầy đủ.
+
+18
+00:01:03,944 --> 00:01:08,494
+Điều này thực sự nguy hiểm cho các hệ thống Linux sử dụng các phiên bản này.
+
+19
+00:01:08,844 --> 00:01:11,912
+[Minh] Thật đáng quan ngại. Chuyển sang tin thứ hai,
+
+20
+00:01:11,912 --> 00:01:17,434
+PaperCut vừa đưa ra cảnh báo về các cuộc tấn công khai thác lỗ hổng zero-day trên
+
+21
+00:01:17,434 --> 00:01:19,956
+phần mềm quản lý in NG/MF đúng không?
+
+22
+00:01:20,306 --> 00:01:20,920
+[Lan] Đúng vậy,
+
+23
+00:01:20,920 --> 00:01:26,378
+PaperCut cảnh báo các tin tặc đang tích cực khai thác nhiều lỗ hổng chưa được vá
+
+24
+00:01:26,378 --> 00:01:29,926
+trên các máy chủ NG/MF kết nối Internet. Đáng chú ý,
+
+25
+00:01:29,926 --> 00:01:35,042
+các cuộc tấn công đa bước này được hỗ trợ tạo ra bởi trí tuệ nhân tạo (AI).
+
+26
+00:01:35,392 --> 00:01:38,752
+[Minh] Thông tin này được xác nhận từ nguồn nào vậy Lan?
+
+27
+00:01:39,102 --> 00:01:43,721
+[Lan] PaperCut cho biết họ đã nhận được các báo cáo bảo mật mật từ các nhóm tình báo an
+
+28
+00:01:43,721 --> 00:01:46,686
+ninh mạng và phòng nghiên cứu bảo mật của Anthropic.
+
+29
+00:01:47,036 --> 00:01:52,703
+[Minh] Cuối cùng, một sự cố nghiêm trọng khác liên quan đến cơ sở dữ liệu ScyllaDB Cloud.
+
+30
+00:01:52,703 --> 00:01:54,500
+Thông tin chi tiết ra sao?
+
+31
+00:01:54,850 --> 00:02:00,065
+[Lan] Kẻ tấn công đã khai thác một lỗ hổng zero-day để xâm nhập thành công vào môi trường
+
+32
+00:02:00,065 --> 00:02:04,526
+phát triển, hệ thống CI/CD cũng như môi trường production của ScyllaDB.
+
+33
+00:02:04,526 --> 00:02:08,170
+Sự cố này đã làm rò rỉ cả dữ liệu khách hàng lẫn mã nguồn.
+
+34
+00:02:08,520 --> 00:02:11,191
+[Minh] Cảm ơn Lan vì những chia sẻ rất chi tiết.
+
+35
+00:02:11,191 --> 00:02:16,533
+Các quản trị viên hệ thống cần khẩn trương kiểm tra và vá các lỗ hổng này ngay lập
+
+36
+00:02:16,533 --> 00:02:19,464
+tức. Hẹn gặp lại các bạn trong tập tiếp theo!

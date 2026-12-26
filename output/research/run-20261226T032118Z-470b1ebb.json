@@ -1,0 +1,54 @@
+{
+  "run_id": "run-20261226T032118Z-470b1ebb",
+  "status": "insufficient",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "b9ca2ca4fb5a1a14",
+        "source_name": "The Hacker News",
+        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+        "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "published_at": "2026-12-25T05:46:28Z",
+        "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+        "fetched_at": "2026-12-26T03:21:16.164538Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "Google phát hiện cửa sau nghiêm trọng được chèn vào gói Anacron trên Debian và Ubuntu, cấp quyền root cho mã độc trên hệ thống Linux."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "d99f24c7d7d13030",
+        "source_name": "The Hacker News",
+        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "published_at": "2026-12-24T16:02:30Z",
+        "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+        "fetched_at": "2026-12-26T03:21:16.164538Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "PaperCut cảnh báo về việc kẻ tấn công đang khai thác tích cực các lỗ hổng zero-day trên hệ thống quản lý in ấn NG/MF kết nối Internet."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "287c03578d6af17d",
+        "source_name": "SecurityWeek",
+        "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+        "url": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+        "published_at": "2026-12-24T12:19:04Z",
+        "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-26T03:21:16.758376Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "ScyllaDB Cloud bị xâm nhập thông qua lỗ hổng zero-day, làm rò rỉ dữ liệu khách hàng và mã nguồn hệ thống."
+    }
+  ],
+  "notes": "insufficient items: requested 5, kept 3; candidates_available=30; hallucinated=0; duplicates=0; source_cap_dropped=7; model=gemini-3.6-flash; attempts=1"
+}

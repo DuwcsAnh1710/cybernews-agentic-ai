@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "style": "hallmark-gouache",
+  "beats": {
+    "seg00_b1": {
+      "file": "seg00_b1.jpg",
+      "prompt": "a cutaway drawing of a computer as a layered building, the deepest foundation floor highlighted in vermilion; in the background, parcels travelling on a conveyor belt between two buildings while a shadowy hand swaps one parcel midway. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a cutaway drawing of a computer as a layered building, the deepest foundation floor highlighted in vermilion; in the background, parcels travelling on a conveyor belt between two buildings while a shadowy hand swaps one parcel midway",
+      "text": "Chào mừng các bạn quay trở lại với bản tin an ninh mạng! Tôi là Minh, và hôm nay chúng ta sẽ cùng chuyên gia Lan thảo luận về những sự cố bảo mật mới nhất vừa được phát hiện.",
+      "text_hash": "61f7921fe78d",
+      "provider": "pollinations"
+    },
+    "seg11_b2": {
+      "file": "seg11_b2.jpg",
+      "prompt": "paper records slipping out of a cracked archive box onto a desk, a magnifying glass nearby. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "paper records slipping out of a cracked archive box onto a desk, a magnifying glass nearby",
+      "text": "Sự cố này đã làm rò rỉ cả dữ liệu khách hàng lẫn mã nguồn.",
+      "text_hash": "90e8e57196ac",
+      "provider": "pollinations"
+    }
+  }
+}
