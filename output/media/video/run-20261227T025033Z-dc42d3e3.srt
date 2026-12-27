@@ -1,0 +1,111 @@
+1
+00:00:00,180 --> 00:00:01,670
+Lan: Chào Minh và chào các bạn.
+
+2
+00:00:02,590 --> 00:00:04,337
+Đúng vậy, thông tin đầu tiên rất
+
+3
+00:00:04,337 --> 00:00:05,702
+quan trọng đối với cộng đồng sử
+
+4
+00:00:05,702 --> 00:00:07,816
+dụng Linux: chuyên gia bảo mật của
+
+5
+00:00:07,816 --> 00:00:09,720
+Google đã phát hiện một backdoor nguy
+
+6
+00:00:09,720 --> 00:00:11,623
+hiểm chèn vào gói anacron trên Debian
+
+7
+00:00:11,623 --> 00:00:12,150
+và Ubuntu.
+
+8
+00:00:13,518 --> 00:00:15,337
+Minh: Theo thông tin từ nhà nghiên cứu
+
+9
+00:00:15,337 --> 00:00:17,359
+Charlie Schaezlein của Google chia sẻ trên
+
+10
+00:00:17,359 --> 00:00:18,298
+danh sách oss-security,
+
+11
+00:00:18,668 --> 00:00:20,513
+vụ việc này bắt đầu từ tháng
+
+12
+00:00:20,513 --> 00:00:22,598
+12 năm 2025 đúng không chị Lan?
+
+13
+00:00:23,968 --> 00:00:25,568
+Minh: Đối với những ai chưa biết thì
+
+14
+00:00:25,568 --> 00:00:27,224
+Anacron là một tiện ích định thời
+
+15
+00:00:27,224 --> 00:00:28,658
+gian chạy nhiệm vụ trên Linux.
+
+16
+00:00:29,678 --> 00:00:31,406
+Việc nó bị chèn backdoor với quyền
+
+17
+00:00:31,406 --> 00:00:33,058
+root thực sự vô cùng nguy hiểm
+
+18
+00:00:33,058 --> 00:00:34,748
+cho các máy chủ Debian và Ubuntu.
+
+19
+00:00:36,028 --> 00:00:38,148
+Lan: Đúng thế. Bên cạnh đó,
+
+20
+00:00:38,468 --> 00:00:39,944
+chúng ta cũng có một tin tức
+
+21
+00:00:39,944 --> 00:00:41,489
+nóng hổi khác liên quan đến công
+
+22
+00:00:41,489 --> 00:00:42,897
+cụ quản lý cơ sở dữ liệu
+
+23
+00:00:42,897 --> 00:00:43,608
+phổ biến Adminer.
+
+24
+00:00:44,976 --> 00:00:46,683
+Minh: Tôi có nghe nói Adminer vừa phát
+
+25
+00:00:46,683 --> 00:00:48,630
+hành phiên bản 6.3.4 để khắc phục
+
+26
+00:00:48,630 --> 00:00:49,876
+một lỗ hổng nghiêm trọng.
+
+27
+00:00:50,896 --> 00:00:52,355
+Chị có thể chia sẻ chi tiết
+
+28
+00:00:52,355 --> 00:00:52,806
+hơn không?

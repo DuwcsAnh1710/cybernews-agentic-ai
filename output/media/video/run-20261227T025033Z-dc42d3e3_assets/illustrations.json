@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "style": "hallmark-gouache",
+  "beats": {
+    "seg01_b1": {
+      "file": "seg01_b1.jpg",
+      "prompt": "a cutaway drawing of a computer as a layered building, the deepest foundation floor highlighted in vermilion; in the background, parcels travelling on a conveyor belt between two buildings while a shadowy hand swaps one parcel midway. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a cutaway drawing of a computer as a layered building, the deepest foundation floor highlighted in vermilion; in the background, parcels travelling on a conveyor belt between two buildings while a shadowy hand swaps one parcel midway",
+      "text": "Chào Minh và chào các bạn. Đúng vậy, thông tin đầu tiên rất quan trọng đối với cộng đồng sử dụng Linux: chuyên gia bảo mật của Google đã phát hiện một backdoor nguy hiểm chèn vào gói anacron trên Debian và Ubuntu.",
+      "text_hash": "a80c9471fe8b",
+      "provider": "pollinations"
+    }
+  }
+}

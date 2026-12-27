@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:04,979
+[Minh] Xin chào các bạn nghe đài, chào mừng các bạn đến với bản tin bảo mật hôm nay.
+
+2
+00:00:04,979 --> 00:00:07,501
+Tôi là Minh, và đi cùng tôi là chị Lan.
+
+3
+00:00:07,501 --> 00:00:12,803
+Hôm nay chúng ta sẽ trao đổi về hai cảnh báo an ninh mạng rất đáng chú ý liên quan
+
+4
+00:00:12,803 --> 00:00:15,648
+đến Linux và công cụ quản trị cơ sở dữ liệu.
+
+5
+00:00:15,998 --> 00:00:18,228
+[Lan] Chào Minh và chào các bạn. Đúng vậy,
+
+6
+00:00:18,228 --> 00:00:22,316
+thông tin đầu tiên rất quan trọng đối với cộng đồng sử dụng Linux:
+
+7
+00:00:22,316 --> 00:00:27,148
+chuyên gia bảo mật của Google đã phát hiện một backdoor nguy hiểm chèn vào gói
+
+8
+00:00:27,148 --> 00:00:29,006
+anacron trên Debian và Ubuntu.
+
+9
+00:00:29,356 --> 00:00:34,476
+[Minh] Theo thông tin từ nhà nghiên cứu Charlie Schaezlein của Google chia sẻ trên danh
+
+10
+00:00:34,476 --> 00:00:39,532
+sách oss-security, vụ việc này bắt đầu từ tháng 12 năm 2025 đúng không chị Lan?
+
+11
+00:00:39,882 --> 00:00:45,830
+[Lan] Chính xác. Sự chỉnh sửa này ảnh hưởng đến các phiên bản từ 2.3-46 đến 2.3-53.
+
+12
+00:00:45,830 --> 00:00:52,241
+Cửa sau này cho phép chạy một mã tải preselected payload nhỏ với quyền root tối cao
+
+13
+00:00:52,241 --> 00:00:53,322
+trên hệ thống.
+
+14
+00:00:53,672 --> 00:00:58,797
+[Minh] Đối với những ai chưa biết thì Anacron là một tiện ích định thời gian chạy nhiệm vụ
+
+15
+00:00:58,797 --> 00:00:59,476
+trên Linux.
+
+16
+00:00:59,476 --> 00:01:04,478
+Việc nó bị chèn backdoor với quyền root thực sự vô cùng nguy hiểm cho các máy chủ
+
+17
+00:01:04,478 --> 00:01:05,528
+Debian và Ubuntu.
+
+18
+00:01:05,878 --> 00:01:07,386
+[Lan] Đúng thế. Bên cạnh đó,
+
+19
+00:01:07,386 --> 00:01:12,938
+chúng ta cũng có một tin tức nóng hổi khác liên quan đến công cụ quản lý cơ sở dữ
+
+20
+00:01:12,938 --> 00:01:14,446
+liệu phổ biến Adminer.
+
+21
+00:01:14,796 --> 00:01:20,182
+[Minh] Tôi có nghe nói Adminer vừa phát hành phiên bản 6.3.4 để khắc phục một lỗ hổng
+
+22
+00:01:20,182 --> 00:01:23,772
+nghiêm trọng. Chị có thể chia sẻ chi tiết hơn không?
+
+23
+00:01:24,122 --> 00:01:28,337
+[Lan] Lỗ hổng này cực kỳ nghiêm trọng, được đánh giá tới 9.8 trên 10 điểm.
+
+24
+00:01:28,337 --> 00:01:33,482
+Nó cho phép một người truy cập chưa qua xác thực có thể thực thi mã từ xa ngay trên
+
+25
+00:01:33,482 --> 00:01:36,458
+trang đăng nhập thông qua mã kết nối PostgreSQL.
+
+26
+00:01:36,808 --> 00:01:40,618
+[Minh] Không cần tài khoản mà vẫn chạy được code trên máy chủ web sao?
+
+27
+00:01:40,618 --> 00:01:45,577
+Đáng chú ý là nhà bảo trì cảnh báo rằng hình ảnh Docker chính thức của Adminer vẫn
+
+28
+00:01:45,577 --> 00:01:47,512
+chứa phiên bản bị ảnh hưởng này.
+
+29
+00:01:47,862 --> 00:01:48,431
+[Lan] Đúng vậy,
+
+30
+00:01:48,431 --> 00:01:53,678
+nên các quản trị viên hệ thống cần phải nâng cấp ngay lập tức để bảo vệ hạ tầng của
+
+31
+00:01:53,678 --> 00:01:55,638
+mình khỏi nguy cơ tấn công RCE.
+
+32
+00:01:55,988 --> 00:01:59,005
+[Minh] Cảm ơn chị Lan vì những chia sẻ rất kịp thời.
+
+33
+00:01:59,005 --> 00:02:04,435
+Các bạn hãy kiểm tra lại hệ thống Linux và ứng dụng Adminer của mình ngay hôm nay
+
+34
+00:02:04,435 --> 00:02:07,652
+nhé. Xin chào và hẹn gặp lại trong số tiếp theo!

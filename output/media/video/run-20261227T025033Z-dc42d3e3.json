@@ -1,0 +1,990 @@
+{
+  "run_id": "run-20261227T025033Z-dc42d3e3",
+  "video_title": "Cảnh Báo Bảo Mật: Lỗ Hổng Root Linux và Adminer RCE",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "width": 1080,
+  "height": 1920,
+  "voice": "vi-VN-NamMinhNeural",
+  "audio_source": "podcast-sliced",
+  "aesthetic": "hallmark-editorial-v2",
+  "under_one_minute": true,
+  "total_duration_sec": 53.616,
+  "scene_count": 5,
+  "preview_only": false,
+  "scenes": [
+    {
+      "scene_no": 1,
+      "speaker": "Lan",
+      "category_label": "Phân tích kiến trúc hệ thống",
+      "on_screen_text": "Phát hiện backdoor trong gói Anacron trên Ubuntu và Debian",
+      "narration": "[Lan] Chào Minh và chào các bạn. Đúng vậy, thông tin đầu tiên rất quan trọng đối với cộng đồng sử dụng Linux: chuyên gia bảo mật của Google đã phát hiện một backdoor nguy hiểm chèn vào gói anacron trên Debian và Ubuntu.",
+      "duration_sec": 13.008,
+      "start_sec": 0.0,
+      "end_sec": 13.008,
+      "slide_image": "run-20261227T025033Z-dc42d3e3_scenes/scene_01.png",
+      "words": [
+        {
+          "w": "Chào",
+          "s": 0.18,
+          "e": 0.442
+        },
+        {
+          "w": "Minh",
+          "s": 0.442,
+          "e": 0.703
+        },
+        {
+          "w": "và",
+          "s": 0.703,
+          "e": 0.925
+        },
+        {
+          "w": "chào",
+          "s": 0.925,
+          "e": 1.187
+        },
+        {
+          "w": "các",
+          "s": 1.187,
+          "e": 1.428
+        },
+        {
+          "w": "bạn.",
+          "s": 1.428,
+          "e": 1.67
+        },
+        {
+          "w": "Đúng",
+          "s": 2.59,
+          "e": 2.819
+        },
+        {
+          "w": "vậy,",
+          "s": 2.819,
+          "e": 3.03
+        },
+        {
+          "w": "thông",
+          "s": 3.36,
+          "e": 3.577
+        },
+        {
+          "w": "tin",
+          "s": 3.577,
+          "e": 3.763
+        },
+        {
+          "w": "đầu",
+          "s": 3.763,
+          "e": 3.949
+        },
+        {
+          "w": "tiên",
+          "s": 3.949,
+          "e": 4.151
+        },
+        {
+          "w": "rất",
+          "s": 4.151,
+          "e": 4.337
+        },
+        {
+          "w": "quan",
+          "s": 4.337,
+          "e": 4.538
+        },
+        {
+          "w": "trọng",
+          "s": 4.538,
+          "e": 4.755
+        },
+        {
+          "w": "đối",
+          "s": 4.755,
+          "e": 4.942
+        },
+        {
+          "w": "với",
+          "s": 4.942,
+          "e": 5.128
+        },
+        {
+          "w": "cộng",
+          "s": 5.128,
+          "e": 5.329
+        },
+        {
+          "w": "đồng",
+          "s": 5.329,
+          "e": 5.531
+        },
+        {
+          "w": "sử",
+          "s": 5.531,
+          "e": 5.702
+        },
+        {
+          "w": "dụng",
+          "s": 5.702,
+          "e": 5.903
+        },
+        {
+          "w": "Linux:",
+          "s": 5.903,
+          "e": 6.12
+        },
+        {
+          "w": "chuyên",
+          "s": 6.54,
+          "e": 6.844
+        },
+        {
+          "w": "gia",
+          "s": 6.844,
+          "e": 7.087
+        },
+        {
+          "w": "bảo",
+          "s": 7.087,
+          "e": 7.33
+        },
+        {
+          "w": "mật",
+          "s": 7.33,
+          "e": 7.573
+        },
+        {
+          "w": "của",
+          "s": 7.573,
+          "e": 7.816
+        },
+        {
+          "w": "Google",
+          "s": 7.816,
+          "e": 8.12
+        },
+        {
+          "w": "đã",
+          "s": 8.12,
+          "e": 8.343
+        },
+        {
+          "w": "phát",
+          "s": 8.343,
+          "e": 8.606
+        },
+        {
+          "w": "hiện",
+          "s": 8.606,
+          "e": 8.87
+        },
+        {
+          "w": "một",
+          "s": 8.87,
+          "e": 9.113
+        },
+        {
+          "w": "backdoor",
+          "s": 9.113,
+          "e": 9.457
+        },
+        {
+          "w": "nguy",
+          "s": 9.457,
+          "e": 9.72
+        },
+        {
+          "w": "hiểm",
+          "s": 9.72,
+          "e": 9.983
+        },
+        {
+          "w": "chèn",
+          "s": 9.983,
+          "e": 10.246
+        },
+        {
+          "w": "vào",
+          "s": 10.246,
+          "e": 10.49
+        },
+        {
+          "w": "gói",
+          "s": 10.49,
+          "e": 10.733
+        },
+        {
+          "w": "anacron",
+          "s": 10.733,
+          "e": 11.057
+        },
+        {
+          "w": "trên",
+          "s": 11.057,
+          "e": 11.32
+        },
+        {
+          "w": "Debian",
+          "s": 11.32,
+          "e": 11.623
+        },
+        {
+          "w": "và",
+          "s": 11.623,
+          "e": 11.846
+        },
+        {
+          "w": "Ubuntu.",
+          "s": 11.846,
+          "e": 12.15
+        }
+      ],
+      "illustrations": [
+        {
+          "file": "seg01_b1.jpg",
+          "start_sec": 0.0,
+          "end_sec": 13.008,
+          "caption": "Minh họa AI theo lời thoại, tạo bằng Pollinations Flux"
+        }
+      ]
+    },
+    {
+      "scene_no": 2,
+      "speaker": "Minh",
+      "category_label": "Phân tích kiến trúc hệ thống",
+      "on_screen_text": "Phát hiện backdoor trong gói Anacron trên Ubuntu và Debian",
+      "narration": "[Minh] Theo thông tin từ nhà nghiên cứu Charlie Schaezlein của Google chia sẻ trên danh sách oss-security, vụ việc này bắt đầu từ tháng 12 năm 2025 đúng không chị Lan?",
+      "duration_sec": 10.2,
+      "start_sec": 13.248,
+      "end_sec": 23.448,
+      "slide_image": "run-20261227T025033Z-dc42d3e3_scenes/scene_02.png",
+      "words": [
+        {
+          "w": "Theo",
+          "s": 0.27,
+          "e": 0.536
+        },
+        {
+          "w": "thông",
+          "s": 0.536,
+          "e": 0.822
+        },
+        {
+          "w": "tin",
+          "s": 0.822,
+          "e": 1.067
+        },
+        {
+          "w": "từ",
+          "s": 1.067,
+          "e": 1.292
+        },
+        {
+          "w": "nhà",
+          "s": 1.292,
+          "e": 1.537
+        },
+        {
+          "w": "nghiên",
+          "s": 1.537,
+          "e": 1.844
+        },
+        {
+          "w": "cứu",
+          "s": 1.844,
+          "e": 2.089
+        },
+        {
+          "w": "Charlie",
+          "s": 2.089,
+          "e": 2.416
+        },
+        {
+          "w": "Schaezlein",
+          "s": 2.416,
+          "e": 2.803
+        },
+        {
+          "w": "của",
+          "s": 2.803,
+          "e": 3.048
+        },
+        {
+          "w": "Google",
+          "s": 3.048,
+          "e": 3.355
+        },
+        {
+          "w": "chia",
+          "s": 3.355,
+          "e": 3.62
+        },
+        {
+          "w": "sẻ",
+          "s": 3.62,
+          "e": 3.845
+        },
+        {
+          "w": "trên",
+          "s": 3.845,
+          "e": 4.111
+        },
+        {
+          "w": "danh",
+          "s": 4.111,
+          "e": 4.377
+        },
+        {
+          "w": "sách",
+          "s": 4.377,
+          "e": 4.642
+        },
+        {
+          "w": "oss-security,",
+          "s": 4.642,
+          "e": 5.05
+        },
+        {
+          "w": "vụ",
+          "s": 5.42,
+          "e": 5.659
+        },
+        {
+          "w": "việc",
+          "s": 5.659,
+          "e": 5.941
+        },
+        {
+          "w": "này",
+          "s": 5.941,
+          "e": 6.202
+        },
+        {
+          "w": "bắt",
+          "s": 6.202,
+          "e": 6.462
+        },
+        {
+          "w": "đầu",
+          "s": 6.462,
+          "e": 6.723
+        },
+        {
+          "w": "từ",
+          "s": 6.723,
+          "e": 6.962
+        },
+        {
+          "w": "tháng",
+          "s": 6.962,
+          "e": 7.265
+        },
+        {
+          "w": "12",
+          "s": 7.265,
+          "e": 7.602
+        },
+        {
+          "w": "năm",
+          "s": 7.602,
+          "e": 7.863
+        },
+        {
+          "w": "2025",
+          "s": 7.863,
+          "e": 8.243
+        },
+        {
+          "w": "đúng",
+          "s": 8.243,
+          "e": 8.525
+        },
+        {
+          "w": "không",
+          "s": 8.525,
+          "e": 8.829
+        },
+        {
+          "w": "chị",
+          "s": 8.829,
+          "e": 9.089
+        },
+        {
+          "w": "Lan?",
+          "s": 9.089,
+          "e": 9.35
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 10.2,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 3,
+      "speaker": "Minh",
+      "category_label": "Phân tích kiến trúc hệ thống",
+      "on_screen_text": "Phát hiện backdoor trong gói Anacron trên Ubuntu và Debian",
+      "narration": "[Minh] Đối với những ai chưa biết thì Anacron là một tiện ích định thời gian chạy nhiệm vụ trên Linux. Việc nó bị chèn backdoor với quyền root thực sự vô cùng nguy hiểm cho các máy chủ Debian và Ubuntu.",
+      "duration_sec": 11.88,
+      "start_sec": 23.688,
+      "end_sec": 35.568,
+      "slide_image": "run-20261227T025033Z-dc42d3e3_scenes/scene_03.png",
+      "words": [
+        {
+          "w": "Đối",
+          "s": 0.28,
+          "e": 0.501
+        },
+        {
+          "w": "với",
+          "s": 0.501,
+          "e": 0.722
+        },
+        {
+          "w": "những",
+          "s": 0.722,
+          "e": 0.979
+        },
+        {
+          "w": "ai",
+          "s": 0.979,
+          "e": 1.181
+        },
+        {
+          "w": "chưa",
+          "s": 1.181,
+          "e": 1.421
+        },
+        {
+          "w": "biết",
+          "s": 1.421,
+          "e": 1.66
+        },
+        {
+          "w": "thì",
+          "s": 1.66,
+          "e": 1.88
+        },
+        {
+          "w": "Anacron",
+          "s": 1.88,
+          "e": 2.174
+        },
+        {
+          "w": "là",
+          "s": 2.174,
+          "e": 2.377
+        },
+        {
+          "w": "một",
+          "s": 2.377,
+          "e": 2.598
+        },
+        {
+          "w": "tiện",
+          "s": 2.598,
+          "e": 2.837
+        },
+        {
+          "w": "ích",
+          "s": 2.837,
+          "e": 3.057
+        },
+        {
+          "w": "định",
+          "s": 3.057,
+          "e": 3.297
+        },
+        {
+          "w": "thời",
+          "s": 3.297,
+          "e": 3.536
+        },
+        {
+          "w": "gian",
+          "s": 3.536,
+          "e": 3.775
+        },
+        {
+          "w": "chạy",
+          "s": 3.775,
+          "e": 4.014
+        },
+        {
+          "w": "nhiệm",
+          "s": 4.014,
+          "e": 4.271
+        },
+        {
+          "w": "vụ",
+          "s": 4.271,
+          "e": 4.474
+        },
+        {
+          "w": "trên",
+          "s": 4.474,
+          "e": 4.713
+        },
+        {
+          "w": "Linux.",
+          "s": 4.713,
+          "e": 4.97
+        },
+        {
+          "w": "Việc",
+          "s": 5.99,
+          "e": 6.237
+        },
+        {
+          "w": "nó",
+          "s": 6.237,
+          "e": 6.446
+        },
+        {
+          "w": "bị",
+          "s": 6.446,
+          "e": 6.655
+        },
+        {
+          "w": "chèn",
+          "s": 6.655,
+          "e": 6.902
+        },
+        {
+          "w": "backdoor",
+          "s": 6.902,
+          "e": 7.224
+        },
+        {
+          "w": "với",
+          "s": 7.224,
+          "e": 7.452
+        },
+        {
+          "w": "quyền",
+          "s": 7.452,
+          "e": 7.718
+        },
+        {
+          "w": "root",
+          "s": 7.718,
+          "e": 7.965
+        },
+        {
+          "w": "thực",
+          "s": 7.965,
+          "e": 8.211
+        },
+        {
+          "w": "sự",
+          "s": 8.211,
+          "e": 8.42
+        },
+        {
+          "w": "vô",
+          "s": 8.42,
+          "e": 8.63
+        },
+        {
+          "w": "cùng",
+          "s": 8.63,
+          "e": 8.876
+        },
+        {
+          "w": "nguy",
+          "s": 8.876,
+          "e": 9.123
+        },
+        {
+          "w": "hiểm",
+          "s": 9.123,
+          "e": 9.37
+        },
+        {
+          "w": "cho",
+          "s": 9.37,
+          "e": 9.598
+        },
+        {
+          "w": "các",
+          "s": 9.598,
+          "e": 9.826
+        },
+        {
+          "w": "máy",
+          "s": 9.826,
+          "e": 10.054
+        },
+        {
+          "w": "chủ",
+          "s": 10.054,
+          "e": 10.282
+        },
+        {
+          "w": "Debian",
+          "s": 10.282,
+          "e": 10.566
+        },
+        {
+          "w": "và",
+          "s": 10.566,
+          "e": 10.775
+        },
+        {
+          "w": "Ubuntu.",
+          "s": 10.775,
+          "e": 11.06
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 11.88,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 4,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Adminer vá lỗ hổng RCE nghiêm trọng nhưng Docker Image vẫn bị ảnh hưởng",
+      "narration": "[Lan] Đúng thế. Bên cạnh đó, chúng ta cũng có một tin tức nóng hổi khác liên quan đến công cụ quản lý cơ sở dữ liệu phổ biến Adminer.",
+      "duration_sec": 8.568,
+      "start_sec": 35.808,
+      "end_sec": 44.376,
+      "slide_image": "run-20261227T025033Z-dc42d3e3_scenes/scene_04.png",
+      "words": [
+        {
+          "w": "Đúng",
+          "s": 0.22,
+          "e": 0.485
+        },
+        {
+          "w": "thế.",
+          "s": 0.485,
+          "e": 0.73
+        },
+        {
+          "w": "Bên",
+          "s": 1.66,
+          "e": 1.887
+        },
+        {
+          "w": "cạnh",
+          "s": 1.887,
+          "e": 2.132
+        },
+        {
+          "w": "đó,",
+          "s": 2.132,
+          "e": 2.34
+        },
+        {
+          "w": "chúng",
+          "s": 2.66,
+          "e": 2.903
+        },
+        {
+          "w": "ta",
+          "s": 2.903,
+          "e": 3.094
+        },
+        {
+          "w": "cũng",
+          "s": 3.094,
+          "e": 3.32
+        },
+        {
+          "w": "có",
+          "s": 3.32,
+          "e": 3.511
+        },
+        {
+          "w": "một",
+          "s": 3.511,
+          "e": 3.719
+        },
+        {
+          "w": "tin",
+          "s": 3.719,
+          "e": 3.928
+        },
+        {
+          "w": "tức",
+          "s": 3.928,
+          "e": 4.136
+        },
+        {
+          "w": "nóng",
+          "s": 4.136,
+          "e": 4.362
+        },
+        {
+          "w": "hổi",
+          "s": 4.362,
+          "e": 4.57
+        },
+        {
+          "w": "khác",
+          "s": 4.57,
+          "e": 4.796
+        },
+        {
+          "w": "liên",
+          "s": 4.796,
+          "e": 5.022
+        },
+        {
+          "w": "quan",
+          "s": 5.022,
+          "e": 5.247
+        },
+        {
+          "w": "đến",
+          "s": 5.247,
+          "e": 5.456
+        },
+        {
+          "w": "công",
+          "s": 5.456,
+          "e": 5.681
+        },
+        {
+          "w": "cụ",
+          "s": 5.681,
+          "e": 5.872
+        },
+        {
+          "w": "quản",
+          "s": 5.872,
+          "e": 6.098
+        },
+        {
+          "w": "lý",
+          "s": 6.098,
+          "e": 6.289
+        },
+        {
+          "w": "cơ",
+          "s": 6.289,
+          "e": 6.481
+        },
+        {
+          "w": "sở",
+          "s": 6.481,
+          "e": 6.672
+        },
+        {
+          "w": "dữ",
+          "s": 6.672,
+          "e": 6.863
+        },
+        {
+          "w": "liệu",
+          "s": 6.863,
+          "e": 7.089
+        },
+        {
+          "w": "phổ",
+          "s": 7.089,
+          "e": 7.297
+        },
+        {
+          "w": "biến",
+          "s": 7.297,
+          "e": 7.523
+        },
+        {
+          "w": "Adminer.",
+          "s": 7.523,
+          "e": 7.8
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 8.568,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 5,
+      "speaker": "Minh",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Adminer vá lỗ hổng RCE nghiêm trọng nhưng Docker Image vẫn bị ảnh hưởng",
+      "narration": "[Minh] Tôi có nghe nói Adminer vừa phát hành phiên bản 6.3.4 để khắc phục một lỗ hổng nghiêm trọng. Chị có thể chia sẻ chi tiết hơn không?",
+      "duration_sec": 9.0,
+      "start_sec": 44.616,
+      "end_sec": 53.616,
+      "slide_image": "run-20261227T025033Z-dc42d3e3_scenes/scene_05.png",
+      "words": [
+        {
+          "w": "Tôi",
+          "s": 0.36,
+          "e": 0.59
+        },
+        {
+          "w": "có",
+          "s": 0.59,
+          "e": 0.801
+        },
+        {
+          "w": "nghe",
+          "s": 0.801,
+          "e": 1.051
+        },
+        {
+          "w": "nói",
+          "s": 1.051,
+          "e": 1.281
+        },
+        {
+          "w": "Adminer",
+          "s": 1.281,
+          "e": 1.587
+        },
+        {
+          "w": "vừa",
+          "s": 1.587,
+          "e": 1.817
+        },
+        {
+          "w": "phát",
+          "s": 1.817,
+          "e": 2.067
+        },
+        {
+          "w": "hành",
+          "s": 2.067,
+          "e": 2.316
+        },
+        {
+          "w": "phiên",
+          "s": 2.316,
+          "e": 2.584
+        },
+        {
+          "w": "bản",
+          "s": 2.584,
+          "e": 2.814
+        },
+        {
+          "w": "6.3.4",
+          "s": 2.814,
+          "e": 3.304
+        },
+        {
+          "w": "để",
+          "s": 3.304,
+          "e": 3.515
+        },
+        {
+          "w": "khắc",
+          "s": 3.515,
+          "e": 3.765
+        },
+        {
+          "w": "phục",
+          "s": 3.765,
+          "e": 4.014
+        },
+        {
+          "w": "một",
+          "s": 4.014,
+          "e": 4.244
+        },
+        {
+          "w": "lỗ",
+          "s": 4.244,
+          "e": 4.455
+        },
+        {
+          "w": "hổng",
+          "s": 4.455,
+          "e": 4.704
+        },
+        {
+          "w": "nghiêm",
+          "s": 4.704,
+          "e": 4.992
+        },
+        {
+          "w": "trọng.",
+          "s": 4.992,
+          "e": 5.26
+        },
+        {
+          "w": "Chị",
+          "s": 6.28,
+          "e": 6.488
+        },
+        {
+          "w": "có",
+          "s": 6.488,
+          "e": 6.68
+        },
+        {
+          "w": "thể",
+          "s": 6.68,
+          "e": 6.888
+        },
+        {
+          "w": "chia",
+          "s": 6.888,
+          "e": 7.114
+        },
+        {
+          "w": "sẻ",
+          "s": 7.114,
+          "e": 7.305
+        },
+        {
+          "w": "chi",
+          "s": 7.305,
+          "e": 7.513
+        },
+        {
+          "w": "tiết",
+          "s": 7.513,
+          "e": 7.739
+        },
+        {
+          "w": "hơn",
+          "s": 7.739,
+          "e": 7.947
+        },
+        {
+          "w": "không?",
+          "s": 7.947,
+          "e": 8.19
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 9.0,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    }
+  ],
+  "files": {
+    "video": "run-20261227T025033Z-dc42d3e3.mp4",
+    "subtitles": "run-20261227T025033Z-dc42d3e3.srt",
+    "metadata": "run-20261227T025033Z-dc42d3e3.json",
+    "cover": "run-20261227T025033Z-dc42d3e3_cover.png",
+    "hyperframes": "run-20261227T025033Z-dc42d3e3_hyperframes"
+  },
+  "created_at": "2026-12-27T03:00:47.450871+00:00"
+}

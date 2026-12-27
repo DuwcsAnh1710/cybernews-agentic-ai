@@ -1,0 +1,232 @@
+{
+  "run_id": "run-20261227T025033Z-dc42d3e3",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: Phát hiện cửa hậu trong gói Anacron trên Linux và lỗ hổng nghiêm trọng ở Adminer",
+    "intro": "Bản tin an ninh mạng cập nhật hai sự cố đáng chú ý liên quan đến các công cụ mã nguồn mở phổ biến. Các phát hiện bao gồm backdoor (cửa hậu) nguy hiểm trong gói anacron của Debian/Ubuntu và lỗ hổng RCE (điều khiển mã từ xa) nghiêm trọng trên hệ quản trị cơ sở dữ liệu Adminer.",
+    "sections": [
+      {
+        "heading": "Phát hiện backdoor trong gói Anacron trên Ubuntu và Debian",
+        "body": {
+          "text": "Cơ quan nghiên cứu an ninh mạng vừa công lộ thông tin về một backdoor (cửa hậu) được chèn vào gói anacron của Debian, cho phép chạy tải tệp độc hại với root privileges (quyền quản trị cao nhất). Chuyên gia an ninh Charlie Schaezlein từ Google công bố trên danh sách thư oss-security rằng hành vi can thiệp diễn ra từ tháng 12/2025, ảnh hưởng đến các phiên bản từ 2.3-46 đến 2.3-53. Anacron là một công cụ lập lịch tác vụ theo thời gian trên Linux.",
+          "cited_article_ids": [
+            "b9ca2ca4fb5a1a14"
+          ]
+        }
+      },
+      {
+        "heading": "Adminer vá lỗ hổng RCE nghiêm trọng nhưng Docker Image vẫn bị ảnh hưởng",
+        "body": {
+          "text": "Công cụ quản lý cơ sở dữ liệu Adminer đã phát hành phiên bản 6.3.4 nhằm khắc phục lỗ hổng RCE (Remote Code Execution - thực thi mã từ xa) nghiêm trọng trước khi xác thực. Lỗ hổng này cho phép người dùng chưa đăng nhập thực thi mã trên máy chủ web thông qua trang đăng nhập và mã kết nối PostgreSQL. Dù được đánh giá 9.8/10 về mức độ nghiêm trọng, hình ảnh Docker (Docker image) chính thức của Adminer hiện vẫn chứa phiên bản bị ảnh hưởng.",
+          "cited_article_ids": [
+            "6db379bbc81eb79d"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm tin Bảo mật: Mã độc ẩn trong Anacron và Lỗ hổng RCE của Adminer",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Xin chào các bạn nghe đài, chào mừng các bạn đến với bản tin bảo mật hôm nay. Tôi là Minh, và đi cùng tôi là chị Lan. Hôm nay chúng ta sẽ trao đổi về hai cảnh báo an ninh mạng rất đáng chú ý liên quan đến Linux và công cụ quản trị cơ sở dữ liệu.",
+          "cited_article_ids": [
+            "b9ca2ca4fb5a1a14",
+            "6db379bbc81eb79d"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào các bạn. Đúng vậy, thông tin đầu tiên rất quan trọng đối với cộng đồng sử dụng Linux: chuyên gia bảo mật của Google đã phát hiện một backdoor nguy hiểm chèn vào gói anacron trên Debian và Ubuntu.",
+          "cited_article_ids": [
+            "b9ca2ca4fb5a1a14"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Theo thông tin từ nhà nghiên cứu Charlie Schaezlein của Google chia sẻ trên danh sách oss-security, vụ việc này bắt đầu từ tháng 12 năm 2025 đúng không chị Lan?",
+          "cited_article_ids": [
+            "b9ca2ca4fb5a1a14"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chính xác. Sự chỉnh sửa này ảnh hưởng đến các phiên bản từ 2.3-46 đến 2.3-53. Cửa sau này cho phép chạy một mã tải preselected payload nhỏ với quyền root tối cao trên hệ thống.",
+          "cited_article_ids": [
+            "b9ca2ca4fb5a1a14"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đối với những ai chưa biết thì Anacron là một tiện ích định thời gian chạy nhiệm vụ trên Linux. Việc nó bị chèn backdoor với quyền root thực sự vô cùng nguy hiểm cho các máy chủ Debian và Ubuntu.",
+          "cited_article_ids": [
+            "b9ca2ca4fb5a1a14"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đúng thế. Bên cạnh đó, chúng ta cũng có một tin tức nóng hổi khác liên quan đến công cụ quản lý cơ sở dữ liệu phổ biến Adminer.",
+          "cited_article_ids": [
+            "6db379bbc81eb79d"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Tôi có nghe nói Adminer vừa phát hành phiên bản 6.3.4 để khắc phục một lỗ hổng nghiêm trọng. Chị có thể chia sẻ chi tiết hơn không?",
+          "cited_article_ids": [
+            "6db379bbc81eb79d"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Lỗ hổng này cực kỳ nghiêm trọng, được đánh giá tới 9.8 trên 10 điểm. Nó cho phép một người truy cập chưa qua xác thực có thể thực thi mã từ xa ngay trên trang đăng nhập thông qua mã kết nối PostgreSQL.",
+          "cited_article_ids": [
+            "6db379bbc81eb79d"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Không cần tài khoản mà vẫn chạy được code trên máy chủ web sao? Đáng chú ý là nhà bảo trì cảnh báo rằng hình ảnh Docker chính thức của Adminer vẫn chứa phiên bản bị ảnh hưởng này.",
+          "cited_article_ids": [
+            "6db379bbc81eb79d"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đúng vậy, nên các quản trị viên hệ thống cần phải nâng cấp ngay lập tức để bảo vệ hạ tầng của mình khỏi nguy cơ tấn công RCE.",
+          "cited_article_ids": [
+            "6db379bbc81eb79d"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Cảm ơn chị Lan vì những chia sẻ rất kịp thời. Các bạn hãy kiểm tra lại hệ thống Linux và ứng dụng Adminer của mình ngay hôm nay nhé. Xin chào và hẹn gặp lại trong số tiếp theo!",
+          "cited_article_ids": [
+            "b9ca2ca4fb5a1a14",
+            "6db379bbc81eb79d"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo Bảo Mật: Lỗ Hổng Root Linux và Adminer RCE",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO BẢO MẬT KHẨN CẤP!",
+        "narration": {
+          "text": "Cảnh báo bảo mật quan trọng dành cho các quản trị viên Linux và hệ thống cơ sở dữ liệu!",
+          "cited_article_ids": [
+            "b9ca2ca4fb5a1a14",
+            "6db379bbc81eb79d"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Backdoor Anacron trên Ubuntu & Debian",
+        "narration": {
+          "text": "Google vừa phát hiện backdoor trong gói Anacron trên Debian và Ubuntu, cho phép chạy mã với quyền root cực kỳ nguy hiểm.",
+          "cited_article_ids": [
+            "b9ca2ca4fb5a1a14"
+          ]
+        },
+        "duration_sec": 18.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Adminer Lỗ Hổng RCE 9.8/10",
+        "narration": {
+          "text": "Adminer ra mắt bản 6.3.4 vá lỗi RCE 9.8 điểm. Tuy nhiên, Docker Image chính thức vẫn chứa phiên bản dính lỗi!",
+          "cited_article_ids": [
+            "6db379bbc81eb79d"
+          ]
+        },
+        "duration_sec": 18.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Cập nhật hệ thống ngay lập tức!",
+        "narration": {
+          "text": "Hãy chủ động kiểm tra và nâng cấp gói hệ thống của bạn ngay hôm nay để tránh bị tấn công!",
+          "cited_article_ids": [
+            "b9ca2ca4fb5a1a14",
+            "6db379bbc81eb79d"
+          ]
+        },
+        "duration_sec": 8.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Cập nhật an ninh mạng mới nhất:\n1. Google phát hiện backdoor (cửa hậu) nguy hiểm nằm trong gói anacron của Debian và Ubuntu từ phiên bản 2.3-46 đến 2.3-53, cho phép kẻ tấn công chạy payload với root privileges (quyền root).\n2. Adminer ra mắt bản 6.3.4 vá lỗ hổng RCE (thực thi mã từ xa) mức 9.8/10 qua kết nối PostgreSQL. Tuy nhiên, official Docker image hiện vẫn chứa bản lỗi chưa được cập nhật. Cả nhà nhớ kiểm tra hệ thống nhé!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#Linux",
+        "#Adminer",
+        "#Backdoor"
+      ],
+      "cited_article_ids": [
+        "b9ca2ca4fb5a1a14",
+        "6db379bbc81eb79d"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Bản tin An ninh mạng hôm nay cập nhật 2 sự cố quan trọng:\n\n- Google phát hiện backdoor (cửa hậu) trong gói anacron trên Debian và Ubuntu (các bản 2.3-46 đến 2.3-53), cho phép chạy mã với root privileges.\n- Adminer phát hành bản vá 6.3.4 sửa lỗi Pre-Auth RCE nghiêm trọng (điểm 9.8/10) liên quan đến PostgreSQL connection code. Lưu ý: official Docker image hiện vẫn chứa phiên bản lỗi chưa cập nhật.",
+      "hashtags": [
+        "#CyberSecurity",
+        "#Linux",
+        "#Debian",
+        "#Ubuntu",
+        "#Adminer",
+        "#Docker"
+      ],
+      "cited_article_ids": [
+        "b9ca2ca4fb5a1a14",
+        "6db379bbc81eb79d"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Điểm tin an ninh mạng: Phát hiện backdoor trong gói anacron trên Debian/Ubuntu chạy quyền root! Adminer ra bản vá lỗi RCE 9.8/10 nhưng official Docker image vẫn dính lỗ hổng! Cập nhật ngay!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#Linux",
+        "#Docker"
+      ],
+      "cited_article_ids": [
+        "b9ca2ca4fb5a1a14",
+        "6db379bbc81eb79d"
+      ]
+    }
+  ]
+}
