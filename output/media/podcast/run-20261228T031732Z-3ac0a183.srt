@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:03,646
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng hôm nay.
+
+2
+00:00:03,646 --> 00:00:06,960
+Tôi là Minh, và đồng hành cùng tôi hôm nay là Lan.
+
+3
+00:00:06,960 --> 00:00:12,528
+Chúng ta sẽ cùng thảo luận về hai sự cố an ninh mạng đáng chú ý vừa diễn ra gần đây.
+
+4
+00:00:12,878 --> 00:00:14,832
+[Lan] Chào Minh và chào tất cả các bạn.
+
+5
+00:00:14,832 --> 00:00:19,746
+Hôm nay chúng ta có thông tin quan trọng về lỗ hổng nguy hiểm trong trình biên soạn
+
+6
+00:00:19,746 --> 00:00:23,534
+Vim và vụ lộ dữ liệu giao dịch thẻ tại tập đoàn thanh toán Nexi.
+
+7
+00:00:23,884 --> 00:00:25,540
+[Minh] Đầu tiên là thông tin về Vim.
+
+8
+00:00:25,540 --> 00:00:30,338
+Dự án Vim vừa đưa ra cảnh báo rằng việc mở một tệp văn bản được tạo ra đặc biệt trên
+
+9
+00:00:30,338 --> 00:00:35,021
+phiên bản Vim bị ảnh hưởng có thể thực thi các lệnh của hệ điều hành với quyền của
+
+10
+00:00:35,021 --> 00:00:35,764
+người mở tệp.
+
+11
+00:00:36,114 --> 00:00:39,584
+[Lan] Đáng chú ý là cài đặt modeline nghiêm ngặt của Vim,
+
+12
+00:00:39,584 --> 00:00:42,850
+vốn để giới hạn những gì tệp được phép thay đổi,
+
+13
+00:00:42,850 --> 00:00:45,707
+cũng không thể ngăn chặn được lỗ hổng này.
+
+14
+00:00:45,707 --> 00:00:51,286
+Lỗ hổng được theo dõi dưới mã CVE-2026-160591 với điểm mức độ nghiêm trọng là 8.5,
+
+15
+00:00:51,286 --> 00:00:52,170
+đạt mức High.
+
+16
+00:00:52,520 --> 00:00:53,095
+[Minh] Đúng vậy,
+
+17
+00:00:53,095 --> 00:00:58,462
+điều này thực sự nguy hiểm cho những ai thường xuyên thao tác văn bản trên terminal.
+
+18
+00:00:58,462 --> 00:01:01,592
+Vậy dự án Vim đã có giải pháp khắc phục chưa Lan?
+
+19
+00:01:01,942 --> 00:01:07,044
+[Lan] Họ đã phát hành bản vá Patch 9.2.1608 để sửa hoàn toàn lỗ hổng này.
+
+20
+00:01:07,044 --> 00:01:12,526
+Người dùng Vim nên nâng cấp ngay lên bản vá mới nhất để đảm bảo an toàn.
+
+21
+00:01:12,876 --> 00:01:14,391
+[Minh] Tiếp theo là tin tức từ Ý.
+
+22
+00:01:14,391 --> 00:01:19,226
+Tập đoàn thanh toán Nexi vừa tiết lộ rằng họ đã phát hiện truy cập trái phép vào hệ
+
+23
+00:01:19,226 --> 00:01:20,100
+thống của mình.
+
+24
+00:01:20,100 --> 00:01:24,819
+Kẻ tấn công đã thu thập dữ liệu giao dịch thanh toán nhạy cảm từ một số lượng hạn
+
+25
+00:01:24,819 --> 00:01:25,692
+chế khách hàng.
+
+26
+00:01:26,042 --> 00:01:29,152
+[Lan] Sự cố được phát hiện vào tháng 12 năm 2026.
+
+27
+00:01:29,152 --> 00:01:35,227
+Kẻ tấn công chưa rõ danh tính đã đánh cắp thông tin giao dịch thanh toán bao gồm chi
+
+28
+00:01:35,227 --> 00:01:37,831
+tiết thẻ từ khoảng 42.000 giao dịch.
+
+29
+00:01:37,831 --> 00:01:42,098
+Trong một số ít trường hợp, vụ rò rỉ còn bao gồm cả mã CVV.
+
+30
+00:01:42,448 --> 00:01:47,249
+[Minh] Lộ mã CVV là một rủi ro rất lớn đối với người dùng thẻ giao dịch trực tuyến.
+
+31
+00:01:47,249 --> 00:01:52,492
+Hai sự cố này nhắc nhở chúng ta luôn phải cẩn trọng từ phần mềm hệ thống cho đến dữ
+
+32
+00:01:52,492 --> 00:01:53,440
+liệu tài chính.
+
+33
+00:01:53,790 --> 00:01:55,894
+[Lan] Cảm ơn các bạn đã lắng nghe.
+
+34
+00:01:55,894 --> 00:02:01,228
+Hãy nhớ cập nhật bản vá Vim và theo dõi các cảnh báo an toàn tài chính.
+
+35
+00:02:01,228 --> 00:02:04,158
+Hẹn gặp lại các bạn trong số tiếp theo!

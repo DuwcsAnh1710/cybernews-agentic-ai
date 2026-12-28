@@ -1,0 +1,223 @@
+{
+  "run_id": "run-20261228T031732Z-3ac0a183",
+  "language": "vi",
+  "digest": {
+    "title": "Bản tin An ninh mạng: Lỗ hổng nghiêm trọng trên Vim và sự cố rò rỉ dữ liệu thẻ tại Nexi",
+    "intro": "Bản tin an ninh mạng cập nhật lỗ hổng thực thi lệnh nguy hiểm trên trình biên soạn mã nguồn Vim và sự cố xâm nhập hệ thống thanh toán Nexi làm rò rỉ thông tin thẻ giao dịch. Đây là những cảnh báo quan trọng giúp giới công nghệ và người dùng nâng cao cảnh giác.",
+    "sections": [
+      {
+        "heading": "Lỗ hổng CVE-2026-160591 trên Vim cho phép thực thi lệnh hệ thống",
+        "body": {
+          "text": "Dự án Vim đã phát ra cảnh báo về một lỗ hổng bảo mật nghiêm trọng (CVE-2026-160591) với điểm số 8.5 (Cao). Khi người dùng mở một tệp văn bản được tạo sẵn bằng phiên bản Vim bị ảnh hưởng, kẻ tấn công có thể thực thi các lệnh hệ điều hành (operating system commands) với quyền của người mở tệp. Ngay cả khi đã kích hoạt tính năng thiết lập modeline nghiêm ngặt (strict modeline setting) nhằm hạn chế các thay đổi của tệp, lỗ hổng vẫn không bị ngăn chặn. Sự cố này đã được khắc phục trong bản vá Patch 9.2.1608.",
+          "cited_article_ids": [
+            "a7016433e97b5adc"
+          ]
+        }
+      },
+      {
+        "heading": "Tập đoàn thanh toán Nexi phát hiện truy cập trái phép làm rò rỉ dữ liệu thẻ",
+        "body": {
+          "text": "Tập đoàn thanh toán Nexi của Ý vừa tiết lộ về một sự cố truy cập trái phép (unauthorized access) vào hệ thống được phát hiện vào December 10, 2026. Kẻ tấn công chưa rõ danh tính đã thu thập dữ liệu giao dịch thanh toán nhạy cảm từ khoảng 42,000 giao dịch của một số lượng khách hàng hạn chế. Các thông tin bị đánh cắp bao gồm chi tiết thẻ thanh toán và trong một số ít trường hợp, sự cố còn làm rò rỉ cả mã CVV (Card Verification Value - mã xác minh thẻ).",
+          "cited_article_ids": [
+            "e2f7fc1710f01712"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Lỗ Hổng Vim Và Sự Cố Rò Rỉ Dữ Liệu Thẻ Nexi",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng hôm nay. Tôi là Minh, và đồng hành cùng tôi hôm nay là Lan. Chúng ta sẽ cùng thảo luận về hai sự cố an ninh mạng đáng chú ý vừa diễn ra gần đây.",
+          "cited_article_ids": [
+            "a7016433e97b5adc",
+            "e2f7fc1710f01712"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào tất cả các bạn. Hôm nay chúng ta có thông tin quan trọng về lỗ hổng nguy hiểm trong trình biên soạn Vim và vụ lộ dữ liệu giao dịch thẻ tại tập đoàn thanh toán Nexi.",
+          "cited_article_ids": [
+            "a7016433e97b5adc",
+            "e2f7fc1710f01712"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đầu tiên là thông tin về Vim. Dự án Vim vừa đưa ra cảnh báo rằng việc mở một tệp văn bản được tạo ra đặc biệt trên phiên bản Vim bị ảnh hưởng có thể thực thi các lệnh của hệ điều hành với quyền của người mở tệp.",
+          "cited_article_ids": [
+            "a7016433e97b5adc"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đáng chú ý là cài đặt modeline nghiêm ngặt của Vim, vốn để giới hạn những gì tệp được phép thay đổi, cũng không thể ngăn chặn được lỗ hổng này. Lỗ hổng được theo dõi dưới mã CVE-2026-160591 với điểm mức độ nghiêm trọng là 8.5, đạt mức High.",
+          "cited_article_ids": [
+            "a7016433e97b5adc"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy, điều này thực sự nguy hiểm cho những ai thường xuyên thao tác văn bản trên terminal. Vậy dự án Vim đã có giải pháp khắc phục chưa Lan?",
+          "cited_article_ids": [
+            "a7016433e97b5adc"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Họ đã phát hành bản vá Patch 9.2.1608 để sửa hoàn toàn lỗ hổng này. Người dùng Vim nên nâng cấp ngay lên bản vá mới nhất để đảm bảo an toàn.",
+          "cited_article_ids": [
+            "a7016433e97b5adc"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Tiếp theo là tin tức từ Ý. Tập đoàn thanh toán Nexi vừa tiết lộ rằng họ đã phát hiện truy cập trái phép vào hệ thống của mình. Kẻ tấn công đã thu thập dữ liệu giao dịch thanh toán nhạy cảm từ một số lượng hạn chế khách hàng.",
+          "cited_article_ids": [
+            "e2f7fc1710f01712"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Sự cố được phát hiện vào tháng 12 năm 2026. Kẻ tấn công chưa rõ danh tính đã đánh cắp thông tin giao dịch thanh toán bao gồm chi tiết thẻ từ khoảng 42.000 giao dịch. Trong một số ít trường hợp, vụ rò rỉ còn bao gồm cả mã CVV.",
+          "cited_article_ids": [
+            "e2f7fc1710f01712"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Lộ mã CVV là một rủi ro rất lớn đối với người dùng thẻ giao dịch trực tuyến. Hai sự cố này nhắc nhở chúng ta luôn phải cẩn trọng từ phần mềm hệ thống cho đến dữ liệu tài chính.",
+          "cited_article_ids": [
+            "a7016433e97b5adc",
+            "e2f7fc1710f01712"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cảm ơn các bạn đã lắng nghe. Hãy nhớ cập nhật bản vá Vim và theo dõi các cảnh báo an toàn tài chính. Hẹn gặp lại các bạn trong số tiếp theo!",
+          "cited_article_ids": [
+            "a7016433e97b5adc",
+            "e2f7fc1710f01712"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo An Ninh: Lỗ Hổng Vim Và Rò Rỉ Thẻ Nexi",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO AN NINH MẠNG MỚI NẤT!",
+        "narration": {
+          "text": "Cảnh báo an toàn công nghệ quan trọng mà bạn không nên bỏ qua hôm nay!",
+          "cited_article_ids": [
+            "a7016433e97b5adc",
+            "e2f7fc1710f01712"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Lỗ hổng Vim CVE-2026-160591 (8.5)\nMở tệp có thể chạy lệnh OS",
+        "narration": {
+          "text": "Vim dính lỗ hổng CVE-2026-160591 điểm 8.5. Chỉ cần mở tệp văn bản bị thao túng, lệnh hệ điều hành có thể tự chạy. Hãy cập nhật lên Patch 9.2.1608 ngay!",
+          "cited_article_ids": [
+            "a7016433e97b5adc"
+          ]
+        },
+        "duration_sec": 18.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Rò rỉ 42.000 giao dịch thẻ Nexi\nBao gồm cả mã CVV nhạy cảm",
+        "narration": {
+          "text": "Tập đoàn Nexi phát hiện bị truy cập trái phép từ tháng 12 năm 2026. Hơn 42.000 giao dịch thẻ bị lộ thông tin, một số trường hợp rò rỉ cả mã CVV.",
+          "cited_article_ids": [
+            "e2f7fc1710f01712"
+          ]
+        },
+        "duration_sec": 18.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "Cập nhật bản vá & Theo dõi tin tức!",
+        "narration": {
+          "text": "Hãy luôn cập nhật phần mềm và bảo vệ dữ liệu cá nhân. Nhấn theo dõi để nhận thêm tin tức an toàn thông tin!",
+          "cited_article_ids": [
+            "a7016433e97b5adc",
+            "e2f7fc1710f01712"
+          ]
+        },
+        "duration_sec": 10.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "🔴 CẢNH BÁO AN NINH MẠNG MỚI NHẤT\n\nVim phát hành bản vá Patch 9.2.1608 cho lỗ hổng CVE-2026-160591 (điểm 8.5). Kẻ tấn công có thể thực thi lệnh hệ thống khi người dùng mở tệp văn bản độc hại, bất chấp thiết lập strict modeline.\n\nTập đoàn Nexi (Ý) phát hiện sự cố truy cập trái phép làm rò rỉ dữ liệu thẻ từ khoảng 42,000 giao dịch, bao gồm cả mã CVV trong một số trường hợp.\n\nHãy kiểm tra và cập nhật hệ thống ngay hôm nay!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#Vim",
+        "#Nexi",
+        "#LoHongBaoMat",
+        "#DataBreach"
+      ],
+      "cited_article_ids": [
+        "a7016433e97b5adc",
+        "e2f7fc1710f01712"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Điểm tin An ninh mạng hôm nay:\n- Lỗ hổng CVE-2026-160591 trên trình chỉnh sửa văn bản Vim cho phép thực thi lệnh hệ điều hành với quyền người dùng khi mở tệp văn bản được thiết kế đặc biệt. Dự án Vim đã phát hành bản vá Patch 9.2.1608 để khắc phục vấn đề này.\n- Sự cố xâm nhập trái phép tại tập đoàn thanh toán Nexi (Ý) khiến thông tin thẻ từ khoảng 42,000 giao dịch bị đánh cắp, bao gồm cả một số mã CVV nhạy cảm.\n\nĐăng ký kênh để cập nhật tin tức an toàn thông tin mới nhất!",
+      "hashtags": [
+        "#CyberSecurity",
+        "#VimPatch",
+        "#NexiBreach",
+        "#TinTucCongNghe"
+      ],
+      "cited_article_ids": [
+        "a7016433e97b5adc",
+        "e2f7fc1710f01712"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "⚠️ Cảnh báo bảo mật: Lỗ hổng trên Vim cho phép chạy lệnh hệ thống khi mở tệp văn bản (đã có bản vá Patch 9.2.1608). Trong khi đó, tập đoàn Nexi bị truy cập trái phép làm rò rỉ dữ liệu khoảng 42,000 giao dịch thẻ!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#Vim",
+        "#Nexi",
+        "#BaoMat"
+      ],
+      "cited_article_ids": [
+        "a7016433e97b5adc",
+        "e2f7fc1710f01712"
+      ]
+    }
+  ]
+}

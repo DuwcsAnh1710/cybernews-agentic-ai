@@ -1,0 +1,36 @@
+{
+  "run_id": "run-20261228T031732Z-3ac0a183",
+  "status": "insufficient",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "a7016433e97b5adc",
+        "source_name": "The Hacker News",
+        "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+        "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+        "published_at": "2026-12-28T03:04:29Z",
+        "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+        "fetched_at": "2026-12-28T03:17:30.198632Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng trên trình biên tập mã nguồn phổ biến Vim cho phép kẻ tấn công thực thi lệnh hệ điều hành khi người dùng mở tệp văn bản độc hại."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "e2f7fc1710f01712",
+        "source_name": "The Hacker News",
+        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "published_at": "2026-12-26T08:47:44Z",
+        "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+        "fetched_at": "2026-12-28T03:17:30.198632Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Tập đoàn thanh toán Nexi bị xâm nhập hệ thống khiến dữ liệu thẻ từ khoảng 42.000 giao dịch, bao gồm cả mã CVV, bị rò rỉ."
+    }
+  ],
+  "notes": "insufficient items: requested 5, kept 2; candidates_available=3; hallucinated=0; duplicates=0; source_cap_dropped=1; model=gemini-3.6-flash; attempts=2"
+}
