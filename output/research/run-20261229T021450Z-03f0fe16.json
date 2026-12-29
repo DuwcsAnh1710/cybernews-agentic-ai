@@ -1,0 +1,80 @@
+{
+  "run_id": "run-20261229T021450Z-03f0fe16",
+  "status": "ok",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "665c7c76fca5b447",
+        "source_name": "SecurityWeek",
+        "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+        "url": "https://securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
+        "published_at": "2026-12-28T07:27:09Z",
+        "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-29T02:14:47.831868Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng zero-day trong PaperCut NG/MF đang bị khai thác trong các cuộc tấn công có sự hỗ trợ của AI, buộc nhà sản xuất phải khuyến nghị ngắt kết nối máy chủ khỏi internet."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "7554ecbe47e372d1",
+        "source_name": "The Hacker News",
+        "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+        "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+        "published_at": "2026-12-28T04:16:20Z",
+        "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+        "fetched_at": "2026-12-29T02:14:47.447657Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Lỗ hổng nghiêm trọng trong Apache ActiveMQ cho phép kẻ tấn công thực thi mã từ xa không cần xác thực trên các máy chủ bật giao thức WebSocket."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "6b6899539012a119",
+        "source_name": "The Hacker News",
+        "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+        "published_at": "2026-12-28T03:49:24Z",
+        "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+        "fetched_at": "2026-12-29T02:14:47.447657Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Nền tảng HaloPSA buộc phải ngoại tuyến toàn bộ dịch vụ sau khi mã khai thác thực thi mã từ xa không cần đăng nhập bị công khai."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "1601dee3a8acf977",
+        "source_name": "The Record",
+        "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+        "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+        "published_at": "2026-12-28T16:45:00Z",
+        "summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
+        "fetched_at": "2026-12-29T02:14:47.586724Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Sàn giao dịch tiền điện tử Coinbase xác nhận sự cố bảo mật dẫn đến việc bị đánh cắp hơn 80 triệu USD vào ngày Giáng sinh."
+    },
+    {
+      "rank": 5,
+      "article": {
+        "id": "249f3643d3be4c97",
+        "source_name": "SecurityWeek",
+        "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+        "url": "https://securityweek.com/blackboard-breach-triggers-global-learning-platform-outage",
+        "published_at": "2026-12-28T09:04:53Z",
+        "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-29T02:14:47.831868Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Sự cố gián đoạn dịch vụ toàn cầu xảy ra với nền tảng giáo dục Blackboard do một đợt tấn công mạng xâm nhập hệ thống."
+    }
+  ],
+  "notes": "status=ok; model=gemini-3.6-flash; attempts=2; candidates_available=25; kept=5; hallucinated=0; duplicates=0; source_cap_dropped=1"
+}
