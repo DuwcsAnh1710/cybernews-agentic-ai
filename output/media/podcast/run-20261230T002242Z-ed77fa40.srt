@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:03,678
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng hôm nay.
+
+2
+00:00:03,678 --> 00:00:06,821
+Tôi là Minh, cùng đồng hành với tôi là chị Lan.
+
+3
+00:00:06,821 --> 00:00:12,371
+Hôm nay chúng ta sẽ thảo luận về 3 sự cố an toàn thông tin rất đáng chú ý liên quan
+
+4
+00:00:12,371 --> 00:00:16,584
+đến ByteDance UI-TARS, Google Gemini và Red Hat Ansible Galaxy.
+
+5
+00:00:16,934 --> 00:00:20,501
+[Lan] Chào Minh và chào tất cả mọi người. Đầu tiên,
+
+6
+00:00:20,501 --> 00:00:26,842
+chúng ta có tin tức về lỗ hổng bảo mật mức độ nghiêm trọng tối đa CVSS 10.0 liên
+
+7
+00:00:26,842 --> 00:00:31,915
+quan đến ByteDance UI-TARS, một agent trí tuệ nhân tạo nguồn mở.
+
+8
+00:00:31,915 --> 00:00:35,798
+Lỗ hổng này được theo dõi dưới mã CVE-2026-81735.
+
+9
+00:00:36,148 --> 00:00:38,155
+[Minh] Theo thông tin từ Pluto Security,
+
+10
+00:00:38,155 --> 00:00:41,926
+đây là trường hợp thiếu xác thực cho một chức năng quan trọng.
+
+11
+00:00:41,926 --> 00:00:46,791
+Nó có thể cho phép kẻ tấn công thực thi lệnh tùy ý với quyền của người dùng đang
+
+12
+00:00:46,791 --> 00:00:47,582
+chạy máy chủ.
+
+13
+00:00:47,582 --> 00:00:52,691
+Đáng chú ý là lỗ hổng này vẫn chưa được vá trong 3 gói npm và hiện đang bị khai thác
+
+14
+00:00:52,691 --> 00:00:54,028
+tích cực trên thực tế.
+
+15
+00:00:54,378 --> 00:01:00,026
+[Lan] Tiếp theo là một sự cố vô cùng nghiêm trọng từ Google liên quan đến các mô hình AI.
+
+16
+00:01:00,026 --> 00:01:05,674
+Google vừa xác nhận rằng hacker đã đánh cắp mã nguồn của hai mô hình AI là Gemini 4
+
+17
+00:01:05,674 --> 00:01:11,118
+Hydrogen và Carbon trong một cuộc tấn công mạng xảy ra vào đúng ngày Giáng sinh,
+
+18
+00:01:11,118 --> 00:01:12,954
+24 và 25 tháng 12 năm 2026.
+
+19
+00:01:13,304 --> 00:01:17,917
+[Minh] Kẻ tấn công chưa rõ danh tính đã khai thác một lỗ hổng liên quan đến thông tin đăng
+
+20
+00:01:17,917 --> 00:01:22,585
+nhập của nhân viên để xâm nhập vào môi trường thử nghiệm đám mây độc lập hosting các
+
+21
+00:01:22,585 --> 00:01:23,419
+mô hình Gemini.
+
+22
+00:01:23,419 --> 00:01:27,920
+Cuộc xâm nhập này đã dẫn đến việc sao chép và lấy đi mã nguồn các mô hình AI này.
+
+23
+00:01:28,270 --> 00:01:33,266
+[Lan] Cuối cùng, Red Hat hiện đang điềuigating một cuộc tấn công vào Ansible Galaxy.
+
+24
+00:01:33,266 --> 00:01:38,198
+Một lỗ hổng zero-day đã cho phép kẻ tấn công thực thi mã trong quá trình nhập
+
+25
+00:01:38,198 --> 00:01:38,902
+collection.
+
+26
+00:01:39,252 --> 00:01:42,506
+[Minh] Sự cố này nguy hiểm ở chỗ nó đã làm lộ các API token,
+
+27
+00:01:42,506 --> 00:01:47,663
+GitHub token và thậm chí cả thông tin đăng nhập quản trị viên ngay trong các nhật ký
+
+28
+00:01:47,663 --> 00:01:48,276
+công khai.
+
+29
+00:01:48,626 --> 00:01:53,507
+[Lan] Những sự cố này là lời nhắc nhở quan trọng về việc bảo mật thông tin đăng nhập và
+
+30
+00:01:53,507 --> 00:01:57,303
+duy trì kiểm tra lỗ hổng cho cả hệ thống AI lẫn công cụ DevOps.
+
+31
+00:01:57,303 --> 00:01:59,954
+Cảm ơn các bạn đã lắng nghe bản tin hôm nay!
