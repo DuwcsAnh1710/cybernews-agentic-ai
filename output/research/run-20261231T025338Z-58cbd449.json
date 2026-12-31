@@ -1,0 +1,70 @@
+{
+  "run_id": "run-20261231T025338Z-58cbd449",
+  "status": "insufficient",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "c31ad91e91a56981",
+        "source_name": "The Hacker News",
+        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "published_at": "2026-12-29T16:11:48Z",
+        "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+        "fetched_at": "2026-12-31T02:53:34.448344Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Google xác nhận cuộc tấn công mạng nhằm vào môi trường thử nghiệm đã làm rò rỉ mã nguồn của mô hình AI Gemini 4."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "730228ec4da37a71",
+        "source_name": "The Hacker News",
+        "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+        "published_at": "2026-12-30T15:18:58Z",
+        "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+        "fetched_at": "2026-12-31T02:53:34.448344Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Kẻ tấn công khai thác lỗ hổng nghiêm trọng trên Citrix NetScaler để chiếm đoạt trái phép 94 phiên làm việc chỉ trong vài giây."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "0b9c2a6b5fd9c876",
+        "source_name": "SecurityWeek",
+        "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+        "url": "https://securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities",
+        "published_at": "2026-12-30T17:34:33Z",
+        "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-31T02:53:35.199173Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "CISA bổ sung 7 lỗ hổng đang bị khai thác thực tế vào danh mục KEV và yêu cầu các tổ chức vá khẩn cấp."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "d1fadef91fe26a6d",
+        "source_name": "SecurityWeek",
+        "title": "Red Hat Investigating Ansible Galaxy Hack",
+        "url": "https://securityweek.com/red-hat-investigating-ansible-galaxy-hack",
+        "published_at": "2026-12-29T13:00:19Z",
+        "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+        "fetched_at": "2026-12-31T02:53:35.199173Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Red Hat đang điều tra sự cố Ansible Galaxy bị xâm nhập thông qua lỗ hổng zero-day làm lộ các token và thông tin đăng nhập."
+    }
+  ],
+  "notes": "insufficient items: requested 5, kept 4; candidates_available=30; hallucinated=0; duplicates=0; source_cap_dropped=6; model=gemini-3.6-flash; attempts=1"
+}

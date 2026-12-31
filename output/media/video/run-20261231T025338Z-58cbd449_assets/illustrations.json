@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "style": "hallmark-gouache",
+  "beats": {
+    "seg01_b1": {
+      "file": "seg01_b1.jpg",
+      "prompt": "a typewriter connected by thread to a small mechanical brass robot, papers with redacted lines. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a typewriter connected by thread to a small mechanical brass robot, papers with redacted lines",
+      "text": "Chào Minh và chào các độc giả. Đầu tiên là thông tin chấn động từ Google.",
+      "text_hash": "5a6e2fa2161c",
+      "provider": "pollinations"
+    },
+    "seg07_b1": {
+      "file": "seg07_b1.jpg",
+      "prompt": "a crack running through a stone wall, a small figure inspecting it with a lantern. Editorial illustration for a printed news magazine, gouache and coloured pencil on warm cream paper, muted earthy palette of ochre, brick vermilion, prussian blue and forest green, soft natural daylight, visible paper grain and brush texture, calm documentary composition at human scale, generous negative space. No text, no letters, no numbers, no logos, no watermarks, no neon, no glowing holograms, no sci-fi HUD, no hooded hacker.",
+      "brief": "a crack running through a stone wall, a small figure inspecting it with a lantern",
+      "text": "Cuối cùng, Red Hat đang điều tra một vụ tấn công vào Ansible Galaxy. Lỗ hổng zero-day đã cho phép kẻ tấn công thực thi mã trong quá trình nhập collection.",
+      "text_hash": "612072deb0af",
+      "provider": "pollinations"
+    }
+  }
+}

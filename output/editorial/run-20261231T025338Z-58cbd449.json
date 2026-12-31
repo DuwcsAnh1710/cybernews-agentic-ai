@@ -1,0 +1,274 @@
+{
+  "run_id": "run-20261231T025338Z-58cbd449",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin An ninh mạng: Tấn công mã nguồn Google Gemini, lỗ hổng Citrix NetScaler và hàng loạt cảnh báo bảo mật",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật các sự cố đáng chú ý gồm cuộc tấn công đánh cắp mã nguồn mô hình AI của Google, đợt khai thác diện rộng lỗ hổng nghiêm trọng trên Citrix NetScaler, cùng các cảnh báo khắc phục lỗ hổng khẩn cấp từ CISA và Red Hat. Tất cả chuyên gia và chuyên viên CNTT cần chú ý cập nhật bản vá kịp thời.",
+    "sections": [
+      {
+        "heading": "Google xác nhận cuộc tấn công đánh cắp mã nguồn mô hình AI Gemini 4",
+        "body": {
+          "text": "Google vừa tiết lộ một kẻ tấn công vô danh đã lợi dụng lỗ hổng liên quan đến thông tin đăng nhập (credential) của nhân viên để xâm nhập vào môi trường kiểm thử. Từ đó, thủ phạm đã đánh cắp các bản sao mã nguồn của Gemini 4 Hydrogen và Carbon. Sự cố xâm nhập mạng này diễn ra vào ngày 24 và 25 tháng 12 năm 2026, nhắm mục tiêu trực tiếp vào môi trường kiểm thử đám mây độc lập lưu trữ các mô hình Gemini.",
+          "cited_article_ids": [
+            "c31ad91e91a56981"
+          ]
+        }
+      },
+      {
+        "heading": "Khai thác hàng loạt lỗ hổng Citrix NetScaler chiếm đoạt quyền truy cập",
+        "body": {
+          "text": "Một chiến dịch khai thác diện rộng đã nhắm vào hàng nghìn điểm cuối Citrix NetScaler bằng cách sử dụng lỗ hổng bỏ qua xác thực (authentication bypass) CVE-2026-19490 với điểm CVSS 9.3. Theo SOCRadar, vụ việc diễn ra vào ngày 24 tháng 12 năm 2026, quét 9.337 điểm cuối Citrix NetScaler tại 69 quốc gia. Lỗ hổng này hiện đã được phát hành bản vá.",
+          "cited_article_ids": [
+            "730228ec4da37a71"
+          ]
+        }
+      },
+      {
+        "heading": "CISA yêu cầu cập nhật bản vá khẩn cấp cho 7 lỗ hổng đang bị khai thác",
+        "body": {
+          "text": "Cơ quan an ninh mạng CISA đã bổ sung thêm bảy lỗ hổng mới đang bị khai thác thực tế vào danh mục KEV (Known Exploited Vulnerabilities). Các lỗ hổng này ảnh hưởng đến các sản phẩm bao gồm GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000 và Rocket, yêu cầu các tổ chức thực hiện cập nhật bản vá ngay lập tức.",
+          "cited_article_ids": [
+            "0b9c2a6b5fd9c876"
+          ]
+        }
+      },
+      {
+        "heading": "Red Hat điều tra sự cố tấn công mạng nhắm vào Ansible Galaxy",
+        "body": {
+          "text": "Red Hat đang tiến hành điều tra sự cố xâm nhập trên Ansible Galaxy. Một lỗ hổng Zero-day (lỗ hổng chưa có bản vá) đã cho phép kẻ tấn công thực thi mã trong quá trình nhập bộ sưu tập (collection imports). Sự cố này khiến các mã định danh API tokens, GitHub tokens và thông tin đăng nhập quản trị viên (admin credentials) bị rò rỉ công khai trong các tệp nhật ký (logs).",
+          "cited_article_ids": [
+            "d1fadef91fe26a6d"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm tin An ninh mạng: Google bị mất mã nguồn Gemini 4 và loạt lỗ hổng nguy hiểm",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng hôm nay. Tôi là Minh, đồng hành cùng tôi là Lan. Hôm nay chúng ta sẽ điểm qua những sự cố bảo mật đáng chú ý vừa xảy ra.",
+          "cited_article_ids": [
+            "c31ad91e91a56981",
+            "730228ec4da37a71",
+            "0b9c2a6b5fd9c876",
+            "d1fadef91fe26a6d"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào các độc giả. Đầu tiên là thông tin chấn động từ Google. Họ vừa xác nhận hacker đã truy cập trái phép vào môi trường thử nghiệm và đánh cắp mã nguồn mô hình AI Gemini 4.",
+          "cited_article_ids": [
+            "c31ad91e91a56981"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy Lan. Sự cố xảy ra vào ngày 24 và 25 tháng 12 năm 2026. Hacker đã khai thác lỗ hổng liên quan đến thông tin đăng nhập của nhân viên để xâm nhập môi trường kiểm thử đám mây độc lập, lấy đi bản sao mã nguồn Gemini 4 Hydrogen và Carbon.",
+          "cited_article_ids": [
+            "c31ad91e91a56981"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Tiếp theo là chiến dịch tấn công hàng loạt nhắm vào Citrix NetScaler. SOCRadar cho biết hacker đã quét 9.337 điểm cuối tại 69 quốc gia vào ngày 24 tháng 12 năm 2026.",
+          "cited_article_ids": [
+            "730228ec4da37a71"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Lỗ hổng bị khai thác là CVE-2026-19490 với điểm CVSS 9.3, cho phép qua mặt xác thực. Đáng chú ý, hacker có thể chiếm tới 94 phiên truy cập trái phép chỉ trong vòng 8 giây!",
+          "cited_article_ids": [
+            "730228ec4da37a71"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chưa dừng lại ở đó, cơ quan CISA vừa đưa thêm 7 lỗ hổng đang bị khai thác vào danh mục KEV và yêu cầu các tổ chức cập nhật bản vá ngay lập tức.",
+          "cited_article_ids": [
+            "0b9c2a6b5fd9c876"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Các lỗ hổng này nằm trong những sản phẩm như GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000 và Rocket. Việc vá lỗi khẩn cấp là vô cùng bắt buộc.",
+          "cited_article_ids": [
+            "0b9c2a6b5fd9c876"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cuối cùng, Red Hat đang điều tra một vụ tấn công vào Ansible Galaxy. Lỗ hổng zero-day đã cho phép kẻ tấn công thực thi mã trong quá trình nhập collection.",
+          "cited_article_ids": [
+            "d1fadef91fe26a6d"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Hậu quả là các API token, GitHub token và thông tin đăng nhập quản trị viên đã bị lộ trong nhật ký công khai. Hãy luôn cảnh giác và cập nhật hệ thống thường xuyên nhé.",
+          "cited_article_ids": [
+            "d1fadef91fe26a6d"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cảm ơn mọi người đã theo dõi. Hãy chủ động bảo mật cho hệ thống của mình và hẹn gặp lại trong các tập tiếp theo!",
+          "cited_article_ids": [
+            "c31ad91e91a56981",
+            "730228ec4da37a71",
+            "0b9c2a6b5fd9c876",
+            "d1fadef91fe26a6d"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh báo An ninh mạng: Mã nguồn Gemini 4 bị đánh cắp và loạt sự cố cực hot",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO: BẢO MẬT BỎNG RÁP!",
+        "narration": {
+          "text": "Điểm qua những sự cố an ninh mạng nghiêm trọng nhất vừa diễn ra!",
+          "cited_article_ids": [
+            "c31ad91e91a56981",
+            "730228ec4da37a71",
+            "0b9c2a6b5fd9c876",
+            "d1fadef91fe26a6d"
+          ]
+        },
+        "duration_sec": 8.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "Google lộ mã nguồn Gemini 4 Hydrogen & Carbon!",
+        "narration": {
+          "text": "Google xác nhận hacker khai thác credential nhân viên, đánh cắp mã nguồn Gemini 4.",
+          "cited_article_ids": [
+            "c31ad91e91a56981"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "Citrix NetScaler: 94 phiên chiếm đoạt trong 8 giây!",
+        "narration": {
+          "text": "Khai thác lỗ hổng CVE-2026-19490 quét 9.337 endpoint tại 69 quốc gia.",
+          "cited_article_ids": [
+            "730228ec4da37a71"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "CISA yêu cầu vá khẩn cấp 7 lỗ hổng KEV!",
+        "narration": {
+          "text": "CISA bổ sung 7 lỗ hổng bị khai thác thực tế gồm GLPI, SonicWall, Rocket vào KEV.",
+          "cited_article_ids": [
+            "0b9c2a6b5fd9c876"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Red Hat Ansible Galaxy lộ API & GitHub Tokens!",
+        "narration": {
+          "text": "Lỗ hổng zero-day tại Ansible Galaxy làm rò rỉ token và credential quản trị.",
+          "cited_article_ids": [
+            "d1fadef91fe26a6d"
+          ]
+        },
+        "duration_sec": 14.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "CẬP NHẬT BẢN VÁ NGAY ĐỂ BẢO VỆ HỆ THỐNG!",
+        "narration": {
+          "text": "Kiểm tra và cập nhật bản vá ngay lập tức để giữ an toàn cho hệ thống của bạn!",
+          "cited_article_ids": [
+            "c31ad91e91a56981",
+            "730228ec4da37a71",
+            "0b9c2a6b5fd9c876",
+            "d1fadef91fe26a6d"
+          ]
+        },
+        "duration_sec": 8.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Cập nhật an ninh mạng nổi bật: Google lộ mã nguồn Gemini 4 do lộ thông tin đăng nhập; hàng nghìn thiết bị Citrix NetScaler bị quét và khai thác lỗ hổng CVE-2026-19490; CISA bổ sung 7 lỗ hổng khẩn cấp vào KEV; Red Hat điều tra sự cố lộ tokens và credentials trên Ansible Galaxy do lỗ hổng Zero-day. Hãy kiểm tra và cập nhật hệ thống ngay!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#Google",
+        "#Citrix",
+        "#RedHat",
+        "#CISA"
+      ],
+      "cited_article_ids": [
+        "c31ad91e91a56981",
+        "730228ec4da37a71",
+        "0b9c2a6b5fd9c876",
+        "d1fadef91fe26a6d"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Cập nhật các sự cố an toàn thông tin quan trọng nhất tuần này:\n1. Google xác nhận bị tấn công đánh cắp mã nguồn Gemini 4 Hydrogen và Carbon qua môi trường kiểm thử đám mây.\n2. Lỗ hổng bỏ qua xác thực CVE-2026-19490 trên Citrix NetScaler bị khai thác hàng loạt tại 69 quốc gia.\n3. CISA bổ sung 7 lỗ hổng đang bị khai thác (GLPI, SonicWall, Rocket,...) vào danh mục KEV.\n4. Red Hat điều tra lỗ hổng Zero-day trên Ansible Galaxy làm rò rỉ API tokens và admin credentials.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#TinTucTinHoc",
+        "#BaoMat"
+      ],
+      "cited_article_ids": [
+        "c31ad91e91a56981",
+        "730228ec4da37a71",
+        "0b9c2a6b5fd9c876",
+        "d1fadef91fe26a6d"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Tin an ninh mạng HOT: Mã nguồn Google Gemini 4 bị đánh cắp! Lỗ hổng Citrix NetScaler bị quét trên 69 quốc gia. CISA cảnh báo 7 lỗ hổng khẩn và Red Hat điều tra sự cố Ansible Galaxy.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#TinCongNghe",
+        "#BaoMat"
+      ],
+      "cited_article_ids": [
+        "c31ad91e91a56981",
+        "730228ec4da37a71",
+        "0b9c2a6b5fd9c876",
+        "d1fadef91fe26a6d"
+      ]
+    }
+  ]
+}

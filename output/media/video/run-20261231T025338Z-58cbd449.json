@@ -1,0 +1,972 @@
+{
+  "run_id": "run-20261231T025338Z-58cbd449",
+  "video_title": "Cảnh báo An ninh mạng: Mã nguồn Gemini 4 bị đánh cắp và loạt sự cố cực hot",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "width": 1080,
+  "height": 1920,
+  "voice": "vi-VN-NamMinhNeural",
+  "audio_source": "podcast-sliced",
+  "aesthetic": "hallmark-editorial-v2",
+  "under_one_minute": true,
+  "total_duration_sec": 53.736,
+  "scene_count": 5,
+  "preview_only": false,
+  "scenes": [
+    {
+      "scene_no": 1,
+      "speaker": "Lan",
+      "category_label": "Bản tin phân tích an ninh mạng",
+      "on_screen_text": "Google xác nhận cuộc tấn công đánh cắp mã nguồn mô hình AI Gemini 4",
+      "narration": "[Lan] Chào Minh và chào các độc giả. Đầu tiên là thông tin chấn động từ Google. Họ vừa xác nhận hacker đã truy cập trái phép vào môi trường thử nghiệm và đánh cắp mã nguồn mô hình AI Gemini 4.",
+      "duration_sec": 12.72,
+      "start_sec": 0.0,
+      "end_sec": 12.72,
+      "slide_image": "run-20261231T025338Z-58cbd449_scenes/scene_01.png",
+      "words": [
+        {
+          "w": "Chào",
+          "s": 0.18,
+          "e": 0.437
+        },
+        {
+          "w": "Minh",
+          "s": 0.437,
+          "e": 0.694
+        },
+        {
+          "w": "và",
+          "s": 0.694,
+          "e": 0.911
+        },
+        {
+          "w": "chào",
+          "s": 0.911,
+          "e": 1.168
+        },
+        {
+          "w": "các",
+          "s": 1.168,
+          "e": 1.405
+        },
+        {
+          "w": "độc",
+          "s": 1.405,
+          "e": 1.643
+        },
+        {
+          "w": "giả.",
+          "s": 1.643,
+          "e": 1.88
+        },
+        {
+          "w": "Đầu",
+          "s": 2.84,
+          "e": 3.077
+        },
+        {
+          "w": "tiên",
+          "s": 3.077,
+          "e": 3.333
+        },
+        {
+          "w": "là",
+          "s": 3.333,
+          "e": 3.551
+        },
+        {
+          "w": "thông",
+          "s": 3.551,
+          "e": 3.827
+        },
+        {
+          "w": "tin",
+          "s": 3.827,
+          "e": 4.064
+        },
+        {
+          "w": "chấn",
+          "s": 4.064,
+          "e": 4.32
+        },
+        {
+          "w": "động",
+          "s": 4.32,
+          "e": 4.577
+        },
+        {
+          "w": "từ",
+          "s": 4.577,
+          "e": 4.794
+        },
+        {
+          "w": "Google.",
+          "s": 4.794,
+          "e": 5.09
+        },
+        {
+          "w": "Họ",
+          "s": 6.06,
+          "e": 6.263
+        },
+        {
+          "w": "vừa",
+          "s": 6.263,
+          "e": 6.484
+        },
+        {
+          "w": "xác",
+          "s": 6.484,
+          "e": 6.705
+        },
+        {
+          "w": "nhận",
+          "s": 6.705,
+          "e": 6.944
+        },
+        {
+          "w": "hacker",
+          "s": 6.944,
+          "e": 7.22
+        },
+        {
+          "w": "đã",
+          "s": 7.22,
+          "e": 7.423
+        },
+        {
+          "w": "truy",
+          "s": 7.423,
+          "e": 7.663
+        },
+        {
+          "w": "cập",
+          "s": 7.663,
+          "e": 7.884
+        },
+        {
+          "w": "trái",
+          "s": 7.884,
+          "e": 8.123
+        },
+        {
+          "w": "phép",
+          "s": 8.123,
+          "e": 8.362
+        },
+        {
+          "w": "vào",
+          "s": 8.362,
+          "e": 8.584
+        },
+        {
+          "w": "môi",
+          "s": 8.584,
+          "e": 8.805
+        },
+        {
+          "w": "trường",
+          "s": 8.805,
+          "e": 9.081
+        },
+        {
+          "w": "thử",
+          "s": 9.081,
+          "e": 9.302
+        },
+        {
+          "w": "nghiệm",
+          "s": 9.302,
+          "e": 9.578
+        },
+        {
+          "w": "và",
+          "s": 9.578,
+          "e": 9.78
+        },
+        {
+          "w": "đánh",
+          "s": 9.78,
+          "e": 10.02
+        },
+        {
+          "w": "cắp",
+          "s": 10.02,
+          "e": 10.241
+        },
+        {
+          "w": "mã",
+          "s": 10.241,
+          "e": 10.444
+        },
+        {
+          "w": "nguồn",
+          "s": 10.444,
+          "e": 10.701
+        },
+        {
+          "w": "mô",
+          "s": 10.701,
+          "e": 10.904
+        },
+        {
+          "w": "hình",
+          "s": 10.904,
+          "e": 11.144
+        },
+        {
+          "w": "AI",
+          "s": 11.144,
+          "e": 11.346
+        },
+        {
+          "w": "Gemini",
+          "s": 11.346,
+          "e": 11.622
+        },
+        {
+          "w": "4.",
+          "s": 11.622,
+          "e": 11.89
+        }
+      ],
+      "illustrations": [
+        {
+          "file": "seg01_b1.jpg",
+          "start_sec": 0.0,
+          "end_sec": 5.71,
+          "caption": "Minh họa AI theo lời thoại, tạo bằng Pollinations Flux"
+        },
+        {
+          "file": null,
+          "start_sec": 5.71,
+          "end_sec": 12.72,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 2,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Khai thác hàng loạt lỗ hổng Citrix NetScaler chiếm đoạt quyền truy cập",
+      "narration": "[Lan] Tiếp theo là chiến dịch tấn công hàng loạt nhắm vào Citrix NetScaler. SOCRadar cho biết hacker đã quét 9.337 điểm cuối tại 69 quốc gia vào ngày 24 tháng 12 năm 2026.",
+      "duration_sec": 12.96,
+      "start_sec": 12.96,
+      "end_sec": 25.92,
+      "slide_image": "run-20261231T025338Z-58cbd449_scenes/scene_02.png",
+      "words": [
+        {
+          "w": "Tiếp",
+          "s": 0.21,
+          "e": 0.462
+        },
+        {
+          "w": "theo",
+          "s": 0.462,
+          "e": 0.714
+        },
+        {
+          "w": "là",
+          "s": 0.714,
+          "e": 0.927
+        },
+        {
+          "w": "chiến",
+          "s": 0.927,
+          "e": 1.198
+        },
+        {
+          "w": "dịch",
+          "s": 1.198,
+          "e": 1.45
+        },
+        {
+          "w": "tấn",
+          "s": 1.45,
+          "e": 1.682
+        },
+        {
+          "w": "công",
+          "s": 1.682,
+          "e": 1.934
+        },
+        {
+          "w": "hàng",
+          "s": 1.934,
+          "e": 2.186
+        },
+        {
+          "w": "loạt",
+          "s": 2.186,
+          "e": 2.438
+        },
+        {
+          "w": "nhắm",
+          "s": 2.438,
+          "e": 2.689
+        },
+        {
+          "w": "vào",
+          "s": 2.689,
+          "e": 2.922
+        },
+        {
+          "w": "Citrix",
+          "s": 2.922,
+          "e": 3.212
+        },
+        {
+          "w": "NetScaler.",
+          "s": 3.212,
+          "e": 3.56
+        },
+        {
+          "w": "SOCRadar",
+          "s": 4.57,
+          "e": 5.028
+        },
+        {
+          "w": "cho",
+          "s": 5.028,
+          "e": 5.352
+        },
+        {
+          "w": "biết",
+          "s": 5.352,
+          "e": 5.703
+        },
+        {
+          "w": "hacker",
+          "s": 5.703,
+          "e": 6.108
+        },
+        {
+          "w": "đã",
+          "s": 6.108,
+          "e": 6.405
+        },
+        {
+          "w": "quét",
+          "s": 6.405,
+          "e": 6.756
+        },
+        {
+          "w": "9.337",
+          "s": 6.756,
+          "e": 7.351
+        },
+        {
+          "w": "điểm",
+          "s": 7.351,
+          "e": 7.702
+        },
+        {
+          "w": "cuối",
+          "s": 7.702,
+          "e": 8.053
+        },
+        {
+          "w": "tại",
+          "s": 8.053,
+          "e": 8.377
+        },
+        {
+          "w": "69",
+          "s": 8.377,
+          "e": 8.796
+        },
+        {
+          "w": "quốc",
+          "s": 8.796,
+          "e": 9.147
+        },
+        {
+          "w": "gia",
+          "s": 9.147,
+          "e": 9.472
+        },
+        {
+          "w": "vào",
+          "s": 9.472,
+          "e": 9.796
+        },
+        {
+          "w": "ngày",
+          "s": 9.796,
+          "e": 10.147
+        },
+        {
+          "w": "24",
+          "s": 10.147,
+          "e": 10.566
+        },
+        {
+          "w": "tháng",
+          "s": 10.566,
+          "e": 10.944
+        },
+        {
+          "w": "12",
+          "s": 10.944,
+          "e": 11.363
+        },
+        {
+          "w": "năm",
+          "s": 11.363,
+          "e": 11.687
+        },
+        {
+          "w": "2026.",
+          "s": 11.687,
+          "e": 12.16
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 4.22,
+          "caption": "Ảnh minh họa biên tập"
+        },
+        {
+          "file": null,
+          "start_sec": 4.22,
+          "end_sec": 12.96,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 3,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "CISA yêu cầu cập nhật bản vá khẩn cấp cho 7 lỗ hổng đang bị khai thác",
+      "narration": "[Lan] Chưa dừng lại ở đó, cơ quan CISA vừa đưa thêm 7 lỗ hổng đang bị khai thác vào danh mục KEV và yêu cầu các tổ chức cập nhật bản vá ngay lập tức.",
+      "duration_sec": 8.976,
+      "start_sec": 26.16,
+      "end_sec": 35.136,
+      "slide_image": "run-20261231T025338Z-58cbd449_scenes/scene_03.png",
+      "words": [
+        {
+          "w": "Chưa",
+          "s": 0.22,
+          "e": 0.429
+        },
+        {
+          "w": "dừng",
+          "s": 0.429,
+          "e": 0.638
+        },
+        {
+          "w": "lại",
+          "s": 0.638,
+          "e": 0.832
+        },
+        {
+          "w": "ở",
+          "s": 0.832,
+          "e": 0.993
+        },
+        {
+          "w": "đó,",
+          "s": 0.993,
+          "e": 1.17
+        },
+        {
+          "w": "cơ",
+          "s": 1.48,
+          "e": 1.68
+        },
+        {
+          "w": "quan",
+          "s": 1.68,
+          "e": 1.917
+        },
+        {
+          "w": "CISA",
+          "s": 1.917,
+          "e": 2.153
+        },
+        {
+          "w": "vừa",
+          "s": 2.153,
+          "e": 2.372
+        },
+        {
+          "w": "đưa",
+          "s": 2.372,
+          "e": 2.59
+        },
+        {
+          "w": "thêm",
+          "s": 2.59,
+          "e": 2.827
+        },
+        {
+          "w": "7",
+          "s": 2.827,
+          "e": 3.091
+        },
+        {
+          "w": "lỗ",
+          "s": 3.091,
+          "e": 3.292
+        },
+        {
+          "w": "hổng",
+          "s": 3.292,
+          "e": 3.528
+        },
+        {
+          "w": "đang",
+          "s": 3.528,
+          "e": 3.765
+        },
+        {
+          "w": "bị",
+          "s": 3.765,
+          "e": 3.965
+        },
+        {
+          "w": "khai",
+          "s": 3.965,
+          "e": 4.202
+        },
+        {
+          "w": "thác",
+          "s": 4.202,
+          "e": 4.438
+        },
+        {
+          "w": "vào",
+          "s": 4.438,
+          "e": 4.657
+        },
+        {
+          "w": "danh",
+          "s": 4.657,
+          "e": 4.893
+        },
+        {
+          "w": "mục",
+          "s": 4.893,
+          "e": 5.112
+        },
+        {
+          "w": "KEV",
+          "s": 5.112,
+          "e": 5.33
+        },
+        {
+          "w": "và",
+          "s": 5.33,
+          "e": 5.53
+        },
+        {
+          "w": "yêu",
+          "s": 5.53,
+          "e": 5.749
+        },
+        {
+          "w": "cầu",
+          "s": 5.749,
+          "e": 5.967
+        },
+        {
+          "w": "các",
+          "s": 5.967,
+          "e": 6.186
+        },
+        {
+          "w": "tổ",
+          "s": 6.186,
+          "e": 6.386
+        },
+        {
+          "w": "chức",
+          "s": 6.386,
+          "e": 6.623
+        },
+        {
+          "w": "cập",
+          "s": 6.623,
+          "e": 6.841
+        },
+        {
+          "w": "nhật",
+          "s": 6.841,
+          "e": 7.078
+        },
+        {
+          "w": "bản",
+          "s": 7.078,
+          "e": 7.296
+        },
+        {
+          "w": "vá",
+          "s": 7.296,
+          "e": 7.497
+        },
+        {
+          "w": "ngay",
+          "s": 7.497,
+          "e": 7.733
+        },
+        {
+          "w": "lập",
+          "s": 7.733,
+          "e": 7.952
+        },
+        {
+          "w": "tức.",
+          "s": 7.952,
+          "e": 8.17
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 8.976,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    },
+    {
+      "scene_no": 4,
+      "speaker": "Lan",
+      "category_label": "Hồ sơ lỗ hổng và bản vá khẩn",
+      "on_screen_text": "Red Hat điều tra sự cố tấn công mạng nhắm vào Ansible Galaxy",
+      "narration": "[Lan] Cuối cùng, Red Hat đang điều tra một vụ tấn công vào Ansible Galaxy. Lỗ hổng zero-day đã cho phép kẻ tấn công thực thi mã trong quá trình nhập collection.",
+      "duration_sec": 10.368,
+      "start_sec": 35.376,
+      "end_sec": 45.744,
+      "slide_image": "run-20261231T025338Z-58cbd449_scenes/scene_04.png",
+      "words": [
+        {
+          "w": "Cuối",
+          "s": 0.25,
+          "e": 0.485
+        },
+        {
+          "w": "cùng,",
+          "s": 0.485,
+          "e": 0.72
+        },
+        {
+          "w": "Red",
+          "s": 1.07,
+          "e": 1.321
+        },
+        {
+          "w": "Hat",
+          "s": 1.321,
+          "e": 1.572
+        },
+        {
+          "w": "đang",
+          "s": 1.572,
+          "e": 1.844
+        },
+        {
+          "w": "điều",
+          "s": 1.844,
+          "e": 2.116
+        },
+        {
+          "w": "tra",
+          "s": 2.116,
+          "e": 2.367
+        },
+        {
+          "w": "một",
+          "s": 2.367,
+          "e": 2.618
+        },
+        {
+          "w": "vụ",
+          "s": 2.618,
+          "e": 2.848
+        },
+        {
+          "w": "tấn",
+          "s": 2.848,
+          "e": 3.099
+        },
+        {
+          "w": "công",
+          "s": 3.099,
+          "e": 3.371
+        },
+        {
+          "w": "vào",
+          "s": 3.371,
+          "e": 3.622
+        },
+        {
+          "w": "Ansible",
+          "s": 3.622,
+          "e": 3.957
+        },
+        {
+          "w": "Galaxy.",
+          "s": 3.957,
+          "e": 4.27
+        },
+        {
+          "w": "Lỗ",
+          "s": 5.22,
+          "e": 5.438
+        },
+        {
+          "w": "hổng",
+          "s": 5.438,
+          "e": 5.696
+        },
+        {
+          "w": "zero-day",
+          "s": 5.696,
+          "e": 6.013
+        },
+        {
+          "w": "đã",
+          "s": 6.013,
+          "e": 6.231
+        },
+        {
+          "w": "cho",
+          "s": 6.231,
+          "e": 6.469
+        },
+        {
+          "w": "phép",
+          "s": 6.469,
+          "e": 6.726
+        },
+        {
+          "w": "kẻ",
+          "s": 6.726,
+          "e": 6.945
+        },
+        {
+          "w": "tấn",
+          "s": 6.945,
+          "e": 7.183
+        },
+        {
+          "w": "công",
+          "s": 7.183,
+          "e": 7.44
+        },
+        {
+          "w": "thực",
+          "s": 7.44,
+          "e": 7.698
+        },
+        {
+          "w": "thi",
+          "s": 7.698,
+          "e": 7.936
+        },
+        {
+          "w": "mã",
+          "s": 7.936,
+          "e": 8.154
+        },
+        {
+          "w": "trong",
+          "s": 8.154,
+          "e": 8.431
+        },
+        {
+          "w": "quá",
+          "s": 8.431,
+          "e": 8.669
+        },
+        {
+          "w": "trình",
+          "s": 8.669,
+          "e": 8.947
+        },
+        {
+          "w": "nhập",
+          "s": 8.947,
+          "e": 9.204
+        },
+        {
+          "w": "collection.",
+          "s": 9.204,
+          "e": 9.58
+        }
+      ],
+      "illustrations": [
+        {
+          "file": "seg07_b1.jpg",
+          "start_sec": 0.0,
+          "end_sec": 10.368,
+          "caption": "Minh họa AI theo lời thoại, tạo bằng Pollinations Flux"
+        }
+      ]
+    },
+    {
+      "scene_no": 5,
+      "speaker": "Lan",
+      "category_label": "Bản tin phân tích an ninh mạng",
+      "on_screen_text": "Google xác nhận cuộc tấn công đánh cắp mã nguồn mô hình AI Gemini 4",
+      "narration": "[Lan] Cảm ơn mọi người đã theo dõi. Hãy chủ động bảo mật cho hệ thống của mình và hẹn gặp lại trong các tập tiếp theo!",
+      "duration_sec": 7.752,
+      "start_sec": 45.984,
+      "end_sec": 53.736,
+      "slide_image": "run-20261231T025338Z-58cbd449_scenes/scene_05.png",
+      "words": [
+        {
+          "w": "Cảm",
+          "s": 0.27,
+          "e": 0.514
+        },
+        {
+          "w": "ơn",
+          "s": 0.514,
+          "e": 0.738
+        },
+        {
+          "w": "mọi",
+          "s": 0.738,
+          "e": 0.983
+        },
+        {
+          "w": "người",
+          "s": 0.983,
+          "e": 1.267
+        },
+        {
+          "w": "đã",
+          "s": 1.267,
+          "e": 1.491
+        },
+        {
+          "w": "theo",
+          "s": 1.491,
+          "e": 1.756
+        },
+        {
+          "w": "dõi.",
+          "s": 1.756,
+          "e": 2.0
+        },
+        {
+          "w": "Hãy",
+          "s": 2.96,
+          "e": 3.167
+        },
+        {
+          "w": "chủ",
+          "s": 3.167,
+          "e": 3.373
+        },
+        {
+          "w": "động",
+          "s": 3.373,
+          "e": 3.597
+        },
+        {
+          "w": "bảo",
+          "s": 3.597,
+          "e": 3.804
+        },
+        {
+          "w": "mật",
+          "s": 3.804,
+          "e": 4.011
+        },
+        {
+          "w": "cho",
+          "s": 4.011,
+          "e": 4.217
+        },
+        {
+          "w": "hệ",
+          "s": 4.217,
+          "e": 4.407
+        },
+        {
+          "w": "thống",
+          "s": 4.407,
+          "e": 4.648
+        },
+        {
+          "w": "của",
+          "s": 4.648,
+          "e": 4.855
+        },
+        {
+          "w": "mình",
+          "s": 4.855,
+          "e": 5.078
+        },
+        {
+          "w": "và",
+          "s": 5.078,
+          "e": 5.268
+        },
+        {
+          "w": "hẹn",
+          "s": 5.268,
+          "e": 5.475
+        },
+        {
+          "w": "gặp",
+          "s": 5.475,
+          "e": 5.681
+        },
+        {
+          "w": "lại",
+          "s": 5.681,
+          "e": 5.888
+        },
+        {
+          "w": "trong",
+          "s": 5.888,
+          "e": 6.129
+        },
+        {
+          "w": "các",
+          "s": 6.129,
+          "e": 6.336
+        },
+        {
+          "w": "tập",
+          "s": 6.336,
+          "e": 6.542
+        },
+        {
+          "w": "tiếp",
+          "s": 6.542,
+          "e": 6.766
+        },
+        {
+          "w": "theo!",
+          "s": 6.766,
+          "e": 6.99
+        }
+      ],
+      "illustrations": [
+        {
+          "file": null,
+          "start_sec": 0.0,
+          "end_sec": 7.752,
+          "caption": "Ảnh minh họa biên tập"
+        }
+      ]
+    }
+  ],
+  "files": {
+    "video": "run-20261231T025338Z-58cbd449.mp4",
+    "subtitles": "run-20261231T025338Z-58cbd449.srt",
+    "metadata": "run-20261231T025338Z-58cbd449.json",
+    "cover": "run-20261231T025338Z-58cbd449_cover.png",
+    "hyperframes": "run-20261231T025338Z-58cbd449_hyperframes"
+  },
+  "created_at": "2026-12-31T03:02:15.239898+00:00"
+}
