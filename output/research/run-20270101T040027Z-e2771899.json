@@ -1,0 +1,70 @@
+{
+  "run_id": "run-20270101T040027Z-e2771899",
+  "status": "insufficient",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "31ef4a9a04c132ab",
+        "source_name": "The Hacker News",
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "published_at": "2026-12-31T08:48:35Z",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+        "fetched_at": "2027-01-01T04:00:23.997055Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "CISA bổ sung 8 lỗ hổng đang bị khai thác thực tế trong Trellix HX, VMware vCenter và PaperCut vào danh sách cảnh báo bắt buộc vá khẩn cấp."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "dfc2bca2489a669a",
+        "source_name": "The Hacker News",
+        "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+        "published_at": "2026-12-31T15:17:26Z",
+        "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+        "fetched_at": "2027-01-01T04:00:23.997055Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "ZeroTier bị xâm nhập hệ thống thông qua việc khai thác một lỗ hổng zero-day trong nền tảng Legacy Central, yêu cầu người dùng tạo lại mạng ảo."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "62cc0500f0e576bd",
+        "source_name": "SecurityWeek",
+        "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+        "url": "https://securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
+        "published_at": "2026-12-30T08:22:42Z",
+        "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+        "fetched_at": "2027-01-01T04:00:24.300037Z",
+        "topics_matched": [
+          "vulnerability"
+        ]
+      },
+      "relevance_reason": "Một lỗ hổng mức độ nghiêm trọng tối đa trong agent AI UI-TARS của ByteDance đang bị kẻ tấn công khai thác do bản vá chưa được cập nhật lên NPM."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "a2dd5157b902480a",
+        "source_name": "SecurityWeek",
+        "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+        "url": "https://securityweek.com/oscar-health-data-breach-impacts-8-1-million-people",
+        "published_at": "2026-12-30T09:06:43Z",
+        "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+        "fetched_at": "2027-01-01T04:00:24.300037Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Công ty bảo hiểm Oscar Health chịu ảnh hưởng bởi vụ rò rỉ dữ liệu nghiêm trọng làm rò rỉ thông tin cá nhân và số An sinh Xã hội của 8,1 triệu người."
+    }
+  ],
+  "notes": "insufficient items: requested 5, kept 4; candidates_available=30; hallucinated=0; duplicates=0; source_cap_dropped=6; model=gemini-3.6-flash; attempts=4"
+}

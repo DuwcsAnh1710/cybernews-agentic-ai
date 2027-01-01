@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:04,659
+[Minh] Chào mừng các bạn quay trở lại với điểm tin an ninh mạng! Tôi là Minh,
+
+2
+00:00:04,659 --> 00:00:10,117
+và hôm nay chúng ta sẽ cập nhật những tin tức bảo mật rất đáng chú ý liên quan đến
+
+3
+00:00:10,117 --> 00:00:12,912
+CISA, ZeroTier, ByteDance và Oscar Health.
+
+4
+00:00:13,262 --> 00:00:15,468
+[Lan] Chào Minh và chào quý độc giả!
+
+5
+00:00:15,468 --> 00:00:21,205
+Tin tức đầu tiên đến từ Cơ quan An ninh Cơ sở hạ tầng và An ninh mạng Mỹ CISA.
+
+6
+00:00:21,205 --> 00:00:26,942
+Họ vừa bổ sung 8 lỗ hổng đang bị khai thác tích cực vào danh mục KEV của mình.
+
+7
+00:00:27,292 --> 00:00:33,910
+[Minh] Đúng vậy Lan. Các lỗ hổng này ảnh hưởng trực tiếp đến Trellix HX Console,
+
+8
+00:00:33,910 --> 00:00:38,533
+Broadcom VMware vCenter và PaperCut NG cũng như MF.
+
+9
+00:00:38,533 --> 00:00:46,057
+Đáng chú ý có lỗ hổng CVE-2026-107101 trên Trellix HX Console với điểm CVSS lên tới
+
+10
+00:00:46,057 --> 00:00:46,420
+9.2.
+
+11
+00:00:46,770 --> 00:00:51,513
+[Lan] Đó quả là một điểm số rất cao! Tiếp theo là thông tin từ ZeroTier.
+
+12
+00:00:51,513 --> 00:00:57,334
+Họ vừa công khai một vụ xâm nhập hệ thống liên quan đến lỗ hổng zero-day nghi vấn
+
+13
+00:00:57,334 --> 00:00:59,418
+trên nền tảng Legacy Central.
+
+14
+00:00:59,768 --> 00:01:04,790
+[Minh] ZeroTier cho biết sự cố diễn ra từ ngày 18 đến 22 tháng 12 năm 2026.
+
+15
+00:01:04,790 --> 00:01:09,590
+Kẻ tấn công đã truy cập trái phép vào mạng nội bộ, cơ sở dữ liệu,
+
+16
+00:01:09,590 --> 00:01:14,021
+một số dữ liệu thanh toán và có thể cả kho lưu trữ mã nguồn.
+
+17
+00:01:14,021 --> 00:01:17,936
+ZeroTier khuyên người dùng nên tạo lại mạng của mình.
+
+18
+00:01:18,286 --> 00:01:19,676
+[Lan] Chuyển sang mảng AI,
+
+19
+00:01:19,676 --> 00:01:25,516
+một lỗ hổng nghiêm trọng mức tối đa trong mã nguồn UI-TARS của ByteDance AI Agent đã
+
+20
+00:01:25,516 --> 00:01:26,906
+bị tấn công thực tế.
+
+21
+00:01:26,906 --> 00:01:32,537
+Điều đáng nói là dù bản sửa lỗi đã có trong mã nguồn nhưng lại chưa từng được đẩy
+
+22
+00:01:32,537 --> 00:01:33,094
+lên NPM.
+
+23
+00:01:33,444 --> 00:01:37,225
+[Minh] Một sơ suất trong khâu phát hành bản vá rất nguy hiểm!
+
+24
+00:01:37,225 --> 00:01:39,955
+Cuối cùng là thông tin về Oscar Health.
+
+25
+00:01:39,955 --> 00:01:45,276
+Công ty này vừa trải qua các vụ rò rỉ dữ liệu ảnh hưởng tới 8,1 triệu người.
+
+26
+00:01:45,626 --> 00:01:48,755
+[Lan] Dữ liệu bị đánh cắp bao gồm thông tin liên hệ,
+
+27
+00:01:48,755 --> 00:01:53,449
+số Bảo hiểm Xã hội và chi tiết bảo hiểm y tế qua ba sự cố riêng biệt.
+
+28
+00:01:53,449 --> 00:01:56,714
+Đây là lời cảnh báo lớn về bảo mật dữ liệu y tế.
+
+29
+00:01:57,064 --> 00:02:03,025
+[Minh] Cảm ơn Lan. Hãy luôn cập nhật các bản vá và kiểm tra kỹ lưỡng hệ thống của bạn.
+
+30
+00:02:03,025 --> 00:02:05,968
+Hẹn gặp lại các bạn trong số tiếp theo!

@@ -1,0 +1,267 @@
+{
+  "run_id": "run-20270101T040027Z-e2771899",
+  "language": "vi",
+  "digest": {
+    "title": "Điểm tin an ninh mạng: CISA cảnh báo các lỗ hổng bị khai thác, sự cố tại ZeroTier, ByteDance và Oscar Health",
+    "intro": "Bản tin an ninh mạng hôm nay cập nhật các thông tin quan trọng về các lỗ hổng đang bị khai thác tích cực do CISA cảnh báo, sự cố xâm nhập hệ thống tại ZeroTier liên quan đến lỗ hổng zero-day, rủi ro nghiêm trọng từ đại lý AI của ByteDance và các vụ rò rỉ dữ liệu quy mô lớn tại Oscar Health. Các sự kiện này nhấn mạnh tầm quan trọng của việc quản lý lỗ hổng và bảo mật dữ liệu.",
+    "sections": [
+      {
+        "heading": "CISA bổ sung 8 lỗ hổng đang bị khai thác vào danh mục KEV",
+        "body": {
+          "text": "Cơ quan An ninh mạng và Hạ tầng Mỹ (CISA) đã bổ sung 8 lỗ hổng an ninh ảnh hưởng đến Trellix HX Console, Broadcom VMware vCenter, cũng như PaperCut NG và MF vào danh mục Lỗ hổng bị Khai thác đã biết (Known Exploited Vulnerabilities - KEV). Quyết định này dựa trên bằng chứng về việc các lỗ hổng (vulnerability - điểm yếu an ninh) đang bị tấn công thực tế, trong đó có lỗ hổng CVE-2026-107101 trên Trellix HX Console với điểm CVSS là 9.2.",
+          "cited_article_ids": [
+            "31ef4a9a04c132ab"
+          ]
+        }
+      },
+      {
+        "heading": "ZeroTier bị xâm nhập qua nghi vấn lỗ hổng Zero-Day",
+        "body": {
+          "text": "ZeroTier đã công bố chi tiết về một vụ vi phạm an ninh liên quan đến truy cập trái phép vào hệ thống thông qua nghi vấn lỗ hổng zero-day (lỗ hổng chưa có bản vá) trên nền tảng Legacy Central. Sự cố diễn ra từ ngày 18 đến 22 tháng 12 năm 2026, nhắm vào mạng nội bộ, cơ sở dữ liệu, thông tin thanh toán hạn chế và có thể cả kho lưu trữ mã nguồn. Công ty kêu gọi người dùng tạo lại mạng của họ để đảm bảo an toàn.",
+          "cited_article_ids": [
+            "dfc2bca2489a669a"
+          ]
+        }
+      },
+      {
+        "heading": "Lỗ hổng nghiêm trọng trên ByteDance AI Agent bị khai thác",
+        "body": {
+          "text": "Một lỗ hổng ở mức độ nghiêm trọng tối đa (max-severity) liên quan đến AI Agent (đại lý trí tuệ nhân tạo) của ByteDance đã bị các cuộc tấn công khai thác. Lỗ hổng này đã được sửa trong mã nguồn UI-TARS, tuy nhiên bản vá chưa bao giờ được đẩy lên kho quản lý gói NPM, khiến người dùng đối mặt với rủi ro an ninh mạng.",
+          "cited_article_ids": [
+            "62cc0500f0e576bd"
+          ]
+        }
+      },
+      {
+        "heading": "Oscar Health gặp sự cố rò rỉ dữ liệu ảnh hưởng 8.1 triệu người",
+        "body": {
+          "text": "Các sự cố rò rỉ dữ liệu tại Oscar Health đã ảnh hưởng đến 8.1 triệu người dùng. Thông tin liên hệ, số An sinh Xã hội và thông tin chi tiết về bảo hiểm y tế đã bị lấy cắp trong ba sự cố riêng biệt, gây ra ảnh hưởng lớn đến bảo mật thông tin cá nhân.",
+          "cited_article_ids": [
+            "a2dd5157b902480a"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm tin an ninh mạng: Từ lỗ hổng CISA đến sự cố của ZeroTier và ByteDance",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn quay trở lại với điểm tin an ninh mạng! Tôi là Minh, và hôm nay chúng ta sẽ cập nhật những tin tức bảo mật rất đáng chú ý liên quan đến CISA, ZeroTier, ByteDance và Oscar Health.",
+          "cited_article_ids": [
+            "31ef4a9a04c132ab",
+            "dfc2bca2489a669a",
+            "62cc0500f0e576bd",
+            "a2dd5157b902480a"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào quý độc giả! Tin tức đầu tiên đến từ Cơ quan An ninh Cơ sở hạ tầng và An ninh mạng Mỹ CISA. Họ vừa bổ sung 8 lỗ hổng đang bị khai thác tích cực vào danh mục KEV của mình.",
+          "cited_article_ids": [
+            "31ef4a9a04c132ab"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy Lan. Các lỗ hổng này ảnh hưởng trực tiếp đến Trellix HX Console, Broadcom VMware vCenter và PaperCut NG cũng như MF. Đáng chú ý có lỗ hổng CVE-2026-107101 trên Trellix HX Console với điểm CVSS lên tới 9.2.",
+          "cited_article_ids": [
+            "31ef4a9a04c132ab"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Đó quả là một điểm số rất cao! Tiếp theo là thông tin từ ZeroTier. Họ vừa công khai một vụ xâm nhập hệ thống liên quan đến lỗ hổng zero-day nghi vấn trên nền tảng Legacy Central.",
+          "cited_article_ids": [
+            "dfc2bca2489a669a"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "ZeroTier cho biết sự cố diễn ra từ ngày 18 đến 22 tháng 12 năm 2026. Kẻ tấn công đã truy cập trái phép vào mạng nội bộ, cơ sở dữ liệu, một số dữ liệu thanh toán và có thể cả kho lưu trữ mã nguồn. ZeroTier khuyên người dùng nên tạo lại mạng của mình.",
+          "cited_article_ids": [
+            "dfc2bca2489a669a"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chuyển sang mảng AI, một lỗ hổng nghiêm trọng mức tối đa trong mã nguồn UI-TARS của ByteDance AI Agent đã bị tấn công thực tế. Điều đáng nói là dù bản sửa lỗi đã có trong mã nguồn nhưng lại chưa từng được đẩy lên NPM.",
+          "cited_article_ids": [
+            "62cc0500f0e576bd"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Một sơ suất trong khâu phát hành bản vá rất nguy hiểm! Cuối cùng là thông tin về Oscar Health. Công ty này vừa trải qua các vụ rò rỉ dữ liệu ảnh hưởng tới 8,1 triệu người.",
+          "cited_article_ids": [
+            "a2dd5157b902480a"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Dữ liệu bị đánh cắp bao gồm thông tin liên hệ, số Bảo hiểm Xã hội và chi tiết bảo hiểm y tế qua ba sự cố riêng biệt. Đây là lời cảnh báo lớn về bảo mật dữ liệu y tế.",
+          "cited_article_ids": [
+            "a2dd5157b902480a"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Cảm ơn Lan. Hãy luôn cập nhật các bản vá và kiểm tra kỹ lưỡng hệ thống của bạn. Hẹn gặp lại các bạn trong số tiếp theo!",
+          "cited_article_ids": [
+            "31ef4a9a04c132ab",
+            "dfc2bca2489a669a",
+            "62cc0500f0e576bd",
+            "a2dd5157b902480a"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo Nóng Bảo Mật: CISA, ZeroTier, ByteDance và Oscar Health",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO BẢO MẬT MỚI NHẤT",
+        "narration": {
+          "text": "Cập nhật nhanh các sự cố an ninh mạng nghiêm trọng vừa được ghi nhận!",
+          "cited_article_ids": [
+            "31ef4a9a04c132ab",
+            "dfc2bca2489a669a",
+            "62cc0500f0e576bd",
+            "a2dd5157b902480a"
+          ]
+        },
+        "duration_sec": 5.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "CISA thêm 8 lỗ hổng vào KEV",
+        "narration": {
+          "text": "CISA bổ sung 8 lỗ hổng bị khai thác thực tế trên Trellix HX, VMware vCenter và PaperCut, trong đó CVE-2026-107101 đạt CVSS 9.2.",
+          "cited_article_ids": [
+            "31ef4a9a04c132ab"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "ZeroTier bị tấn công Zero-Day",
+        "narration": {
+          "text": "ZeroTier lộ dữ liệu nội bộ và thanh toán do sự cố zero-day từ 18 đến 22 tháng 12 năm 2026. Người dùng được khuyến cáo tạo lại mạng.",
+          "cited_article_ids": [
+            "dfc2bca2489a669a"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "ByteDance AI Agent bị khai thác",
+        "narration": {
+          "text": "Lỗ hổng nghiêm trọng tối đa trong UI-TARS của ByteDance đã bị tấn công vì bản vá chưa được đẩy lên NPM.",
+          "cited_article_ids": [
+            "62cc0500f0e576bd"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "Oscar Health rò rỉ 8,1 triệu hồ sơ",
+        "narration": {
+          "text": "Oscar Health lộ dữ liệu của 8,1 triệu người gồm số Bảo hiểm Xã hội và thông tin y tế qua 3 vụ việc.",
+          "cited_article_ids": [
+            "a2dd5157b902480a"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "Theo dõi để cập nhật tin bảo mật!",
+        "narration": {
+          "text": "Hãy luôn vá lỗ hổng kịp thời và theo dõi kênh để cập nhật tin tức an ninh mạng mới nhất!",
+          "cited_article_ids": [
+            "31ef4a9a04c132ab",
+            "dfc2bca2489a669a",
+            "62cc0500f0e576bd",
+            "a2dd5157b902480a"
+          ]
+        },
+        "duration_sec": 10.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "🔴 CẬP NHẬT AN NINH MẠNG MỚI NHẤT\n\n- CISA thêm 8 lỗ hổng trên Trellix HX, VMware vCenter và PaperCut vào danh mục KEV do bị khai thác tích cực.\n- ZeroTier cảnh báo bị xâm nhập qua nghi vấn lỗ hổng zero-day trên Legacy Central, khuyến cáo người dùng tạo lại mạng.\n- Lỗ hổng mức độ tối đa trên ByteDance AI Agent bị khai thác do bản vá UI-TARS chưa được cập nhật lên NPM.\n- Oscar Health bị rò rỉ dữ liệu làm ảnh hưởng 8.1 triệu người qua 3 sự cố.\n\nChi tiết xem tại bản tin!",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#CISA",
+        "#ZeroTier",
+        "#ByteDance",
+        "#OscarHealth"
+      ],
+      "cited_article_ids": [
+        "31ef4a9a04c132ab",
+        "dfc2bca2489a669a",
+        "62cc0500f0e576bd",
+        "a2dd5157b902480a"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Điểm tin An ninh mạng mới nhất:\n\n1. CISA bổ sung 8 lỗ hổng bị khai thác tích cực ảnh hưởng đến Trellix HX Console (gồm CVE-2026-107101), VMware vCenter và PaperCut vào danh mục KEV.\n2. ZeroTier công bố vi phạm an ninh từ 18-22/12/2026 liên quan đến nghi vấn zero-day trên Legacy Central, ảnh hưởng dữ liệu nội bộ và mã nguồn.\n3. Lỗ hổng nghiêm trọng trên ByteDance AI Agent bị tấn công khai thác do bản sửa lỗi trong mã nguồn UI-TARS chưa được phát hành trên NPM.\n4. Oscar Health chịu 3 vụ rò rỉ dữ liệu riêng biệt làm lộ số An sinh Xã hội và thông tin y tế của 8.1 triệu người.\n\nCảm ơn bạn đã theo dõi!",
+      "hashtags": [
+        "#TinTucAnNinhMang",
+        "#CISA",
+        "#ZeroTier",
+        "#ByteDance",
+        "#OscarHealth"
+      ],
+      "cited_article_ids": [
+        "31ef4a9a04c132ab",
+        "dfc2bca2489a669a",
+        "62cc0500f0e576bd",
+        "a2dd5157b902480a"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cập nhật an ninh mạng: CISA bổ sung 8 lỗ hổng KEV; ZeroTier bị vi phạm do nghi vấn zero-day; Lỗ hổng ByteDance AI Agent bị khai thác vì thiếu bản vá NPM; Oscar Health rò rỉ dữ liệu 8.1 triệu người.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#CyberSecurity",
+        "#TinTuc"
+      ],
+      "cited_article_ids": [
+        "31ef4a9a04c132ab",
+        "dfc2bca2489a669a",
+        "62cc0500f0e576bd",
+        "a2dd5157b902480a"
+      ]
+    }
+  ]
+}
