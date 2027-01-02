@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:04,396
+[Minh] Chào mừng các bạn đến với bản tin an ninh mạng hôm nay! Tôi là Minh,
+
+2
+00:00:04,396 --> 00:00:09,696
+và hôm nay chúng ta sẽ điểm qua những sự cố bảo mật cực kỳ đáng chú ý vừa diễn ra.
+
+3
+00:00:10,046 --> 00:00:14,339
+[Lan] Chào Minh và chào khán giả. Đầu tiên là tin tức về d0wnp0ur,
+
+4
+00:00:14,339 --> 00:00:20,207
+chuỗi khai thác đầu tiên nhắm vào iOS 27 thông qua trình duyệt Safari mà không cần
+
+5
+00:00:20,207 --> 00:00:21,710
+người dùng tương tác.
+
+6
+00:00:22,060 --> 00:00:23,105
+[Minh] Đúng vậy Lan,
+
+7
+00:00:23,105 --> 00:00:29,617
+d0wnp0ur dựa trên chuỗi khai thác sl0pra1n và lợi dụng lỗ hổng CVE-2026-132519 để
+
+8
+00:00:29,617 --> 00:00:33,717
+lây nhiễm thiết bị thông qua các trang web bị hack,
+
+9
+00:00:33,717 --> 00:00:36,772
+theo báo cáo từ iVerify và Report URI.
+
+10
+00:00:37,122 --> 00:00:42,621
+[Lan] Không chỉ thiết bị di động, các nền tảng quản lý cũng đang bị tấn công.
+
+11
+00:00:42,621 --> 00:00:49,050
+CISA vừa đưa lỗ hổng CVE-2026-160777 trên nền tảng HaloPSA vào danh mục KEV vì đang
+
+12
+00:00:49,050 --> 00:00:50,754
+bị khai thác tích cực.
+
+13
+00:00:51,104 --> 00:00:56,351
+[Minh] Lỗ hổng này được gọi là Halo2Shell với điểm CVSS v4 là 9.3.
+
+14
+00:00:56,351 --> 00:01:03,643
+CISA yêu cầu các cơ quan liên bang Mỹ phải áp dụng bản vá trước ngày 3 tháng 1 năm
+
+15
+00:01:03,643 --> 00:01:04,088
+2027.
+
+16
+00:01:04,438 --> 00:01:05,520
+[Lan] Bên cạnh đó,
+
+17
+00:01:05,520 --> 00:01:12,917
+VMware vCenter cũng ghi nhận lỗ hổng thứ ba bị khai thác trong vòng hai tháng qua.
+
+18
+00:01:12,917 --> 00:01:14,902
+Đó là CVE-2026-149566.
+
+19
+00:01:15,252 --> 00:01:21,644
+[Minh] CVE-2026-149566 là lỗi chèn lệnh có xác thực mức độ nghiêm trọng cao trong quy trình
+
+20
+00:01:21,644 --> 00:01:24,612
+sendmail, cho phép thực thi lệnh tùy ý.
+
+21
+00:01:24,962 --> 00:01:26,816
+[Lan] Cuối cùng là sự cố tại Pháp.
+
+22
+00:01:26,816 --> 00:01:32,379
+Chính phủ Pháp đã phải gỡ bỏ trang web thuế và tạm dừng ứng dụng giấy phép lái xe do
+
+23
+00:01:32,379 --> 00:01:33,770
+một vụ xâm nhập mạng.
+
+24
+00:01:34,120 --> 00:01:38,906
+[Minh] Thủ tướng Sébastien Lecornu cảnh báo đây là làn sóng tấn công mạng chưa từng có đang
+
+25
+00:01:38,906 --> 00:01:40,672
+làm gián đoạn các dịch vụ công.
+
+26
+00:01:41,022 --> 00:01:44,200
+[Lan] Cảm ơn các bạn đã lắng nghe bản tin hôm nay.
+
+27
+00:01:44,200 --> 00:01:48,606
+Hãy luôn theo dõi và áp dụng các bản vá bảo mật kịp thời nhé!

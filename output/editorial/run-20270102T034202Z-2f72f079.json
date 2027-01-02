@@ -1,0 +1,279 @@
+{
+  "run_id": "run-20270102T034202Z-2f72f079",
+  "language": "vi",
+  "digest": {
+    "title": "Bản tin An toàn thông tin: Khai thác iOS, lỗ hổng HaloPSA, VMware và tấn công mạng tại Pháp",
+    "intro": "Bản tin an toàn thông tin cập nhật các mối đe dọa an ninh mạng nổi bật mới nhất. Nội dung bao gồm mã khai thác d0wnp0ur nhắm vào iOS, chỉ thị vá lỗ hổng HaloPSA từ CISA, lỗ hổng mới trên VMware vCenter và sự cố tấn công mạng quy mô lớn tại Pháp.",
+    "sections": [
+      {
+        "heading": "Bộ công cụ khai thác d0wnp0ur nhắm vào người dùng iOS 27",
+        "body": {
+          "text": "Theo các phát hiện mới từ iVerify và Report URI, chuỗi mã khai thác (exploit chain - chuỗi các lỗ hổng liên tiếp để xâm nhập hệ thống) đầu tiên nhắm vào iOS 27 mang tên d0wnp0ur đã xuất hiện. Kẻ đe dọa đang chủ động sử dụng nó để lây nhiễm mục tiêu thông qua trình duyệt web Safari của Apple mà không cần tương tác của người dùng. Bộ công cụ d0wnp0ur dựa trên chuỗi khai thác sl0pra1n và tận dụng lỗ hổng hoạt động CVE-2026-132519.",
+          "cited_article_ids": [
+            "139acd1180ef1a2e"
+          ]
+        }
+      },
+      {
+        "heading": "CISA yêu cầu các cơ quan khắc phục lỗ hổng HaloPSA",
+        "body": {
+          "text": "Cơ quan An ninh mạng và Hạ tầng Mỹ (CISA) xác nhận các tác nhân đe dọa đang tích cực khai thác lỗ hổng bảo mật CVE-2026-160777 (còn gọi là Halo2Shell với điểm CVSS v4 là 9.3) trên nền tảng HaloPSA. CISA đã thêm lỗ hổng này vào danh mục Lỗ hổng bị khai thác đã biết (KEV) và yêu cầu các cơ quan liên bang hoàn tất khắc phục trước ngày January 3, 2027.",
+          "cited_article_ids": [
+            "be7ca6734dad1b28"
+          ]
+        }
+      },
+      {
+        "heading": "Cảnh báo lỗ hổng VMware vCenter bị khai thác thực tế",
+        "body": {
+          "text": "Lỗ hổng CVE-2026-149566 là một lỗ hổng chèn lệnh đã xác thực (authenticated command injection) nghiêm trọng trong quy trình làm việc sendmail của VMware vCenter. Lỗ hổng này có thể dẫn đến việc thực thi lệnh tùy ý (arbitrary command execution) và là lỗi thứ ba trên VMware vCenter được ghi nhận bị khai thác trong vòng hai tháng.",
+          "cited_article_ids": [
+            "f6f8cebbd5ec4667"
+          ]
+        }
+      },
+      {
+        "heading": "Pháp tạm ngưng nhiều dịch vụ công trực tuyến do bị tấn công mạng",
+        "body": {
+          "text": "Chính phủ Pháp đã đưa trang web thuế ngoại tuyến và tạm dừng các ứng dụng cấp giấy phép lái xe sau một sự cố xâm nhập mạng. Thủ tướng Sébastien Lecornu cảnh báo rằng một làn sóng tấn công mạng chưa từng có đang làm gián đoạn nghiêm trọng các dịch vụ công của quốc gia.",
+          "cited_article_ids": [
+            "04f8201cc3bb778d"
+          ]
+        }
+      }
+    ]
+  },
+  "podcast": {
+    "title": "Điểm Tin An Ninh Mạng: Từ iOS, HaloPSA Đến Hệ Thống Công Tại Pháp",
+    "segments": [
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Chào mừng các bạn đến với bản tin an ninh mạng hôm nay! Tôi là Minh, và hôm nay chúng ta sẽ điểm qua những sự cố bảo mật cực kỳ đáng chú ý vừa diễn ra.",
+          "cited_article_ids": [
+            "139acd1180ef1a2e",
+            "be7ca6734dad1b28",
+            "f6f8cebbd5ec4667",
+            "04f8201cc3bb778d"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Chào Minh và chào khán giả. Đầu tiên là tin tức về d0wnp0ur, chuỗi khai thác đầu tiên nhắm vào iOS 27 thông qua trình duyệt Safari mà không cần người dùng tương tác.",
+          "cited_article_ids": [
+            "139acd1180ef1a2e"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Đúng vậy Lan, d0wnp0ur dựa trên chuỗi khai thác sl0pra1n và lợi dụng lỗ hổng CVE-2026-132519 để lây nhiễm thiết bị thông qua các trang web bị hack, theo báo cáo từ iVerify và Report URI.",
+          "cited_article_ids": [
+            "139acd1180ef1a2e"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Không chỉ thiết bị di động, các nền tảng quản lý cũng đang bị tấn công. CISA vừa đưa lỗ hổng CVE-2026-160777 trên nền tảng HaloPSA vào danh mục KEV vì đang bị khai thác tích cực.",
+          "cited_article_ids": [
+            "be7ca6734dad1b28"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Lỗ hổng này được gọi là Halo2Shell với điểm CVSS v4 là 9.3. CISA yêu cầu các cơ quan liên bang Mỹ phải áp dụng bản vá trước ngày 3 tháng 1 năm 2027.",
+          "cited_article_ids": [
+            "be7ca6734dad1b28"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Bên cạnh đó, VMware vCenter cũng ghi nhận lỗ hổng thứ ba bị khai thác trong vòng hai tháng qua. Đó là CVE-2026-149566.",
+          "cited_article_ids": [
+            "f6f8cebbd5ec4667"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "CVE-2026-149566 là lỗi chèn lệnh có xác thực mức độ nghiêm trọng cao trong quy trình sendmail, cho phép thực thi lệnh tùy ý.",
+          "cited_article_ids": [
+            "f6f8cebbd5ec4667"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cuối cùng là sự cố tại Pháp. Chính phủ Pháp đã phải gỡ bỏ trang web thuế và tạm dừng ứng dụng giấy phép lái xe do một vụ xâm nhập mạng.",
+          "cited_article_ids": [
+            "04f8201cc3bb778d"
+          ]
+        }
+      },
+      {
+        "speaker": "Minh",
+        "line": {
+          "text": "Thủ tướng Sébastien Lecornu cảnh báo đây là làn sóng tấn công mạng chưa từng có đang làm gián đoạn các dịch vụ công.",
+          "cited_article_ids": [
+            "04f8201cc3bb778d"
+          ]
+        }
+      },
+      {
+        "speaker": "Lan",
+        "line": {
+          "text": "Cảm ơn các bạn đã lắng nghe bản tin hôm nay. Hãy luôn theo dõi và áp dụng các bản vá bảo mật kịp thời nhé!",
+          "cited_article_ids": [
+            "139acd1180ef1a2e",
+            "be7ca6734dad1b28",
+            "f6f8cebbd5ec4667",
+            "04f8201cc3bb778d"
+          ]
+        }
+      }
+    ]
+  },
+  "video": {
+    "title": "Cảnh Báo Nóng: 4 Sự Cố Bảo Mật Toàn Cầu Cần Biết",
+    "scenes": [
+      {
+        "scene_no": 1,
+        "on_screen_text": "CẢNH BÁO BẢO MẬT HÔM NAY",
+        "narration": {
+          "text": "Cùng điểm qua 4 sự cố an ninh mạng nghiêm trọng vừa được phát hiện!",
+          "cited_article_ids": [
+            "139acd1180ef1a2e",
+            "be7ca6734dad1b28",
+            "f6f8cebbd5ec4667",
+            "04f8201cc3bb778d"
+          ]
+        },
+        "duration_sec": 6.0
+      },
+      {
+        "scene_no": 2,
+        "on_screen_text": "iOS 27 BỊ TẤN CÔNG QUA SAFARI",
+        "narration": {
+          "text": "iOS 27 đối mặt bộ khai thác d0wnp0ur qua Safari, lợi dụng lỗ hổng CVE-2026-132519 mà không cần tương tác.",
+          "cited_article_ids": [
+            "139acd1180ef1a2e"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 3,
+        "on_screen_text": "CISA LỆNH VÁ HaloPSA (Halo2Shell)",
+        "narration": {
+          "text": "CISA yêu cầu khẩn cấp vá lỗ hổng Halo2Shell trên HaloPSA trước ngày 3 tháng 1 năm 2027 do đang bị khai thác.",
+          "cited_article_ids": [
+            "be7ca6734dad1b28"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 4,
+        "on_screen_text": "LỖ HỔNG THỨ 3 TRÊN VMWARE VCENTER",
+        "narration": {
+          "text": "VMware vCenter dính lỗi CVE-2026-149566 cho phép thực thi lệnh tùy ý qua luồng sendmail.",
+          "cited_article_ids": [
+            "f6f8cebbd5ec4667"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 5,
+        "on_screen_text": "PHÁP ĐÓNG CỬA WEB CHÍNH PHỦ",
+        "narration": {
+          "text": "Pháp phải tạm dừng trang web thuế và bằng lái xe vì làn sóng tấn công mạng chưa từng có.",
+          "cited_article_ids": [
+            "04f8201cc3bb778d"
+          ]
+        },
+        "duration_sec": 15.0
+      },
+      {
+        "scene_no": 6,
+        "on_screen_text": "HÃY CẬP NHẬT BẢN VÁ NGAY!",
+        "narration": {
+          "text": "Hãy luôn chủ động cập nhật phần mềm để bảo vệ hệ thống của bạn!",
+          "cited_article_ids": [
+            "139acd1180ef1a2e",
+            "be7ca6734dad1b28",
+            "f6f8cebbd5ec4667",
+            "04f8201cc3bb778d"
+          ]
+        },
+        "duration_sec": 8.0
+      }
+    ]
+  },
+  "captions": [
+    {
+      "platform": "facebook",
+      "text": "Điểm tin An toàn thông tin nổi bật:\n- Bộ công cụ khai thác d0wnp0ur nhắm vào iOS 27 qua Safari mà không cần tương tác từ người dùng.\n- CISA yêu cầu khẩn cấp vá lỗ hổng Halo2Shell (CVE-2026-160777) trên HaloPSA.\n- VMware vCenter ghi nhận lỗ hổng chèn lệnh CVE-2026-149566 bị khai thác thực tế.\n- Pháp ngưng vận hành nhiều trang dịch vụ công do đợt tấn công mạng quy mô lớn.",
+      "hashtags": [
+        "#AnToanThongTin",
+        "#CyberSecurity",
+        "#iOS27",
+        "#HaloPSA",
+        "#VMware",
+        "#Phap"
+      ],
+      "cited_article_ids": [
+        "139acd1180ef1a2e",
+        "be7ca6734dad1b28",
+        "f6f8cebbd5ec4667",
+        "04f8201cc3bb778d"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "text": "Bản tin An ninh mạng cập nhật các sự cố và lỗ hổng bảo mật nghiêm trọng:\n\n- Chuỗi khai thác d0wnp0ur dựa trên sl0pra1n lợi dụng lỗ hổng CVE-2026-132519 trên iOS 27 thông qua trình duyệt Safari mà không cần người dùng tương tác.\n- CISA bổ sung CVE-2026-160777 (Halo2Shell) trên HaloPSA vào danh mục KEV, yêu cầu các cơ quan Mỹ cập nhật trước January 3, 2027.\n- VMware vCenter phát hiện lỗ hổng chèn lệnh nghiêm trọng CVE-2026-149566 bị khai thác thực tế.\n- Chính phủ Pháp buộc phải tạm dừng các dịch vụ công trực tuyến như thuế và bằng lái xe do làn sóng tấn công mạng chưa từng có.",
+      "hashtags": [
+        "#AnNinhMang",
+        "#BaoMat",
+        "#iOS",
+        "#CISA",
+        "#VMware",
+        "#Tantintuc"
+      ],
+      "cited_article_ids": [
+        "139acd1180ef1a2e",
+        "be7ca6734dad1b28",
+        "f6f8cebbd5ec4667",
+        "04f8201cc3bb778d"
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "text": "Cập nhật an ninh mạng: Khai thác d0wnp0ur nhắm vào iOS 27, CISA cảnh báo lỗ hổng HaloPSA, VMware vCenter dính lỗi chèn lệnh và Pháp ngưng dịch vụ công vì bị tấn công mạng!",
+      "hashtags": [
+        "#TinCongNghe",
+        "#AnNinhMang",
+        "#BaoMat",
+        "#iOS27",
+        "#VMware"
+      ],
+      "cited_article_ids": [
+        "139acd1180ef1a2e",
+        "be7ca6734dad1b28",
+        "f6f8cebbd5ec4667",
+        "04f8201cc3bb778d"
+      ]
+    }
+  ]
+}

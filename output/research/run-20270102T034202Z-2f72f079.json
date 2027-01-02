@@ -1,0 +1,66 @@
+{
+  "run_id": "run-20270102T034202Z-2f72f079",
+  "status": "insufficient",
+  "requested_count": 5,
+  "items": [
+    {
+      "rank": 1,
+      "article": {
+        "id": "139acd1180ef1a2e",
+        "source_name": "The Hacker News",
+        "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+        "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+        "published_at": "2027-01-02T01:52:58Z",
+        "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+        "fetched_at": "2027-01-02T03:42:00.440111Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Bộ khai thác d0wnp0ur mới đang chủ động tấn công người dùng iOS 27 thông qua trình duyệt Safari trên các trang web bị chiếm quyền mà không cần sự tương tác của người dùng."
+    },
+    {
+      "rank": 2,
+      "article": {
+        "id": "be7ca6734dad1b28",
+        "source_name": "The Hacker News",
+        "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+        "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+        "published_at": "2027-01-01T05:47:13Z",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
+        "fetched_at": "2027-01-02T03:42:00.440111Z",
+        "topics_matched": [
+          "cybersecurity"
+        ]
+      },
+      "relevance_reason": "CISA yêu cầu các cơ quan liên bang vá gấp lỗ hổng Halo2Shell nghiêm trọng trên nền tảng HaloPSA do đang bị khai thác thực tế."
+    },
+    {
+      "rank": 3,
+      "article": {
+        "id": "f6f8cebbd5ec4667",
+        "source_name": "SecurityWeek",
+        "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+        "url": "https://securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months",
+        "published_at": "2026-12-31T10:30:44Z",
+        "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+        "fetched_at": "2027-01-02T03:42:00.871533Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Lỗ hổng tiêm lệnh nghiêm trọng thứ ba trên VMware vCenter đã bị phát hiện khai thác thực tế chỉ trong vòng hai tháng."
+    },
+    {
+      "rank": 4,
+      "article": {
+        "id": "04f8201cc3bb778d",
+        "source_name": "The Record",
+        "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+        "url": "https://therecord.media/france-cyberattacks-website-offline",
+        "published_at": "2026-12-31T14:15:00Z",
+        "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+        "fetched_at": "2027-01-02T03:42:00.674419Z",
+        "topics_matched": []
+      },
+      "relevance_reason": "Chính phủ Pháp phải tạm ngừng hoạt động các trang web dịch vụ công như thuế và bằng lái xe sau các đợt tấn công mạng nghiêm trọng."
+    }
+  ],
+  "notes": "insufficient items: requested 5, kept 4; candidates_available=24; hallucinated=0; duplicates=0; source_cap_dropped=6; model=gemini-3.6-flash; attempts=1"
+}
